@@ -34,7 +34,7 @@ function showMainWindow() {
 function createWindow() {
   const icon = path.join(__dirname, 'icon.ico');
   mainWindow = new BrowserWindow({
-    title: 'EditHere 0.13.0 · UI Preview',
+    title: 'EditHere 0.13.0 · Vista previa de la interfaz',
     width: 1360,
     height: 940,
     minWidth: 900,
@@ -81,7 +81,7 @@ function createWindow() {
     : window.loadFile(path.join(__dirname, '..', 'dist', 'index.html'));
   void loaded.catch(() => {
     if (window.isDestroyed()) return;
-    dialog.showErrorBox('EditHere 启动失败', '无法加载界面文件。请保留程序文件夹的完整内容后重新启动。');
+    dialog.showErrorBox('No se pudo iniciar EditHere', 'No se pudo cargar la interfaz. Comprueba que la carpeta del programa esté completa y vuelve a iniciar EditHere.');
     window.close();
   });
 }
