@@ -1336,7 +1336,13 @@ class AgentCliTests : public QObject {
         help.replace("\r\n", "\n");
         const auto annotateHelp = help.indexOf("  edithere-cli capture --annotate --output <new.json>");
         QVERIFY(annotateHelp >= 0 && annotateHelp < help.indexOf("  edithere-cli capture\n"));
-        QVERIFY(help.contains("It does not create an AI session or enable Finish and return to AI."));
+        if (help.contains("\nUso:\n")) {
+            QVERIFY(help.contains("No crea una sesión de IA ni activa «Finalizar y volver a la IA»."));
+            QVERIFY(help.contains("edithere-image-set-1"));
+            QVERIFY(help.contains("video-feedback-1"));
+        } else {
+            QVERIFY(help.contains("It does not create an AI session or enable Finish and return to AI."));
+        }
         QCOMPARE(runCliSync({"--version"}), 0);
         QCOMPARE(runCliSync({"windows", "--unexpected"}), 2);
         QCOMPARE(runCliSync({"capture", "--screen", "--window", "App", "--output", directory.filePath("x.png")}), 2);

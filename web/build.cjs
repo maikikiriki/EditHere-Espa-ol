@@ -28,7 +28,8 @@ for (const file of fs.readdirSync(path.join(dir, 'src')).filter(file => /\.(?:ht
 }
 const version = fs.readFileSync(path.join(dir, '../CMakeLists.txt'), 'utf8').match(/project\(\s*EditHere\s+VERSION\s+(\d+\.\d+\.\d+)\b/)?.[1];
 if (!version) throw new Error('Cannot read the product version from CMakeLists.txt');
-let html = fs.readFileSync(path.join(dir, 'src/shell.html'), 'utf8');
+const localize = require('./localize.cjs');
+let html = localize(fs.readFileSync(path.join(dir, 'src/shell.html'), 'utf8'));
 html = html.replace('/*__VERSION__*/', version);
 html = html.replace('/*__UI_ICONS__*/', () => symbols);
 const iconLicense = fs.readFileSync(path.join(iconDirectory, 'LICENSE'), 'utf8').trim();
@@ -44,6 +45,11 @@ for (const [name, file] of [
 }
 for (const [name, file] of [['STYLE', 'style.css'], ['LAYOUT', 'layout.js'], ['IMAGE_FORMAT','image-format.js'], ['EMBEDDED_IMAGES', '../../shared/embedded-images.mjs'], ['FEEDBACK', 'feedback.js'], ['BUNDLE','bundle.js'], ['DETECTOR', 'detector.js'], ['HELP', 'help.js'], ['UI', 'ui.js'], ['APP', 'app.js'], ['AGENT', 'agent.js']]) {
   let source = fs.readFileSync(path.join(dir, 'src', file), 'utf8');
+  // Only validation messages are UI text. Region labels are serialized identifiers.
+  if (name === 'LAYOUT' || name === 'FEEDBACK' || name === 'STYLE') {
+    source = localize.messagesOnly(source);
+  }
+  if (['APP', 'UI', 'HELP', 'AGENT'].includes(name)) source = localize(source);
   if (name === 'STYLE') source += ['src/help.css', '../shared/embedded-images.css'].map(file => '\n' + fs.readFileSync(path.join(dir, file), 'utf8')).join('');
   if (name === 'EMBEDDED_IMAGES') source = 'const EditHereEmbeddedImages = (() => {\n' +
     source.replace("import '../web/src/image-format.js';", '').replace('export default embeddedImages;', 'return embeddedImages;') + '\n})();';
@@ -54,7 +60,7 @@ if (/\/\*__[A-Z_]+__\*\//.test(html)) throw new Error('Unresolved asset or sourc
 fs.writeFileSync(path.join(dir, 'EditHere.html'), html);
 // The DSH variant adds only the loopback session bridge. It is served by
 // dsh/server.mjs with connect-src 'self'; the offline bundle keeps connect none.
-const dshBridge = fs.readFileSync(path.join(dir, 'src/dsh-bridge.js'), 'utf8');
+const dshBridge = localize(fs.readFileSync(path.join(dir, 'src/dsh-bridge.js'), 'utf8'));
 new (require('node:vm').Script)(dshBridge, {filename: 'dsh-bridge.js'});
 const dshHtml = html.replace('</body>', () => '<script data-edithere-dsh-bridge>' + dshBridge.replace(/<\/script/gi, '<\\/script') + '</script>\n</body>');
 fs.writeFileSync(path.join(dir, 'EditHere.dsh.html'), dshHtml);

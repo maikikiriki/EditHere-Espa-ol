@@ -56,6 +56,7 @@ export async function runDoctor({
   homeDir = os.homedir(),
   probePort = true,
   probeDesktop = true,
+  spanish = false,
 } = {}) {
   const nodeVersion = process.versions.node;
   const nodeMajor = Number(nodeVersion.split('.')[0]);
@@ -94,20 +95,20 @@ export async function runDoctor({
   const outdatedSkillHosts = hosts.filter((h) => ['outdated', 'legacy', 'path-stale'].includes(h.skillStatus));
   const recommendations = [];
   if (!desktop.found) {
-    recommendations.push('Desktop edithere-cli was not detected; unified CLI/MCP will auto-route to the bundled Web workbench. Install Desktop from https://github.com/Inginnng/EditHere/releases/latest for native screenshot/OCR/video support.');
+    recommendations.push(spanish ? `No se encontró edithere-cli de escritorio. La CLI y MCP usarán la interfaz web. Para usar la captura nativa, el OCR y el vídeo, instala la versión de escritorio. Versiones originales en https://github.com/Inginnng/EditHere/releases/latest` : 'Desktop edithere-cli was not detected; unified CLI/MCP will auto-route to the bundled Web workbench. Install Desktop from https://github.com/Inginnng/EditHere/releases/latest for native screenshot/OCR/video support.');
   } else if (!desktop.supportsVideo) {
-    recommendations.push(`Desktop edithere-cli ${desktop.version || 'unknown'} is older than 0.10.0; upgrade to unlock video annotation.`);
+    recommendations.push(spanish ? `La versión de escritorio ${desktop.version || "desconocida"} es anterior a 0.10.0. Actualiza para anotar vídeos.` : `Desktop edithere-cli ${desktop.version || 'unknown'} is older than 0.10.0; upgrade to unlock video annotation.`);
   }
   if (!node.mcpAppsOk) {
-    recommendations.push(`Node.js ${nodeVersion} works for browser compatibility mode (18+); upgrade to Node.js 20+ for MCP Apps.`);
+    recommendations.push(spanish ? `Node.js ${nodeVersion} permite usar el navegador en modo de compatibilidad (18 o posterior). MCP Apps requiere Node.js 20 o posterior.` : `Node.js ${nodeVersion} works for browser compatibility mode (18+); upgrade to Node.js 20+ for MCP Apps.`);
   }
   if (!hosts.some((h) => h.skillInstalled || h.webSkillInstalled)) {
-    recommendations.push('No AI host has EditHere skill installed yet. Run: node cli/edithere.mjs init');
+    recommendations.push(spanish ? `Ningún asistente de IA tiene instalada la skill de EditHere. Ejecuta node cli/edithere.mjs init` : 'No AI host has EditHere skill installed yet. Run: node cli/edithere.mjs init');
   } else if (outdatedSkillHosts.length > 0) {
-    recommendations.push(`Outdated EditHere skill detected (${outdatedSkillHosts.map((h) => h.id).join(', ')}). Run: node cli/edithere.mjs init --update`);
+    recommendations.push(spanish ? `Hay que actualizar la skill o su ruta en ${outdatedSkillHosts.map((h) => h.id).join(", ")}. Ejecuta node cli/edithere.mjs init --update` : `Outdated EditHere skill detected (${outdatedSkillHosts.map((h) => h.id).join(', ')}). Run: node cli/edithere.mjs init --update`);
   }
   if (!playwright.installed) {
-    recommendations.push('Optional: Playwright was not found in the current working directory (capture-web.mjs needs Playwright; host browser screenshot tools still work).');
+    recommendations.push(spanish ? `No se encontró Playwright en el directorio actual. Es necesario para capture-web.mjs. Puedes seguir usando las herramientas de captura del navegador del asistente.` : 'Optional: Playwright was not found in the current working directory (capture-web.mjs needs Playwright; host browser screenshot tools still work).');
   }
 
   return {
@@ -135,26 +136,27 @@ export async function runDoctor({
 }
 
 export function formatDoctorReport(report) {
+  const states = { outdated: 'desactualizada', legacy: 'anterior', newer: 'más reciente', 'path-stale': 'ruta obsoleta', 'up-to-date': 'al día' };
   const lines = [];
-  lines.push(`EditHere Doctor — active route: ${report.summary.activeRoute.toUpperCase()} (${report.ok ? 'READY' : 'NEEDS ATTENTION'})`);
+  lines.push(`EditHere Doctor — ruta activa: ${report.summary.activeRoute.toUpperCase()} (${report.ok ? 'LISTO' : 'REQUIERE ATENCIÓN'})`);
   lines.push('');
-  lines.push(`[Desktop] ${report.desktop.found ? `OK (${report.desktop.version || 'unknown'} via ${report.desktop.source}: ${report.desktop.path})` : `Not installed (${report.desktop.error || 'web fallback active'})`}`);
-  lines.push(`[Node.js] ${report.node.compatOk ? 'OK' : 'TOO OLD'} v${report.node.version} (${report.node.executable})`);
-  lines.push(`[Web Fallback] ${report.web.ready ? 'OK' : 'INCOMPLETE'} (port ${report.web.port}${report.web.portListening ? ' listening' : ' free'})`);
-  lines.push(`[Playwright] ${report.playwright.installed ? `OK (${report.playwright.package})` : 'Not found in cwd (optional for capture-web.mjs)'}`);
-  lines.push(`[Bundled Skill] v${report.summary.bundledSkillVersion || 'unknown'}`);
+  lines.push(`[Escritorio] ${report.desktop.found ? `OK (${report.desktop.version || 'desconocida'} mediante ${report.desktop.source}: ${report.desktop.path})` : `Sin instalar (${report.desktop.error?.replace(/^Desktop (.+) not found via EDITHERE_CLI, PATH, or default install paths[.]$/, 'No se encontró $1 en EDITHERE_CLI, PATH ni en las rutas habituales.').replace('EDITHERE_CLI points to a missing or non-executable binary:', 'EDITHERE_CLI no apunta a un ejecutable válido:') || 'alternativa web activa'})`}`);
+  lines.push(`[Node.js] ${report.node.compatOk ? 'OK' : 'VERSIÓN ANTIGUA'} v${report.node.version} (${report.node.executable})`);
+  lines.push(`[Alternativa web] ${report.web.ready ? 'OK' : 'INCOMPLETA'} (puerto ${report.web.port}${report.web.portListening ? ' en escucha' : ' libre'})`);
+  lines.push(`[Playwright] ${report.playwright.installed ? `OK (${report.playwright.package})` : 'No se encontró en el directorio actual (opcional para capture-web.mjs)'}`);
+  lines.push(`[Skill incluida] v${report.summary.bundledSkillVersion || 'desconocida'}`);
   const detectedHosts = report.hosts.filter((h) => h.present || h.skillInstalled || (h.otherVariants && h.otherVariants.length > 0));
-  lines.push(`[AI Hosts] detected ${detectedHosts.length} of ${report.hosts.length} supported`);
+  lines.push(`[Asistentes de IA] detectados ${detectedHosts.length} de ${report.hosts.length} compatibles`);
   for (const h of detectedHosts) {
     const baseState = h.skillInstalled
-      ? `skill ${h.skillVersion ? `v${h.skillVersion} ` : ''}[${h.skillStatus || 'installed'}]`
-      : 'detected (skill missing)';
+      ? `skill ${h.skillVersion ? `v${h.skillVersion} ` : ''}[${states[h.skillStatus] || 'instalada'}]`
+      : 'detectado (falta la skill)';
     const extra = h.otherVariants && h.otherVariants.length ? ` + ${h.otherVariants.join(', ')}` : '';
     lines.push(`  - ${h.id}: ${baseState}${extra} (${h.skillPath})`);
   }
   if (report.recommendations.length) {
     lines.push('');
-    lines.push('[Recommendations]');
+    lines.push('[Recomendaciones]');
     for (const rec of report.recommendations) {
       lines.push(`  * ${rec}`);
     }
@@ -164,7 +166,7 @@ export function formatDoctorReport(report) {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const asJson = process.argv.includes('--json');
-  runDoctor().then((report) => {
+  runDoctor({ spanish: !asJson }).then((report) => {
     console.log(asJson ? JSON.stringify(report, null, 2) : formatDoctorReport(report));
     if (!report.ok) process.exitCode = 1;
   }).catch((error) => {

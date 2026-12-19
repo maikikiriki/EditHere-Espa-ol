@@ -493,3 +493,15 @@ body[data-header-density="tight"] .header .view-controls .separator { margin:0 1
 .copy-options button { display:block;width:100%;padding:10px 12px;text-align:left;border:0;border-radius:6px;background:transparent;white-space:nowrap; }
 .copy-options button[aria-checked="true"] { background:var(--pale);font-weight:600; }
 .copy-options button:hover,.copy-options button:focus-visible { background:var(--hover); }
+
+/* Spanish captions need the existing compact toolbar at wider breakpoints. */
+@media (max-width: 520px), (min-width: 650px) and (max-width: 810px),
+       (min-width: 900px) and (max-width: 1360px) and (min-aspect-ratio: 6/5) {
+  :lang(es) .tools button span { display:none; }
+  :lang(es) .tools button { height:32px; }
+}
+@media (max-width: 420px) {
+  html:lang(es) .empty h1 { font-size:25px; margin:9px 0; }
+  html:lang(es) .features { flex-wrap:wrap; justify-content:center; gap:6px 12px; }
+}
+html:lang(es) .empty { justify-content:safe center; }

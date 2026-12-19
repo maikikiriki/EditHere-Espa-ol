@@ -292,6 +292,7 @@ const messages = {
   "settings.downloadingInstallerTooltip": "正在下载安装器… {percent}%",
   "settings.embedImage": "内嵌原图",
   "settings.embedTheOriginalImageWhenCopyingJson": "复制 JSON 文本时携带原图信息",
+  "settings.spanish": "Español (España)",
   "settings.english": "English",
   "settings.exportDiagnosticLogs": "导出诊断日志…",
   "settings.exportDiagnosticLogsInTheDesktopApp": "请在桌面客户端中导出诊断日志",

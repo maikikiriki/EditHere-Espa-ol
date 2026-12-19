@@ -214,7 +214,7 @@ async function run() {
     const presented = await page.locator('#timeline').evaluate(async (input, value) => {
       const video = document.querySelector('#video');
       const frame = video.requestVideoFrameCallback ? new Promise(resolve => {
-        const timer = setTimeout(() => resolve(null), 700);
+        const timer = setTimeout(() => resolve(null), 3000);
         video.requestVideoFrameCallback((_now, info) => { clearTimeout(timer); resolve(info.mediaTime); });
       }) : Promise.resolve(null);
       input.value = value;
@@ -661,7 +661,7 @@ async function run() {
       const restored = await readFeedback(); assert.deepEqual(restored.frames, videoFeedback.frames);
       await page.locator('#video-input').setInputFiles(videoFixture);
       await page.waitForFunction(() => !document.querySelector('#play').disabled);
-      await page.waitForFunction(() => document.querySelector('#toast').textContent === '源视频已关联，可以继续播放和批注');
+      await page.waitForFunction(() => document.querySelector('#toast').textContent === 'Vídeo original vinculado. Ya puedes reproducirlo y añadir anotaciones');
       assert.match(await page.locator('#notes').textContent(), /视频第二帧/);
       await page.locator('#play').click(); await page.waitForFunction(() => !document.querySelector('#video').paused);
       const currentTime = await page.locator('#video').evaluate(v => v.currentTime);

@@ -200,7 +200,7 @@ async function main() {
     await checkpoint('REG-110 global → empty movement → global preserves creation order and a numbered canvas pin', async () => {
       await importProject(fixture); await globalNote('移动前的批注'); await select(45, 50); await move(200, 100);
       const initial = await cards(); assert.equal(initial.length, 2); movementId = initial[1].id;
-      assert.equal(initial[1].number, '2'); assert.equal(initial[1].empty, true); assert.equal(initial[1].text, '位置变化，点击可写下想法...');
+      assert.equal(initial[1].number, '2'); assert.equal(initial[1].empty, true); assert.equal(initial[1].text, 'La posición ha cambiado. Haz clic para añadir un comentario...');
       assert.equal(await page.locator(`.pin[data-note="${movementId}"]`).textContent(), '2');
       assert.equal(await page.locator('.movement-draft').count(), 0, 'new movements must be durable notes, rather than appended pseudo entries');
       await globalNote('移动后的批注'); const ordered = await cards();
@@ -270,7 +270,7 @@ async function main() {
     current = 'preview/download/copy';
     await checkpoint('readable preview folds image bytes while compact download and clipboard preserve the entire image', async () => {
       await page.locator('#export').click(); const preview = await page.locator('#json-preview').inputValue();
-      assert(!preview.includes(image), 'the desktop-style preview must fold full image bytes'); assert(preview.includes('图片编码已折叠'));
+      assert(!preview.includes(image), 'the desktop-style preview must fold full image bytes'); assert(preview.includes('Datos de imagen contraídos'));
       const downloaded = await downloadText(page), data = JSON.parse(downloaded); assert.equal(data.image.dataUrl, image);
       assert(downloaded.endsWith('\n')); assert.equal(downloaded.trim().split('\n').length, 1, 'download uses the native compact encoding');
       const stable = value => {

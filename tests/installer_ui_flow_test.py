@@ -233,9 +233,9 @@ class InstallerUIFlowTests(unittest.TestCase):
             text = self.page_text(snapshot)
             if predicate(snapshot, text):
                 self.evidence.append({"test": self.id(), "page": label, "windows": snapshot})
-                self.assertNotIn("升级或修复", text)
-                self.assertNotIn("迁移", text)
-                self.assertNotIn("若要改", text)
+                self.assertNotIn("actualizar o reparar", text)
+                self.assertNotIn("migrar", text)
+                self.assertNotIn("si desea cambiar", text)
                 return snapshot
             time.sleep(0.1)
         self.evidence.append({"test": self.id(), "page": "timeout-" + label, "windows": snapshot})
@@ -249,7 +249,7 @@ class InstallerUIFlowTests(unittest.TestCase):
     def finish(self, snapshot):
         for window in snapshot:
             for child in window["children"]:
-                if child["class"] == "Button" and "启动 EditHere" in child["text"]:
+                if child["class"] == "Button" and "Iniciar EditHere" in child["text"]:
                     self.desktop.message(child["handle"], 0x00F1, 0)  # BM_SETCHECK / BST_UNCHECKED
         self.next(snapshot)
         self.assertEqual(self.desktop.kernel.WaitForSingleObject(self.desktop.process, 10000), 0)
@@ -260,13 +260,13 @@ class InstallerUIFlowTests(unittest.TestCase):
     def test_first_install_shows_location_options_then_real_progress_and_finish(self):
         target = self.work / "first" / "中文 & spaces"
         self.desktop.launch(self.installer, ["/D=" + str(target)])
-        page = self.wait_page("welcome", lambda _, text: "欢迎" in text)
+        page = self.wait_page("welcome", lambda _, text: "Bienvenido" in text)
         self.next(page)
-        page = self.wait_page("license", lambda _, text: "许可" in text or "协议" in text)
+        page = self.wait_page("license", lambda _, text: "licencia" in text.lower())
         self.next(page)
         # A page paints its text slightly before its controls are enumerable, so
         # the control requirement belongs in the wait, not in a snapshot check.
-        page = self.wait_page("options", lambda snapshot, text: "组件" in text and any(
+        page = self.wait_page("options", lambda snapshot, text: "componentes" in text.lower() and any(
             child["class"] == "SysTreeView32" for window in snapshot for child in window["children"]))
         self.assertTrue(any(child["class"] == "SysTreeView32" for window in page for child in window["children"]))
         self.next(page)
@@ -276,8 +276,8 @@ class InstallerUIFlowTests(unittest.TestCase):
         self.assertTrue(any(child["class"] == "Edit" and child["text"] == str(target)
                             for window in page for child in window["children"]))
         self.next(page)
-        self.wait_page("install-progress", lambda _, text: "正在安装" in text)
-        page = self.wait_page("install-finish", lambda _, text: "安装完成" in text)
+        self.wait_page("install-progress", lambda _, text: "Instalando EditHere" in text)
+        page = self.wait_page("install-finish", lambda _, text: "Instalación de EditHere completada" in text)
         receipt = self.finish(page)
         self.assertEqual(Path(receipt["target"]), target)
         self.assertTrue((target / "EditHere.exe").is_file())
@@ -294,17 +294,17 @@ class InstallerUIFlowTests(unittest.TestCase):
         user_file = target / "notes.txt"
         user_file.write_text("user file must survive repeat install")
         self.desktop.launch(self.installer, ["/D=" + str(different)])
-        page = self.wait_page("update-confirmation", lambda _, text: "更新现有版本" in text)
+        page = self.wait_page("update-confirmation", lambda _, text: "Actualizar la versión instalada" in text)
         text = self.page_text(page)
         self.assertIn(str(target), text)
         self.assertNotIn(str(different), text)
-        self.assertIn("当前版本", text)
-        self.assertIn("安装包版本", text)
+        self.assertIn("Versión actual", text)
+        self.assertIn("Versión del instalador", text)
         self.assertFalse(any(child["class"] in ("Edit", "SysTreeView32")
                              for window in page for child in window["children"]))
         self.next(page)
-        self.wait_page("update-progress", lambda _, text: "正在更新 EditHere" in text)
-        page = self.wait_page("update-finish", lambda _, text: "EditHere 更新完成" in text)
+        self.wait_page("update-progress", lambda _, text: "Actualizando EditHere" in text)
+        page = self.wait_page("update-finish", lambda _, text: "Actualización de EditHere completada" in text)
         receipt = self.finish(page)
         self.assertEqual(Path(receipt["target"]), target)
         self.assertFalse(different.exists())
@@ -328,10 +328,10 @@ class InstallerUIFlowTests(unittest.TestCase):
                 time.sleep(0.1)
                 continue
             self.evidence.append({"test": self.id(), "page": "automatic-first-visible-page", "windows": page})
-            self.assertIn("正在更新 EditHere", text)
-            self.assertNotIn("更新现有版本", text)
-            self.assertNotIn("欢迎", text)
-            self.assertNotIn("选择安装位置", text)
+            self.assertIn("Actualizando EditHere", text)
+            self.assertNotIn("Actualizar la versión instalada", text)
+            self.assertNotIn("Bienvenido", text)
+            self.assertNotIn("Elegir lugar de instalación", text)
             self.assertFalse(any(child["class"] in ("Edit", "SysTreeView32")
                                  for window in page for child in window["children"]))
             break

@@ -85,7 +85,7 @@ export default function App() {
   const isDesktop = isDesktopWebView();
   const [browserLocale, setBrowserLocale] = useState(() => navigator.language);
   const [preferences, setPreferences] = useState<GeneralPreferences>(() =>
-    initialPreferences(createTranslator(resolveLocale('system', undefined, browserLocale)))
+    initialPreferences(createTranslator('es_ES'))
   );
   const locale = resolveLocale(preferences.language, preferences.effectiveLanguage, browserLocale);
   const t = useMemo(() => createTranslator(locale), [locale]);
@@ -236,14 +236,23 @@ export default function App() {
     if (p.doctor && typeof p.doctor === 'object') {
       setDoctor(p.doctor as DoctorSnapshot);
     }
+    // Older desktop bridges may omit localized shortcut and tray labels.
+    const language = p.language;
+    const fallback = language === 'system' || language === 'zh_CN' || language === 'zh_TW' ||
+      language === 'es_ES' || language === 'en'
+      ? initialPreferences(createTranslator(resolveLocale(language,
+          p.effectiveLanguage === 'zh_CN' || p.effectiveLanguage === 'zh_TW' ||
+          p.effectiveLanguage === 'es_ES' || p.effectiveLanguage === 'en' ? p.effectiveLanguage : undefined,
+          browserLocale)))
+      : undefined;
     setPreferences((prev) => ({
       ...prev,
       language:
-        p.language === 'system' || p.language === 'zh_CN' || p.language === 'zh_TW' || p.language === 'en'
+        p.language === 'system' || p.language === 'zh_CN' || p.language === 'zh_TW' || p.language === 'es_ES' || p.language === 'en'
           ? p.language
           : prev.language,
       effectiveLanguage:
-        p.effectiveLanguage === 'zh_CN' || p.effectiveLanguage === 'zh_TW' || p.effectiveLanguage === 'en'
+        p.effectiveLanguage === 'zh_CN' || p.effectiveLanguage === 'zh_TW' || p.effectiveLanguage === 'es_ES' || p.effectiveLanguage === 'en'
           ? p.effectiveLanguage
           : prev.effectiveLanguage,
       includeCoordinates: typeof p.includeCoordinates === 'boolean' ? p.includeCoordinates : prev.includeCoordinates,
@@ -266,7 +275,7 @@ export default function App() {
       trayDoubleClick: typeof p.trayDoubleClick === 'string' ? p.trayDoubleClick : prev.trayDoubleClick,
       trayActions: Array.isArray(p.trayActions)
         ? (p.trayActions as GeneralPreferences['trayActions'])
-        : prev.trayActions,
+        : fallback?.trayActions ?? prev.trayActions,
       includeOcr: typeof p.includeOcr === 'boolean' ? p.includeOcr : prev.includeOcr,
       includeRecognizedText:
         typeof p.includeRecognizedText === 'boolean'
@@ -313,7 +322,7 @@ export default function App() {
           : prev.shortcuts,
       shortcutDefinitions: Array.isArray(p.shortcutDefinitions)
         ? (p.shortcutDefinitions as GeneralPreferences['shortcutDefinitions'])
-        : prev.shortcutDefinitions,
+        : fallback?.shortcutDefinitions ?? prev.shortcutDefinitions,
     }));
   };
 
@@ -551,9 +560,9 @@ export default function App() {
 
   const notifyLanguageChange = (updated: Record<string, unknown>) => {
     const language = updated.language;
-    if (language !== 'system' && language !== 'zh_CN' && language !== 'zh_TW' && language !== 'en') return;
+    if (language !== 'system' && language !== 'zh_CN' && language !== 'zh_TW' && language !== 'es_ES' && language !== 'en') return;
     const effective = updated.effectiveLanguage;
-    const effectiveLanguage = effective === 'zh_CN' || effective === 'zh_TW' || effective === 'en' ? effective : undefined;
+    const effectiveLanguage = effective === 'zh_CN' || effective === 'zh_TW' || effective === 'es_ES' || effective === 'en' ? effective : undefined;
     const nextLocale = resolveLocale(language, effectiveLanguage, browserLocale);
     const nextT = createTranslator(nextLocale);
     notify(nextT("settings.displayLanguageChangedTo", { language: nextT(LANGUAGE_LABEL_KEYS[language]) }));
@@ -610,7 +619,7 @@ export default function App() {
       const updated = await desktopRpc<Record<string, unknown>>('settings.resetDefaults');
       hydratePreferences(updated);
       const effective = updated.effectiveLanguage;
-      const defaultLocale = effective === 'zh_CN' || effective === 'zh_TW' || effective === 'en' ? effective : locale;
+      const defaultLocale = effective === 'zh_CN' || effective === 'zh_TW' || effective === 'es_ES' || effective === 'en' ? effective : locale;
       notify(createTranslator(defaultLocale)("app.allDefaultsRestored"));
     } catch (err) {
       notify(err instanceof Error ? err.message : t("app.couldNotRestoreDefaults"));

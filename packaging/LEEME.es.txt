@@ -1,0 +1,22 @@
+Localización no oficial de EditHere para uso personal
+
+Consulta version.txt para conocer la versión. Esta adaptación no cuenta con la firma del proyecto original. El actualizador consulta las versiones originales, por lo que una actualización puede sustituir la interfaz en español.
+
+Instalación en Windows x64
+Sal de la versión anterior desde la bandeja del sistema. Ejecuta el instalador. La ruta predeterminada es %LOCALAPPDATA%\Programs\EditHere. La instalación se realiza para el usuario actual. Puedes elegir el inicio de sesión automático de la aplicación, la inclusión en PATH y el acceso directo al escritorio. Vuelve a abrir los terminales y asistentes de IA para cargar el nuevo PATH.
+
+Versión portable
+Extrae el ZIP completo en una carpeta con permisos de escritura. Ejecuta EditHere.exe. Conserva las DLL y las carpetas platforms, imageformats y licenses junto con los demás archivos del paquete.
+
+Primeros pasos
+Abre una imagen o pega una captura. Selecciona una zona o marca un punto, añade un comentario y guarda el proyecto para seguir editándolo más tarde. Para compartir el resultado, revisa el contenido JSON y elige si deseas incluir la imagen original. Evita enviar capturas con datos personales o credenciales.
+
+Idioma
+En los ajustes de apariencia puedes elegir Español (España), inglés, chino simplificado, chino tradicional o el idioma del sistema. El reconocimiento de texto se configura por separado y depende de los idiomas instalados en el equipo.
+
+Desinstalación
+Cierra EditHere y las herramientas de línea de comandos. En Aplicaciones instaladas de Windows, selecciona EditHere y elige Desinstalar. Guarda una copia de tus proyectos antes de actualizar o retirar la aplicación. Para la versión portable, separa primero los proyectos de la carpeta del programa.
+
+La documentación original y las licencias se conservan en el paquete.
+
+Para conectar un asistente, consulta AGENT-CLI.es.md. La búsqueda de actualizaciones al iniciar solo muestra un aviso. Si quieres conservar la localización, no instales una versión original encima. Compila de nuevo la rama localizacion-es cuando incorpore los cambios que necesites.

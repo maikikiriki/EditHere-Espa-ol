@@ -1,3 +1,4 @@
+import localize from '../localize.cjs';
 // The ordinary offline app keeps its dependency-free builder. Only this adapter
 // bundles the official MCP Apps SDK; release users do not need npm or a CDN.
 import fs from 'node:fs';
@@ -13,6 +14,9 @@ const productVersion=fs.readFileSync(path.join(web,'../CMakeLists.txt'),'utf8').
 if(!productVersion)throw new Error('Cannot read the product version from CMakeLists.txt');
 execFileSync(process.execPath, [path.join(web, 'build.cjs')], {stdio:'inherit'});
 const browser = await build({
+  plugins: [{name:'localize', setup(builder) {
+    builder.onLoad({filter:/mcp-app\.js$/}, ({path}) => ({contents:localize(fs.readFileSync(path,'utf8'))}));
+  }}],
   entryPoints:[path.join(web, 'src/mcp-app.js')], bundle:true, write:false,
   platform:'browser', format:'iife', target:'es2022', minify:true, metafile:true,
   nodePaths:[path.join(directory, 'node_modules')], legalComments:'none'
@@ -59,6 +63,7 @@ const root = path.dirname(web), hash = file => crypto.createHash('sha256').updat
 const sourcePaths = new Set([
   ...Object.keys(browser.metafile.inputs), ...Object.keys(server.metafile.inputs),
   ...fs.readdirSync(path.join(web,'src')).filter(file=>/\.(?:js|html|css)$/.test(file)).map(file=>path.join(web,'src',file)),
+  path.join(web,'localize.cjs'), path.join(web,'src/es_ES.json'), path.join(web,'src/es_ES.phrases.json'),
   path.join(web,'build.cjs'), path.join(directory,'build.mjs'),path.join(directory,'package.json'),path.join(directory,'package-lock.json'),
   path.join(root,'CMakeLists.txt'),
   path.join(root,'shared/embedded-images.mjs'), path.join(root,'shared/embedded-images.css'),

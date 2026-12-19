@@ -31,7 +31,7 @@ if (-not (Test-Path -LiteralPath (Join-Path $projectRoot "schema/project-v3.sche
 foreach ($videoFile in @("schema/video-feedback-v1.schema.json", "schema/video-project-v1.schema.json")) {
     if (-not (Test-Path -LiteralPath (Join-Path $projectRoot $videoFile))) { throw "Video usage material is missing: $videoFile" }
 }
-foreach ($aiFile in @("docs/AI-INSTRUCTIONS.md", "docs/AI-INSTRUCTIONS.en.md", "docs/ai-providers.md", "packaging/licenses/qtkeychain/COPYING", "packaging/licenses/cc-switch/LICENSE", "packaging/licenses/lobehub-icons/LICENSE")) {
+foreach ($aiFile in @("docs/AI-INSTRUCTIONS.md", "docs/AI-INSTRUCTIONS.en.md", "docs/AI-INSTRUCTIONS.es.md", "docs/ai-providers.md", "packaging/licenses/qtkeychain/COPYING", "packaging/licenses/cc-switch/LICENSE", "packaging/licenses/lobehub-icons/LICENSE")) {
     if (-not (Test-Path -LiteralPath (Join-Path $projectRoot $aiFile))) { throw "AI usage or license material is missing: $aiFile" }
 }
 if ($ValidationDirectory) { $ValidationDirectory = (Resolve-Path -LiteralPath (Join-Path $projectRoot $ValidationDirectory)).Path }
@@ -77,7 +77,8 @@ Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/windows/maintain.ps1")
 Copy-Item -LiteralPath (Join-Path $projectRoot "skills") -Destination $outputPath -Recurse
 Copy-Item -LiteralPath (Join-Path $projectRoot "docs/PROJECT-REVIEW.md") -Destination $outputPath
 Copy-Item -LiteralPath (Join-Path $projectRoot "docs/AGENT-CLI.md") -Destination $outputPath
-foreach ($aiGuide in @("AI-INSTRUCTIONS.md", "AI-INSTRUCTIONS.en.md", "ai-providers.md")) {
+Copy-Item -LiteralPath (Join-Path $projectRoot "docs/AGENT-CLI.es.md") -Destination $outputPath
+foreach ($aiGuide in @("AI-INSTRUCTIONS.md", "AI-INSTRUCTIONS.en.md", "AI-INSTRUCTIONS.es.md", "ai-providers.md")) {
     Copy-Item -LiteralPath (Join-Path $projectRoot "docs/$aiGuide") -Destination $outputPath
 }
 if ($ValidationDirectory) { Copy-Item -LiteralPath $ValidationDirectory -Destination (Join-Path $outputPath "validation") -Recurse }
@@ -142,9 +143,9 @@ $ffmpegVersion = (Get-ChildItem -LiteralPath (Join-Path $QtRoot "bin") -Filter "
 [PSCustomObject]@{ qt = $qtVersion; mediaBackend = "ffmpeg"; ffmpeg = $ffmpegVersion; ffmpegLibraries = $ffmpegLibraries } | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $outputPath "dependency-versions.json") -Encoding utf8
 # Qt's own strings (file dialogs, standard message box buttons) follow the interface
 # language through qtbase_<locale>.qm. windeployqt runs with --no-translations above to
-# keep the package small, so only the Chinese catalogues the interface needs are copied
+# keep the package small, so the Spanish and Chinese catalogues the interface needs are copied
 # in; English is Qt's own source language. Skipping this leaves Qt's chrome in English
-# while the rest of the interface is Chinese.
+# while the rest of the interface is translated.
 $qtTranslationSource = Join-Path (Join-Path $QtRoot "translations") "qtbase_zh_CN.qm"
 if (-not (Test-Path -LiteralPath $qtTranslationSource)) { throw "Qt translation for Simplified Chinese is missing: $qtTranslationSource" }
 $qtTraditionalTranslationSource = Join-Path (Join-Path $QtRoot "translations") "qtbase_zh_TW.qm"
@@ -152,6 +153,7 @@ if (-not (Test-Path -LiteralPath $qtTraditionalTranslationSource)) { throw "Qt t
 $translationPath = Join-Path $outputPath "translations"
 [IO.Directory]::CreateDirectory($translationPath) | Out-Null
 Copy-Item -LiteralPath $qtTranslationSource -Destination (Join-Path $translationPath "qtbase_zh_CN.qm")
+Copy-Item -LiteralPath (Join-Path $QtRoot "translations/qtbase_es.qm") -Destination $translationPath
 Copy-Item -LiteralPath $qtTraditionalTranslationSource -Destination (Join-Path $translationPath "qtbase_zh_TW.qm")
 Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/licenses") -Destination $outputPath -Recurse
 $webViewLicenses = Join-Path $outputPath "licenses/webview2"
@@ -170,6 +172,7 @@ foreach ($module in @("qtbase", "qtsvg", "qtimageformats", "qtmultimedia")) {
 }
 Copy-Item -LiteralPath (Join-Path $projectRoot "schema") -Destination $outputPath -Recurse
 Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/使用说明.txt") -Destination $outputPath
+Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/LEEME.es.txt") -Destination $outputPath
 Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/THIRD-PARTY-NOTICES.md") -Destination $outputPath
 foreach ($notice in @("LICENSE", "LICENSING.md", "COMMERCIAL-LICENSE.md", "NOTICE")) {
     Copy-Item -LiteralPath (Join-Path $projectRoot $notice) -Destination $outputPath

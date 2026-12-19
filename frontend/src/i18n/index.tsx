@@ -2,6 +2,7 @@ import { createContext, useContext, useLayoutEffect, useMemo, type ReactNode } f
 import type { GeneralPreferences } from '../bridge/types';
 import zhCN, { type MessageCatalog, type MessageKey } from './zh_CN';
 import zhTW from './zh_TW';
+import esES from './es_ES';
 import en from './en';
 
 export const LANGUAGE_LABEL_KEYS = {
@@ -9,6 +10,7 @@ export const LANGUAGE_LABEL_KEYS = {
   zh_CN: 'settings.simplifiedChinese',
   zh_TW: 'settings.traditionalChinese',
   en: 'settings.english',
+  es_ES: 'settings.spanish',
 } as const;
 
 export type Locale = NonNullable<GeneralPreferences['effectiveLanguage']>;
@@ -22,8 +24,8 @@ type MessageArgs<Key extends MessageKey> =
 
 export type Translate = <Key extends MessageKey>(key: Key, ...args: MessageArgs<Key>) => string;
 
-const catalogs: Record<Locale, MessageCatalog> = { zh_CN: zhCN, zh_TW: zhTW, en };
-const documentLanguages: Record<Locale, string> = { zh_CN: 'zh-CN', zh_TW: 'zh-TW', en: 'en' };
+const catalogs: Record<Locale, MessageCatalog> = { zh_CN: zhCN, zh_TW: zhTW, es_ES: esES, en };
+const documentLanguages: Record<Locale, string> = { zh_CN: 'zh-CN', zh_TW: 'zh-TW', es_ES: 'es-ES', en: 'en' };
 
 export function resolveLocale(
   language: GeneralPreferences['language'],
@@ -33,6 +35,7 @@ export function resolveLocale(
   if (language !== 'system') return language;
   if (effectiveLanguage) return effectiveLanguage;
   const parts = browserLanguage.toLowerCase().split(/[-_]/);
+  if (parts[0] === 'es') return 'es_ES';
   if (parts[0] !== 'zh') return 'en';
   return parts.some((part) => ['hant', 'tw', 'hk', 'mo'].includes(part)) ? 'zh_TW' : 'zh_CN';
 }

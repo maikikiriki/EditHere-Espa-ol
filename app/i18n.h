@@ -6,9 +6,9 @@ namespace h2d {
 // language so it stays readable whatever the interface currently uses.
 QString languageDisplayName(LanguageMode mode);
 
-// Locale the choice resolves to, e.g. "zh_CN", "zh_TW" or "en". "System" follows
+// Locale the choice resolves to, e.g. "zh_CN", "zh_TW", "es_ES" or "en". "System" follows
 // the operating system: a traditional-script locale resolves to zh_TW, any other
-// Chinese locale to zh_CN, and everything else to English, because Simplified
+// Chinese locale to zh_CN, Spanish to es_ES and other locales to English. Simplified
 // Chinese is the built-in source language of the interface.
 QString resolveLanguage(LanguageMode mode);
 

@@ -84,6 +84,20 @@ class SettingsTests : public QObject {
         widget.grab().save(QDir(folder).filePath(name));
     }
   private slots:
+    void spanishDefaultAndPersistence() {
+        QTemporaryDir directory;
+        QVERIFY(directory.isValid());
+        const auto path = directory.filePath("settings.ini");
+        auto settings = loadSettings(path);
+        QCOMPARE(settings.language, LanguageMode::Spanish);
+        QString error;
+        for (auto mode : {LanguageMode::System, LanguageMode::English, LanguageMode::Spanish}) {
+            settings.language = mode;
+            QVERIFY2(saveSettings(settings, &error, path), qPrintable(error));
+            QCOMPARE(loadSettings(path).language, mode);
+            QCOMPARE(loadSettings(path).ocrLanguage, OcrLanguageMode::System);
+        }
+    }
     void skillFilterPreferencePersists() {
         QTemporaryDir directory;
         QVERIFY(directory.isValid());
@@ -794,6 +808,22 @@ class SettingsTests : public QObject {
         QVERIFY(dialog.settings().includeFeedbackPreview); // retained solely for legacy/explicit callers
         { QSettings malformed(path, QSettings::IniFormat); malformed.setValue("defaults/copyJsonTextWithImage", "invalid"); malformed.sync(); }
         QVERIFY(!loadSettings(path).copyJsonTextWithImage);
+    }
+    void consoleReadsOnlyTheLanguagePreference() {
+        QTemporaryDir directory;
+        QVERIFY(directory.isValid());
+        const auto path = directory.filePath("settings.ini");
+        QCOMPARE(cliLanguage(path), LanguageMode::Spanish);
+        QSettings values(path, QSettings::IniFormat);
+        values.setValue("appearance/language", "en");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::English);
+        values.setValue("appearance/language", "system");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::System);
+        values.setValue("appearance/language", "es_ES");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::Spanish);
     }
     void consoleIdentityUsesTheDesktopRecognizedTextPreference() {
         const auto application = QCoreApplication::applicationName();

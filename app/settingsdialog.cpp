@@ -195,6 +195,7 @@ SettingsDialog::SettingsDialog(const AppSettings &settings, QWidget *parent, AiC
     language_->addItem({}, static_cast<int>(LanguageMode::SimplifiedChinese));
     language_->addItem({}, static_cast<int>(LanguageMode::TraditionalChinese));
     language_->addItem({}, static_cast<int>(LanguageMode::English));
+    language_->addItem({}, static_cast<int>(LanguageMode::Spanish));
     language_->setMinimumHeight(36);
     appearanceLayout->addWidget(language_);
     ocrTitle_ = new QLabel(appearance);
@@ -750,6 +751,7 @@ void SettingsDialog::retranslate() {
     language_->setItemText(1, languageDisplayName(LanguageMode::SimplifiedChinese));
     language_->setItemText(2, languageDisplayName(LanguageMode::TraditionalChinese));
     language_->setItemText(3, languageDisplayName(LanguageMode::English));
+    language_->setItemText(4, languageDisplayName(LanguageMode::Spanish));
     if (ocrTitle_)
         ocrTitle_->setText(tr("文字识别语言"));
     if (auto description = findChild<QLabel *>("ocrLanguageDescription"))

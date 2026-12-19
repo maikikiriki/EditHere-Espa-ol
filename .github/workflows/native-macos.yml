@@ -60,15 +60,27 @@ jobs:
         run: |
           .tools/python/bin/pip install jsonschema==4.26.0
           .tools/python/bin/python scripts/validate-exports.py
+      - name: Report failed tests
+        if: failure()
+        run: |
+          if test -f build-macos/Testing/Temporary/LastTestsFailed.log; then
+            while read -r test; do echo "::error::CTest $test"; done < build-macos/Testing/Temporary/LastTestsFailed.log
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: macos-build-results
           path: |
-            dist/*.dmg
             artifacts/native-ui/
             build-macos/Testing/Temporary/LastTest.log
             build-macos/Testing/Temporary/LastTestsFailed.log
             build-macos/test-results.xml
             build-macos/build-environment.txt
           if-no-files-found: warn
+      - name: Upload package
+        if: github.event.repository.private || github.repository == 'Inginnng/EditHere'
+        uses: actions/upload-artifact@v4
+        with:
+          name: macos-package
+          path: dist/*.dmg
+          if-no-files-found: error

@@ -20,20 +20,20 @@ export function usageText() {
   return [
     `EditHere Unified CLI v${APP_VERSION}`,
     '',
-    'Commands:',
-    '  doctor [--json]                                       Diagnose Desktop CLI, Node, Web runtime, Playwright & AI hosts',
-    '  init [--host auto|<agent-id>|all]                       Install/update skill and output MCP config',
+    'Comandos:',
+    '  doctor [--json]                                       Diagnosticar la CLI de escritorio, Node, el entorno web, Playwright y los asistentes de IA',
+    '  init [--host auto|<agent-id>|all]                       Instalar o actualizar la skill y mostrar la configuración MCP',
     '       [--destination ABS] [--update] [--force] [--dry-run] [--json]',
-    '  status [--mode auto|desktop|web]                      Probe active transport without launching GUI',
-    '  windows                                               List visible desktop windows excluding EditHere',
-    '  capture [--source interactive|screen|window|web]      Fast single-call screen, window, or web capture',
+    '  status [--mode auto|desktop|web]                      Comprobar el transporte activo sin abrir la interfaz',
+    '  windows                                               Enumerar las ventanas visibles salvo EditHere',
+    '  capture [--source interactive|screen|window|web]      Capturar la pantalla, una ventana o una página web',
     '          [--window TXT | --window-id ID | --url URL] [--output PATH] [--annotate]',
-    '  annotate <input> --output <new.json>                  Open image/video/manifest via Desktop CLI or Web fallback',
+    '  annotate <input> --output <new.json>                  Abrir una imagen, vídeo o manifiesto en el escritorio o la web',
     '       [--mode auto|desktop|web] [--page-context TXT] [--timeout SEC] [--inbox DIR]',
-    '  convert to-unified <manifest.json> --output <proj.json> Convert image-set manifest into edithere-project-2',
-    '  convert to-manifest <proj.json> --out-dir <dir>       Extract edithere-project-2 or web project into manifest + images',
-    '  mcp                                                   Start unified stdio MCP server',
-    '  --version | --help                                    Show version or usage',
+    '  convert to-unified <manifest.json> --output <proj.json> Convertir el manifiesto de imágenes a edithere-project-2',
+    '  convert to-manifest <proj.json> --out-dir <dir>       Extraer el manifiesto y las imágenes de edithere-project-2 o de un proyecto web',
+    '  mcp                                                   Iniciar el servidor MCP unificado mediante stdio',
+    '  --version | --help                                    Mostrar la versión o la ayuda',
   ].join('\n');
 }
 
@@ -52,7 +52,7 @@ function parseFlags(argv) {
       continue;
     }
     if (i + 1 >= argv.length) {
-      throw new Error(`Missing value for option: ${token}`);
+      throw new Error(`Falta el valor de la opción: ${token}`);
     }
     flags[token.replace(/^--/, '')] = argv[i + 1];
     i += 1;
@@ -79,7 +79,7 @@ export async function main(argv = process.argv.slice(2)) {
 
   switch (command) {
     case 'doctor': {
-      const report = await runDoctor();
+      const report = await runDoctor({ spanish: !flags.json });
       console.log(flags.json ? JSON.stringify(report, null, 2) : formatDoctorReport(report));
       return report.ok ? 0 : 1;
     }
@@ -137,7 +137,7 @@ export async function main(argv = process.argv.slice(2)) {
     }
     case 'annotate': {
       if (!positionals[0] || !flags.output) {
-        throw new Error('Usage: annotate <input> --output <new-feedback.json> [--mode auto|desktop|web] [--page-context TXT] [--timeout SEC] [--inbox DIR]');
+        throw new Error('Uso: annotate <input> --output <new-feedback.json> [--mode auto|desktop|web] [--page-context TXT] [--timeout SEC] [--inbox DIR]');
       }
       const timeoutSeconds = flags.timeout !== undefined ? Number(flags.timeout) : 1800;
       const receipt = runBlockingAnnotate({
@@ -155,10 +155,10 @@ export async function main(argv = process.argv.slice(2)) {
       const direction = positionals[0];
       const inputPath = positionals[1];
       if (!direction || !inputPath) {
-        throw new Error('Usage: convert to-unified <manifest.json> --output <project.json> | convert to-manifest <project.json> --out-dir <dir>');
+        throw new Error('Uso: convert to-unified <manifest.json> --output <project.json> | convert to-manifest <project.json> --out-dir <dir>');
       }
       if (direction === 'to-unified') {
-        if (!flags.output) throw new Error('--output is required for convert to-unified.');
+        if (!flags.output) throw new Error('--output es obligatorio para convert to-unified.');
         const project = manifestToUnifiedProject(inputPath);
         const absOut = path.resolve(flags.output);
         fs.mkdirSync(path.dirname(absOut), { recursive: true });
@@ -168,19 +168,19 @@ export async function main(argv = process.argv.slice(2)) {
       }
       if (direction === 'to-manifest') {
         const outDir = flags['out-dir'] || flags.output;
-        if (!outDir) throw new Error('--out-dir is required for convert to-manifest.');
+        if (!outDir) throw new Error('--out-dir es obligatorio para convert to-manifest.');
         const result = unifiedProjectToManifest(inputPath, outDir, { name: flags.name || null });
         console.log(JSON.stringify(result));
         return 0;
       }
-      throw new Error(`Unknown convert subcommand "${direction}". Expected to-unified or to-manifest.`);
+      throw new Error(`Subcomando de convert desconocido «${direction}». Usa to-unified o to-manifest.`);
     }
     case 'mcp': {
       await runStdioServer();
       return 0;
     }
     default:
-      throw new Error(`Unknown command "${command}". Run with --help to see available commands.`);
+      throw new Error(`Comando desconocido «${command}». Consulta los comandos con --help.`);
   }
 }
 

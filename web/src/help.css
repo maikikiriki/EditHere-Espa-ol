@@ -71,3 +71,6 @@
   .help-tabs { padding-bottom:8px; }
   .help-tabs button { padding-top:6px;padding-bottom:6px; }
 }
+
+:lang(es) .help-tabs { flex-wrap:wrap; }
+:lang(es) .help-tabs button { white-space:normal;overflow-wrap:anywhere; }

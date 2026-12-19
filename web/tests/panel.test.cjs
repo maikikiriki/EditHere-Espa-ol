@@ -97,7 +97,7 @@ async function main() {
         assert.equal(await page.locator('.panel-eyebrow, .sidebar-footer, .note-card small').count(), 0, 'no repeated inspector labels, coordinate footer or per-note coordinate rows');
         await page.screenshot({ path: path.join(output, `single-note-${width}x${height}.png`) });
         if (width === 320) {
-          await page.evaluate(() => { document.querySelector('#fit').textContent = '1600%';document.querySelector('#export span').textContent = '重试发送'; });
+          await page.evaluate(() => { document.querySelector('#fit').textContent = '1600%';document.querySelector('#export span').textContent = 'Reintentar envío'; });
           await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
           const crowded = await metrics(page);
           for (const island of crowded.topIslands) assert(Math.abs(island.y - crowded.header.y) <= 1 && island.right <= width, 'long zoom values and feedback retry labels must not push controls down or outside');
@@ -158,7 +158,7 @@ async function main() {
     const from = await at(page, 365, 240), to = await at(page, 405, 270); await page.mouse.move(from.x, from.y); await page.mouse.down(); await page.mouse.move(to.x, to.y, { steps: 6 }); await page.mouse.up();
     const moved = await feedback(page); assert(moved.objects.some(object => F.legacyObject(object).movements.length)); const movedPixels = await page.locator('#canvas').evaluate(canvas => canvas.toDataURL());
     await ensureGlobal(page);
-    assert.equal(await page.locator('.movement-empty p').first().textContent(), '位置变化，点击可写下想法...', 'a movement without text must explain how to add it');
+    assert.equal(await page.locator('.movement-empty p').first().textContent(), 'La posición ha cambiado. Haz clic para añadir un comentario...', 'a movement without text must explain how to add it');
     assert.equal(await page.locator('.movement-empty .note-number').first().textContent(), '1', 'an empty movement is a numbered real annotation');
     const line = page.locator('.movement-line').first(); assert(['#346df1', '#2456c7'].includes(await line.getAttribute('stroke')), 'movement arrows use the blue accent');
     const outlines = await page.locator('#overlay rect[stroke]').evaluateAll(elements => elements.map(element => element.getAttribute('stroke')));

@@ -11,17 +11,17 @@ class QKeyEvent;
 namespace h2d {
 enum class ThemeMode { System, Light, Dark };
 // Interface language. "System" follows the operating system and falls back to
-// English on systems that speak neither Chinese script; the built-in source
+// English for unsupported system languages; the built-in source
 // language is Simplified Chinese, so zh_CN needs no translation file.
 // New choices are appended: OcrLanguageMode is cast to this enum and relies on
 // the first three values keeping their order.
-enum class LanguageMode { System, SimplifiedChinese, English, TraditionalChinese };
+enum class LanguageMode { System, SimplifiedChinese, English, TraditionalChinese, Spanish };
 // Language the screen reader uses. Kept apart from the interface language,
 // because reading a Chinese page on an English interface is a normal thing to do.
 enum class OcrLanguageMode { System, SimplifiedChinese, English };
 struct AppSettings {
     ThemeMode theme = ThemeMode::System;
-    LanguageMode language = LanguageMode::System;
+    LanguageMode language = LanguageMode::Spanish;
     OcrLanguageMode ocrLanguage = OcrLanguageMode::System;
     QMap<QString, QKeySequence> shortcuts;
     QStringList toolbarActions = {"saveProject", "saveImage", "exportJson", "generateInstructions", "copyJsonText", "copyJson", "copyImage"};
@@ -77,6 +77,7 @@ QString shortcutCaption(const QString &label, const QKeySequence &sequence);
 QVector<ToolbarActionDefinition> toolbarActionDefinitions();
 QVector<ToolbarActionDefinition> trayActionDefinitions();
 AppSettings defaultSettings();
+LanguageMode cliLanguage(const QString &filePath = {});
 bool recognizedTextExportEnabled(const QString &filePath = {});
 bool windowTitleExportEnabled(const QString &filePath = {});
 AppSettings loadSettings(const QString &filePath = {});

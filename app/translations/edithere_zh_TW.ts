@@ -1240,6 +1240,11 @@
         <translation>找不到目前 EditHere 程式</translation>
     </message>
     <message>
+        <location filename="../projectfiles.cpp" line="31"/>
+        <source>EditHere 项目</source>
+        <translation>EditHere 專案</translation>
+    </message>
+    <message>
         <location filename="../projectfiles.cpp" line="38"/>
         <source>无法为当前用户注册项目打开方式</source>
         <translation>無法為目前使用者註冊專案開啟方式</translation>

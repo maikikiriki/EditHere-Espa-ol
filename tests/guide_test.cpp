@@ -166,6 +166,8 @@ class GuideTests final : public QObject {
         QMenu menu(&editor);
         auto action = menu.addAction("托盘操作");
         QSignalSpy triggered(action, &QAction::triggered);
+        // Give QMenu a known initial cursor position before it checks for movement on click.
+        QTest::mouseMove(&editor, QPoint(10, 10));
         menu.popup(editor.mapToGlobal(QPoint(100, 80)));
         QTRY_VERIFY(menu.isVisible());
         QTest::mouseClick(&menu, Qt::LeftButton, Qt::NoModifier, menu.actionGeometry(action).center());

@@ -294,6 +294,7 @@ const messages = {
   "settings.downloadingInstallerTooltip": "Downloading installer… {percent}%",
   "settings.embedImage": "Embed Image",
   "settings.embedTheOriginalImageWhenCopyingJson": "Embed the Original Image When Copying JSON Text",
+  "settings.spanish": "Español (España)",
   "settings.english": "English",
   "settings.exportDiagnosticLogs": "Export Diagnostic Logs…",
   "settings.exportDiagnosticLogsInTheDesktopApp": "Export diagnostic logs in the desktop app",

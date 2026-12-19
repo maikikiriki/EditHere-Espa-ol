@@ -118,6 +118,8 @@ def main() -> int:
     if not ts_files:
         sys.exit(f"error: no .ts files under {TRANSLATIONS}")
 
+    if TRANSLATIONS / "edithere_es_ES.ts" not in ts_files:
+        sys.exit("Missing Spanish catalog")
     known = q_object_contexts()
     allowed = EXPECTED_PLAIN_CONTEXTS | known
 

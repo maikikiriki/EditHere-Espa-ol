@@ -24,7 +24,7 @@
   <a href="docs/AGENT-CLI.en.md">AI integration</a> ·
   <a href="https://github.com/Inginnng/EditHere/releases">Release notes</a>
 </p>
-<p align="center"><a href="README.md">简体中文</a> · <b>English</b></p>
+<p align="center"><a href="README.md">简体中文</a> · <b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center">AtomGit mirror in China: <a href="https://atomgit.com/Inginnng/EditHere">EditHere</a></p>
 
 <p align="center">
