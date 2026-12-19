@@ -27,34 +27,15 @@ jobs:
       - name: Check Spanish catalogs
         run: python scripts/check-spanish.py
 
-      - name: Build B2 frontend
-        working-directory: frontend
-        run: |
-          npm ci
-          if ($LASTEXITCODE) { throw 'B2 frontend dependency installation failed.' }
-          npm run build
-
-      - name: Provision WebView2 loader
-        run: |
-          nuget install Microsoft.Web.WebView2 -Version 1.0.3537.50 -NonInteractive -OutputDirectory .tools/webview2
-          if ($LASTEXITCODE) { throw 'WebView2 SDK installation failed.' }
-          New-Item -ItemType Directory -Force build | Out-Null
-          $sdk = '.tools/webview2/Microsoft.Web.WebView2.1.0.3537.50'
-          Copy-Item "$sdk/build/native/x64/WebView2Loader.dll" build/
-          Copy-Item "$sdk/LICENSE.txt" build/WebView2-LICENSE.txt
-          Copy-Item "$sdk/NOTICE.txt" build/WebView2-NOTICE.txt
-
-      - name: Build
-        run: |
-          $mingwBin = (Resolve-Path ".tools/qt/Tools/mingw1310_64/bin").Path
-          $env:PATH = "$mingwBin;$env:PATH"
-          scripts\build-windows.ps1 -QtRoot ".tools/qt/6.8.3/mingw_64" -Compiler "$mingwBin\g++.exe" -Ninja "ninja.exe" -SkipTests
-
       - name: Install NSIS
         id: nsis
         run: |
           choco install nsis -y --no-progress
           choco install ffmpeg -y --no-progress
+
+      - name: Compile and verify local Spanish packages
+        shell: powershell
+        run: .\COMPILAR-WINDOWS-ES.ps1
 
       - name: Prepare real video decoding regression fixture
         run: |
