@@ -136,25 +136,25 @@ export async function runDoctor({
 
 export function formatDoctorReport(report) {
   const lines = [];
-  lines.push(`EditHere Doctor — active route: ${report.summary.activeRoute.toUpperCase()} (${report.ok ? 'READY' : 'NEEDS ATTENTION'})`);
+  lines.push(`EditHere Doctor — ruta activa: ${report.summary.activeRoute.toUpperCase()} (${report.ok ? 'LISTO' : 'REQUIERE ATENCIÓN'})`);
   lines.push('');
-  lines.push(`[Desktop] ${report.desktop.found ? `OK (${report.desktop.version || 'unknown'} via ${report.desktop.source}: ${report.desktop.path})` : `Not installed (${report.desktop.error || 'web fallback active'})`}`);
-  lines.push(`[Node.js] ${report.node.compatOk ? 'OK' : 'TOO OLD'} v${report.node.version} (${report.node.executable})`);
-  lines.push(`[Web Fallback] ${report.web.ready ? 'OK' : 'INCOMPLETE'} (port ${report.web.port}${report.web.portListening ? ' listening' : ' free'})`);
-  lines.push(`[Playwright] ${report.playwright.installed ? `OK (${report.playwright.package})` : 'Not found in cwd (optional for capture-web.mjs)'}`);
-  lines.push(`[Bundled Skill] v${report.summary.bundledSkillVersion || 'unknown'}`);
+  lines.push(`[Escritorio] ${report.desktop.found ? `OK (${report.desktop.version || 'unknown'} via ${report.desktop.source}: ${report.desktop.path})` : `Sin instalar (${report.desktop.error || 'alternativa web activa'})`}`);
+  lines.push(`[Node.js] ${report.node.compatOk ? 'OK' : 'VERSIÓN ANTIGUA'} v${report.node.version} (${report.node.executable})`);
+  lines.push(`[Alternativa web] ${report.web.ready ? 'OK' : 'INCOMPLETA'} (puerto ${report.web.port}${report.web.portListening ? ' en escucha' : ' libre'})`);
+  lines.push(`[Playwright] ${report.playwright.installed ? `OK (${report.playwright.package})` : 'No se encontró en el directorio actual (opcional para capture-web.mjs)'}`);
+  lines.push(`[Habilidad incluida] v${report.summary.bundledSkillVersion || 'unknown'}`);
   const detectedHosts = report.hosts.filter((h) => h.present || h.skillInstalled || (h.otherVariants && h.otherVariants.length > 0));
-  lines.push(`[AI Hosts] detected ${detectedHosts.length} of ${report.hosts.length} supported`);
+  lines.push(`[Asistentes de IA] detectados ${detectedHosts.length} de ${report.hosts.length} compatibles`);
   for (const h of detectedHosts) {
     const baseState = h.skillInstalled
       ? `skill ${h.skillVersion ? `v${h.skillVersion} ` : ''}[${h.skillStatus || 'installed'}]`
-      : 'detected (skill missing)';
+      : 'detectado (falta la habilidad)';
     const extra = h.otherVariants && h.otherVariants.length ? ` + ${h.otherVariants.join(', ')}` : '';
     lines.push(`  - ${h.id}: ${baseState}${extra} (${h.skillPath})`);
   }
   if (report.recommendations.length) {
     lines.push('');
-    lines.push('[Recommendations]');
+    lines.push('[Recomendaciones]');
     for (const rec of report.recommendations) {
       lines.push(`  * ${rec}`);
     }

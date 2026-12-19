@@ -182,7 +182,7 @@ try {
   await view.frame.locator('#export:enabled').waitFor();
   assert.equal(hash(outputPath),savedHash);
   assert.equal(await page.evaluate(()=>window.messages.length),0);
-  assert((await view.frame.locator('#toast').textContent()).includes('保存'));
+  assert((await view.frame.locator('#toast').textContent()).includes('guarda'));
   const submitsBefore=await page.evaluate(()=>window.calls.filter(name=>name==='edithere_web_submit').length);
   await page.evaluate(()=>window.rejectMessage=false);
   stage='retry chat message';
@@ -208,7 +208,7 @@ try {
   assert.equal(await view.frame.locator('body').getAttribute('data-mcp-display-mode'),'inline');
   assert.deepEqual(await page.evaluate(()=>window.displayRequests),['fullscreen']);
   checks.push('Host refusal leaves a usable inline editor without repeat expansion requests');
-  assert((await view.frame.locator('#toast').textContent()).includes('保存'));
+  assert((await view.frame.locator('#toast').textContent()).includes('guarda'));
   assert.equal(hash(outputPath),savedHash);
   checks.push('Completed feedback reopens with a manual fallback when the host has no message capability');
 

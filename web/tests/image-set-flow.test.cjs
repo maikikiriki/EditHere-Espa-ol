@@ -69,7 +69,7 @@ async function main(){
     await offline.locator('[data-page="settings.preferences"] .page-warning').waitFor();
     await offline.locator('#export').click();
     await offline.locator('#validation-dialog').waitFor();
-    assert.match(await offline.locator('#validation-message').textContent(),/Settings · 批注 2.*归属待确认/);
+    assert.match(await offline.locator('#validation-message').textContent(),/Settings · Anotación 2.*Confirma a qué elemento pertenece/);
     assert(await offline.locator('#export-dialog').isHidden());
     await offline.locator('#locate-validation-note').click();
     await offline.waitForFunction(()=>document.activeElement.dataset.note==='pending-owner');
@@ -77,7 +77,7 @@ async function main(){
     assert.equal(await offline.locator('#overlay rect[stroke="var(--annotation-error)"]').count(),1);
     const savedDraft=JSON.parse(await downloadText(offline,'#save-project'));
     assert.equal(savedDraft.pages[1].notes[1].parent.state,'unknown');
-    assert.match(await offline.locator('#validation-title').textContent(),/项目草稿下载/);
+    assert.match(await offline.locator('#validation-title').textContent(),/descarga del borrador del proyecto/);
     await offline.locator('#locate-validation-note').click();
     await offline.locator('[data-parent-alone="pending-owner"]').click();
     assert.equal(await offline.locator('.page-warning').count(),0);
