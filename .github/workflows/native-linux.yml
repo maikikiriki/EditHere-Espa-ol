@@ -48,6 +48,7 @@ jobs:
       # three release files. Release assets are picked up with a flat
       # artefacts/*.<ext> glob, which a dist/linux-<version>/ prefix would miss.
       - name: Upload package
+        if: github.event.repository.private || github.repository == 'Inginnng/EditHere'
         uses: actions/upload-artifact@v4
         with:
           name: linux-package
@@ -55,6 +56,12 @@ jobs:
             dist/linux-*/EditHere-linux-x86_64.AppImage
             dist/linux-*/EditHere-linux-x86_64.AppImage.sha256
             dist/linux-*/edithere-cli
+      - name: Report failed tests
+        if: failure()
+        run: |
+          if test -f build-linux/Testing/Temporary/LastTestsFailed.log; then
+            while read -r test; do echo "::error::CTest $test"; done < build-linux/Testing/Temporary/LastTestsFailed.log
+          fi
       - name: Upload build results
         uses: actions/upload-artifact@v4
         if: always()
