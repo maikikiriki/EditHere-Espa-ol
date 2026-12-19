@@ -48,12 +48,12 @@ async function main() {
     await page.locator('#toggle-annotations').click();
     assert.equal(await page.locator('#toggle-annotations use').getAttribute('href'), '#i-eye-off');
     assert.equal(await page.locator('#toggle-annotations').getAttribute('aria-pressed'), 'false');
-    assert.equal(await page.locator('#toggle-annotations').getAttribute('aria-label'), '显示批注与位移箭头');
+    assert.equal(await page.locator('#toggle-annotations').getAttribute('aria-label'), 'Mostrar anotaciones y flechas de desplazamiento');
     assert.equal(await page.locator('.pin').count(), 0);
     await page.locator('#file-input').setInputFiles({name:'icon-regression.edithere-web.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(project))});
     await page.waitForFunction(() => document.querySelector('#toggle-annotations').getAttribute('aria-pressed') === 'true');
     assert.equal(await page.locator('#toggle-annotations use').getAttribute('href'), '#i-eye');
-    assert.equal(await page.locator('#toggle-annotations').getAttribute('aria-label'), '隐藏批注与位移箭头');
+    assert.equal(await page.locator('#toggle-annotations').getAttribute('aria-label'), 'Ocultar anotaciones y flechas de desplazamiento');
     assert.equal(await page.locator('.pin').count(), 1);
     for (const [mode,id] of [['file','download'],['content','json-copy-text'],['project','save'],['view','json']]) {
       await page.locator('#save-options-toggle').click();await page.locator('#save-options [data-save-mode="' + mode + '"]').click();
@@ -64,7 +64,7 @@ async function main() {
     // Host-driven theme changes use the same state synchronization as clicks.
     await page.evaluate(() => {document.documentElement.dataset.theme='dark';});
     await page.waitForFunction(() => document.querySelector('#theme-toggle use').getAttribute('href') === '#i-sun');
-    assert.equal(await page.locator('#theme-toggle').getAttribute('aria-label'), '切换浅色主题');
+    assert.equal(await page.locator('#theme-toggle').getAttribute('aria-label'), 'Usar tema claro');
     await page.screenshot({path:path.join(output,'toolbar-dark-480.png')});
     await page.evaluate(() => {document.documentElement.dataset.theme='light';});
     await page.waitForFunction(() => document.querySelector('#theme-toggle use').getAttribute('href') === '#i-moon');

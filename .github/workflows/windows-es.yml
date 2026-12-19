@@ -42,6 +42,13 @@ jobs:
         shell: powershell
         run: .\COMPILAR-WINDOWS-ES.ps1
 
+      - name: Verify MCP against the packaged Windows CLI
+        run: |
+          $cli = @(Get-ChildItem -Path 'dist/es-*/EditHere-*-win-x64/edithere-cli.exe')
+          if ($cli.Count -ne 1) { throw 'No se encontró una única CLI empaquetada.' }
+          $env:EDITHERE_CLI = $cli[0].FullName
+          node --test --test-name-pattern='Suite 2: Connector MCP server' tests/mcp_integration_test.mjs
+
       - name: Prepare real video decoding regression fixture
         run: |
           New-Item -ItemType Directory -Path build/test-fixtures -Force | Out-Null

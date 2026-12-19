@@ -149,10 +149,22 @@ try {
   await view.frame.locator('#note-text').press('Control+Enter');
   await view.frame.locator('#note-dialog').waitFor({state:'hidden'});
   assert(await view.frame.locator('#canvas').evaluate(()=>EditHereWeb.projectRevision())>oldRevision);
-  await page.evaluate(()=>window.releaseDraftReply());
+  // Under load, the 350 ms autosave may fire during the animation frames below.
+  // Hold the newer ACK as well, so only the stale reply can affect this assertion.
+  await page.evaluate(()=>{
+    const releaseOld=window.releaseDraftReply;
+    window.releaseDraftReply=null;
+    window.draftReplyReleased=false;
+    window.holdNextDraftReply=true;
+    releaseOld();
+  });
   await page.waitForFunction(()=>window.draftReplyReleased);
   await view.frame.locator('body').evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))));
   assert.equal(await view.frame.locator('body').getAttribute('data-draft-state'),'unsaved','a stale save ACK must not mark a newer editing revision as saved');
+  await page.evaluate(()=>{
+    window.holdNextDraftReply=false;
+    window.releaseDraftReply?.();
+  });
   checks.push('A delayed draft ACK leaves a newer editing revision unsaved until its own save completes');
   await movementNote(view.frame);
   // Wait for a real persisted draft, then replace the MCP process and iframe.

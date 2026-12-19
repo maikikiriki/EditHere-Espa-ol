@@ -6,7 +6,7 @@ EditHere puede convertir capturas, desplazamientos y anotaciones en instruccione
 
 ## Configuración
 
-1. En Ajustes, abre Laboratorios y activa el análisis de IA. Viene desactivado. Puedes seguir enviando comentarios al asistente o copiando el JSON sin activarlo.
+1. En Ajustes, abre Laboratorio y activa el análisis de IA. Viene desactivado. Puedes seguir enviando comentarios al asistente o copiando el JSON sin activarlo.
 2. Elige un proveedor e introduce una clave de su plataforma para desarrolladores. Comprueba la dirección, el modelo y el protocolo. En GLM y Kimi, elige la región adecuada. Las cuentas y los créditos de China, del servicio global y de Coding Plan pueden ser distintos.
 3. Prueba la conexión. Esta prueba usa la clave que acabas de introducir y una imagen pequeña incluida en la aplicación. La captura actual queda fuera de la prueba.
 4. Guarda la configuración. Para eliminar una clave, bórrala y guarda los cambios. Desactivar la función conserva los ajustes.

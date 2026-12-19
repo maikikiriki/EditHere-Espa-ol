@@ -63,7 +63,7 @@ const root = path.dirname(web), hash = file => crypto.createHash('sha256').updat
 const sourcePaths = new Set([
   ...Object.keys(browser.metafile.inputs), ...Object.keys(server.metafile.inputs),
   ...fs.readdirSync(path.join(web,'src')).filter(file=>/\.(?:js|html|css)$/.test(file)).map(file=>path.join(web,'src',file)),
-  path.join(web,'localize.cjs'), path.join(web,'src/es_ES.json'),
+  path.join(web,'localize.cjs'), path.join(web,'src/es_ES.json'), path.join(web,'src/es_ES.phrases.json'),
   path.join(web,'build.cjs'), path.join(directory,'build.mjs'),path.join(directory,'package.json'),path.join(directory,'package-lock.json'),
   path.join(root,'CMakeLists.txt'),
   path.join(root,'shared/embedded-images.mjs'), path.join(root,'shared/embedded-images.css'),

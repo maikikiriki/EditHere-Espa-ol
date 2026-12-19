@@ -17,7 +17,7 @@
         <location filename="../editor.cpp" line="902"/>
         <location filename="../layout.cpp" line="235"/>
         <source>整个图片</source>
-        <translation>Imagen entera</translation>
+        <translation>Imagen completa</translation>
     </message>
     <message>
         <location filename="../layout.h" line="52"/>
@@ -34,7 +34,7 @@
         <location filename="../overlay.cpp" line="205"/>
         <location filename="../overlay.cpp" line="245"/>
         <source>整个屏幕</source>
-        <translation>Pantalla entera</translation>
+        <translation>Pantalla completa</translation>
     </message>
     <message>
         <location filename="../platform_win.cpp" line="589"/>
@@ -81,114 +81,114 @@
     <message>
         <location filename="../skillsync.cpp" line="157"/>
         <source>请让AI工具自行更新skills或刷新路径</source>
-        <translation>Pídele a tu herramienta de IA que actualice sus habilidades o refresque los caminos.</translation>
+        <translation>Pide a tu herramienta de IA que actualice sus skills o las rutas.</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="163"/>
         <source>找不到 Skill 源目录：%1</source>
-        <translation>Directorio de fuentes de habilidades no encontrado: %1</translation>
+        <translation>No se encontró el directorio de origen de la skill: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="169"/>
         <source>无法创建 Skill 同步临时目录：%1</source>
-        <translation>No se puede crear el directorio de sincronización de habilidades temporales: %1</translation>
+        <translation>No se pudo crear el directorio temporal para sincronizar la skill: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="184"/>
         <location filename="../skillsync.cpp" line="192"/>
         <location filename="../skillsync.cpp" line="260"/>
         <source>无法创建 Skill 同步子目录：%1</source>
-        <translation>No se puede crear un subdirectorio de sincronización de habilidades: %1</translation>
+        <translation>No se pudo crear el subdirectorio para sincronizar la skill: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="198"/>
         <source>无法复制 Skill 文件：%1</source>
-        <translation>No se puede copiar el archivo de habilidades: %1</translation>
+        <translation>No se pudo copiar el archivo de la skill: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="267"/>
         <source>无法打开 Skill 文件进行写入：%1</source>
-        <translation>No se puede abrir el archivo de habilidad para escribir: %1</translation>
+        <translation>No se pudo abrir el archivo de la skill para escribir en él: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="273"/>
         <source>未能完整写入 Skill 文件：%1</source>
-        <translation>No podía terminar de escribir el archivo de habilidades: %1</translation>
+        <translation>No se terminó de escribir el archivo de la skill: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="451"/>
         <source>找不到 EditHere 随附的 Skill 目录。</source>
-        <translation>No se encontró el directorio de habilidades incluido con EditHere.</translation>
+        <translation>No se encontró el directorio de la skill incluida con EditHere.</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="460"/>
         <source>无法创建 AI 工具的 skills 目录：%1</source>
-        <translation>No se puede crear el directorio de habilidades de la herramienta de IA: %1</translation>
+        <translation>No se pudo crear el directorio de skills de la herramienta de IA: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="506"/>
         <source>无法备份现有的 Skill 目录：%1</source>
-        <translation>No se puede hacer una copia de seguridad del directorio de habilidades existente: %1</translation>
+        <translation>No se pudo hacer una copia de seguridad del directorio de la skill existente: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="516"/>
         <source>无法替换现有的 Skill 目录：%1</source>
-        <translation>No se puede sustituir el directorio de habilidades existente: %1</translation>
+        <translation>No se pudo sustituir el directorio de la skill existente: %1</translation>
     </message>
     <message>
         <location filename="../skillsync.cpp" line="528"/>
         <source>无法安装 Skill 到目标目录：%1</source>
-        <translation>No se puede instalar la habilidad en el directorio de destino: %1</translation>
+        <translation>No se pudo instalar la skill en el directorio de destino: %1</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="46"/>
         <source>读取</source>
-        <translation>Leer</translation>
+        <translation>leer</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="49"/>
         <source>写入</source>
-        <translation>Escribir</translation>
+        <translation>escribir</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="52"/>
         <source>移除</source>
-        <translation>Eliminar</translation>
+        <translation>eliminar</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="55"/>
         <source>无法读取当前用户的开机自启许可状态（Windows 错误 %1）。请检查用户权限或系统策略。</source>
-        <translation>No se pudo leer el estado de aprobación de inicio para el usuario actual (error de Windows %1). Compruebe los permisos de usuario o la política del sistema.</translation>
+        <translation>No se pudo comprobar si Windows autoriza el inicio automático para este usuario (error de Windows %1). Revisa los permisos o la directiva del sistema.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="59"/>
         <source>无法%1当前用户的开机自启项（Windows 错误 %2）。请检查用户权限或系统策略。</source>
-        <translation>No pudo %1 la entrada de inicio para el usuario actual (error de Windows %2). Compruebe los permisos de usuario o la política del sistema.</translation>
+        <translation>No se pudo %1 la entrada de inicio del usuario actual (error de Windows %2). Revisa los permisos o la directiva del sistema.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="176"/>
         <source>开机自启记录中的程序已不存在或路径无效。保持勾选并保存，即可修复为当前程序位置。</source>
-        <translation>La aplicación que se inicia en los puntos de inicio de sesión ya no existe, o su ruta no es válida. Manténgalo seleccionado y guárdelo para repararlo en la ubicación actual de la aplicación.</translation>
+        <translation>La aplicación configurada para iniciarse al iniciar sesión ya no existe o su ruta no es válida. Deja marcada la opción y guarda los cambios para actualizar la ruta.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="178"/>
         <source>Windows 已禁用此启动项。请在 Windows 设置 → 应用 → 启动中启用 EditHere；仅在此处保存不会解除系统禁用。</source>
-        <translation>Windows ha desactivado este elemento de inicio. Habilitar EditHere en Configuración de Windows → Aplicaciones → Inicio; guardar aquí no anulará la configuración del sistema.</translation>
+        <translation>Windows ha desactivado este elemento de inicio. Activa EditHere en Configuración de Windows → Aplicaciones → Inicio. Guardar aquí no cambia esa preferencia.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="180"/>
         <source>无法确认 Windows 启动项的许可状态，请在 Windows 设置 → 应用 → 启动中检查 EditHere。</source>
-        <translation>No se pudo determinar el estado de aprobación de inicio de Windows. Compruebe EditHere en Configuración de Windows → Aplicaciones → Inicio.</translation>
+        <translation>No se pudo comprobar si Windows autoriza el inicio automático. Revisa EditHere en Configuración de Windows → Aplicaciones → Inicio.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="196"/>
         <source>无法设置开机自启：应用路径必须是有效的完整 Windows 可执行文件路径。</source>
-        <translation>No se pudo habilitar el inicio de sesión: la ruta de la aplicación debe ser una ruta válida y absoluta ejecutable de Windows.</translation>
+        <translation>No se pudo activar el inicio automático. La ruta debe ser absoluta y apuntar a un ejecutable válido de Windows.</translation>
     </message>
     <message>
         <location filename="../autostart.cpp" line="202"/>
         <source>无法设置开机自启：应用路径过长，包含启动参数的命令不能超过 260 个字符。请将应用移到较短的路径。</source>
-        <translation>No se pudo habilitar el inicio de sesión al iniciar sesión: el comando, incluidos los argumentos de inicio, no debe exceder los 260 caracteres. Mueva la aplicación a un camino más corto.</translation>
+        <translation>No se pudo activar el inicio automático. El comando con sus argumentos no puede superar los 260 caracteres. Mueve la aplicación a una ruta más corta.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="206"/>
@@ -210,12 +210,12 @@
         <location filename="../layout.cpp" line="71"/>
         <location filename="../layout.cpp" line="73"/>
         <source>区域过于复杂，请减少手动切分</source>
-        <translation>La región es demasiado compleja; reducir las divisiones manuales</translation>
+        <translation>La región es demasiado compleja. Reduce el número de divisiones manuales.</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="175"/>
         <source>布局字段缺失或包含未知字段</source>
-        <translation>Los campos de diseño faltan o contienen campos desconocidos</translation>
+        <translation>Faltan campos de diseño o hay campos desconocidos</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="177"/>
@@ -255,7 +255,7 @@
     <message>
         <location filename="../layout.cpp" line="314"/>
         <source>未知缩放手柄</source>
-        <translation>Manija de cambio de tamaño desconocido</translation>
+        <translation>Control de cambio de tamaño desconocido</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="491"/>
@@ -265,32 +265,32 @@
     <message>
         <location filename="../layout.cpp" line="530"/>
         <source>布局大小或数量不正确</source>
-        <translation>El tamaño del diserso o el recuento no es válido</translation>
+        <translation>El tamaño o el número de elementos del diseño no es válido</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="537"/>
         <source>布局切片坐标或编号不正确</source>
-        <translation>Las coordenadas o índices de la rebanada del Diseño no son válidas</translation>
+        <translation>Las coordenadas o los índices de los segmentos del diseño no son válidos</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="546"/>
         <source>布局切片重复使用原图像素</source>
-        <translation>Los segmentos de disento reutilizan los píxeles de la imagen de origen</translation>
+        <translation>Los segmentos del diseño reutilizan píxeles de la imagen original</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="549"/>
         <source>布局切片未完整覆盖原图</source>
-        <translation>Las rodajas de disparo no cubren completamente la imagen de origen</translation>
+        <translation>Los segmentos del diseño no cubren toda la imagen original</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="555"/>
         <source>布局区域格式不正确</source>
-        <translation>El formato de región de Diseño no es válido</translation>
+        <translation>El formato de la región del diseño no es válido</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="560"/>
         <source>布局原始区域不正确</source>
-        <translation>La región de origen del Diseño no es válida</translation>
+        <translation>La región de origen del diseño no es válida</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="563"/>
@@ -301,22 +301,22 @@
         <location filename="../layout.cpp" line="496"/>
         <location filename="../layout.cpp" line="568"/>
         <source>布局轨迹数量超出限制</source>
-        <translation>Demasiados rastros de diseño</translation>
+        <translation>Demasiadas trazas de diseño</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="572"/>
         <source>布局轨迹坐标不正确</source>
-        <translation>Las coordenadas de traza de diseño no son válidas</translation>
+        <translation>Las coordenadas de la traza de diseño no son válidas</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="575"/>
         <source>布局轨迹区域引用无效或重复</source>
-        <translation>La referencia de la región de traza de diseño es inválida o duplicada</translation>
+        <translation>La referencia a la región de la traza no es válida o está duplicada</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="580"/>
         <source>布局轨迹原始区域不正确</source>
-        <translation>La región de origen de rastreo de trazado no es válida</translation>
+        <translation>La región de origen de la traza no es válida</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="480"/>
@@ -346,7 +346,7 @@
         <location filename="../layout.cpp" line="494"/>
         <location filename="../layout.cpp" line="610"/>
         <source>变化重复引用原图区域</source>
-        <translation>Cambios de referencia a la misma región de origen dos veces</translation>
+        <translation>Dos cambios hacen referencia a la misma región de origen</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="500"/>
@@ -382,12 +382,12 @@
     <message>
         <location filename="../layout.cpp" line="724"/>
         <source>布局轨迹数量或格式不正确</source>
-        <translation>El recuento o el formato de los trazas de trazado no es válido</translation>
+        <translation>El número o el formato de las trazas de diseño no es válido</translation>
     </message>
     <message>
         <location filename="../layout.cpp" line="729"/>
         <source>布局轨迹区域编号不正确</source>
-        <translation>El índice de la región de rastreo de trazado no es válido</translation>
+        <translation>El índice de la región de la traza de diseño no es válido</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="78"/>
@@ -430,17 +430,17 @@
     <message>
         <location filename="../model.cpp" line="158"/>
         <source>识别语言格式不正确</source>
-        <translation>Lenguar de reconocimiento no válido</translation>
+        <translation>Idioma de reconocimiento no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="161"/>
         <source>识别置信度不正确</source>
-        <translation>Confianza de reconocimiento inválida</translation>
+        <translation>Nivel de confianza del reconocimiento no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="162"/>
         <source>识别编辑标记不正确</source>
-        <translation>Bandera de edición de texto reconocido no válida</translation>
+        <translation>Indicador de edición del texto reconocido no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="165"/>
@@ -460,12 +460,12 @@
     <message>
         <location filename="../model.cpp" line="175"/>
         <source>采集日期必须是带时区的 ISO 8601 日期</source>
-        <translation>El tiempo de captura debe ser una marca de tiempo ISO 8601 con una zona horaria</translation>
+        <translation>La hora de captura debe expresarse en formato ISO 8601 con zona horaria</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="178"/>
         <source>窗口标题或应用名称不正确</source>
-        <translation>Título de ventana inválido o nombre de aplicación</translation>
+        <translation>El título de la ventana o el nombre de la aplicación no es válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="182"/>
@@ -480,7 +480,7 @@
     <message>
         <location filename="../model.cpp" line="186"/>
         <source>页面描述或来源标记不正确</source>
-        <translation>Descripción de página no válida o marcador de fuente</translation>
+        <translation>La descripción de la página o el indicador de origen no es válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="199"/>
@@ -491,7 +491,7 @@
     <message>
         <location filename="../model.cpp" line="201"/>
         <source>项目标识或日期不正确</source>
-        <translation>La identificación o fecha del proyecto no es válida</translation>
+        <translation>El identificador o la fecha del proyecto no es válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="204"/>
@@ -561,7 +561,7 @@
     <message>
         <location filename="../model.cpp" line="799"/>
         <source>有批注还没确认归属，请先选择“是，作为子批注”或“否，独立对象”。</source>
-        <translation>Algunas notas todavía tienen propiedad indecisa. Elija “Sí, como una anotación infantil” o “No, objeto separado” primero.</translation>
+        <translation>Algunas notas aún no tienen un elemento asignado. Elige primero «Sí, como anotación secundaria» o «No, como objeto independiente».</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1023"/>
@@ -581,70 +581,70 @@
     <message>
         <location filename="../model.cpp" line="1126"/>
         <source>这些批注无法用旧版原图坐标保存，请使用当前反馈格式</source>
-        <translation>Estas anotaciones no se pueden guardar con coordenadas de fuente-imagen heredadas; utilice el formato de información de revisión actual</translation>
+        <translation>Estas anotaciones no se pueden guardar con las coordenadas antiguas de la imagen original. Usa el formato actual de comentarios.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1199"/>
         <source>项目不能超过 96 MiB，未保存当前修改。请缩小图片或减少批注和分块后重试</source>
-        <translation>Un proyecto no puede exceder los 96 MiB, por lo que sus cambios no se guardaron. Reduzca la imagen o reduzca las anotaciones y los cortes, luego vuelva a intentarlo</translation>
+        <translation>No se guardaron los cambios porque el proyecto supera los 96 MiB. Reduce el tamaño de la imagen o el número de anotaciones y segmentos e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1201"/>
         <source>配套原图不能超过 48 MiB，请缩小图片后重试</source>
-        <translation>La imagen de origen complementaria no puede exceder de 48 MiB; reducir la imagen y volver a intentarla</translation>
+        <translation>La imagen original adjunta no puede superar los 48 MiB. Reduce su tamaño e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1215"/>
         <source>项目字段缺失或包含未知字段</source>
-        <translation>Los campos de proyecto faltan o contienen campos desconocidos</translation>
+        <translation>Faltan campos del proyecto o hay campos desconocidos</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1218"/>
         <source>项目缺少字段：%1</source>
-        <translation>El proyecto no está en el campo: %1</translation>
+        <translation>Falta un campo del proyecto: %1</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1243"/>
         <location filename="../model.cpp" line="1254"/>
         <location filename="../model.cpp" line="1323"/>
         <source>子批注格式不正确</source>
-        <translation>Anotación de niños malformados</translation>
+        <translation>Anotación secundaria incorrecta</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1244"/>
         <source>只有框选区域可以拥有子批注</source>
-        <translation>Solo las regiones en caja pueden poseer anotaciones infantiles</translation>
+        <translation>Solo las regiones rectangulares pueden tener anotaciones secundarias</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1249"/>
         <source>全局批注不能作为子批注</source>
-        <translation>Una nota global no puede ser una anotación infantil</translation>
+        <translation>Una nota global no puede ser una anotación secundaria</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1241"/>
         <location filename="../model.cpp" line="1366"/>
         <source>不支持这个反馈版本</source>
-        <translation>Esta versión de información de revisión no es compatible</translation>
+        <translation>Esta versión de información de los comentarios no es compatible</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1373"/>
         <source>反馈元数据格式不正确</source>
-        <translation>Los metadatos de información de revisión no son válidos</translation>
+        <translation>Los metadatos de información de los comentarios no son válidos</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1378"/>
         <source>反馈工具信息不正确</source>
-        <translation>La información de la herramienta de información de revisión no es válida</translation>
+        <translation>Los datos de la herramienta que generó los comentarios no son válidos</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1383"/>
         <source>反馈导出日期必须是带时区的 ISO 8601 日期</source>
-        <translation>La fecha de exportación de información de revisión debe ser una marca de tiempo ISO 8601 con una zona horaria</translation>
+        <translation>La fecha de exportación de los comentarios debe expresarse en formato ISO 8601 con zona horaria</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1390"/>
         <source>采集上下文需要当前反馈格式</source>
-        <translation>El contexto de captura requiere el formato de información de revisión actual</translation>
+        <translation>El contexto de captura requiere el formato actual de comentarios</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1391"/>
@@ -688,7 +688,7 @@
     <message>
         <location filename="../model.cpp" line="1432"/>
         <source>图片转换失败</source>
-        <translation>Conversión de imagen fallada</translation>
+        <translation>No se pudo convertir la imagen</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1437"/>
@@ -698,12 +698,12 @@
     <message>
         <location filename="../model.cpp" line="1442"/>
         <source>内嵌原图尺寸超出限制</source>
-        <translation>El tamaño de la imagen de origen incrustado excede el límite</translation>
+        <translation>El tamaño de la imagen original incrustada supera el límite</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1448"/>
         <source>内嵌原图尺寸不正确</source>
-        <translation>El tamaño de la imagen de origen incrustado no es válido</translation>
+        <translation>El tamaño de la imagen original incrustada no es válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1451"/>
@@ -718,12 +718,12 @@
     <message>
         <location filename="../model.cpp" line="1461"/>
         <source>不支持这个原图模式</source>
-        <translation>Modo de imagen no soportado</translation>
+        <translation>Modo de imagen no admitido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1465"/>
         <source>不支持这个原图类型</source>
-        <translation>Tipo de imagen no soportada</translation>
+        <translation>Tipo de imagen no admitido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1468"/>
@@ -739,19 +739,19 @@
     <message>
         <location filename="../model.cpp" line="1473"/>
         <source>原图校验值格式不正确</source>
-        <translation>Formato de suma de comprobación de imagen no válida</translation>
+        <translation>Formato de suma de comprobación de la imagen no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1032"/>
         <location filename="../model.cpp" line="1480"/>
         <location filename="../model.cpp" line="1823"/>
         <source>标注示意图文件名不正确</source>
-        <translation>Nombre de archivo de vista previa numerado no válido</translation>
+        <translation>Nombre de archivo de la vista previa numerada no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1490"/>
         <source>不支持这个原图编码</source>
-        <translation>Codificación de imagen original no soportada</translation>
+        <translation>Codificación de la imagen original no admitida</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1494"/>
@@ -771,12 +771,12 @@
     <message>
         <location filename="../model.cpp" line="1518"/>
         <source>原图尺寸与反馈不一致</source>
-        <translation>Las dimensiones originales de la imagen no coinciden con la información de revisión</translation>
+        <translation>Las dimensiones originales de la imagen no coinciden con la información de los comentarios</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1538"/>
         <source>此反馈未内嵌原图，请同时提供对应原图</source>
-        <translation>Esta información de revisión no incrusta el original; proporcionar la imagen coincidente</translation>
+        <translation>Los comentarios no incluyen la imagen original. Selecciona la imagen correspondiente.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1543"/>
@@ -786,7 +786,7 @@
     <message>
         <location filename="../model.cpp" line="1545"/>
         <source>设计反馈</source>
-        <translation>Retroalimentación de diseño</translation>
+        <translation>Comentarios sobre el diseño</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1227"/>
@@ -814,7 +814,7 @@
         <location filename="../model.cpp" line="1278"/>
         <location filename="../model.cpp" line="1575"/>
         <source>对象源区域尺寸不正确</source>
-        <translation>Dimensiones de la fuente de objeto no válida</translation>
+        <translation>Las dimensiones de origen del objeto no son válidas</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1238"/>
@@ -831,7 +831,7 @@
     <message>
         <location filename="../model.cpp" line="1605"/>
         <source>识别文字需要当前区域反馈格式</source>
-        <translation>El texto reconocido requiere el formato de información de revisión regional actual</translation>
+        <translation>El texto reconocido requiere el formato actual de comentarios por región</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1612"/>
@@ -851,7 +851,7 @@
     <message>
         <location filename="../model.cpp" line="1640"/>
         <source>对象源区域超出画布</source>
-        <translation>La fuente del objeto está fuera del lienzo</translation>
+        <translation>La región de origen del objeto está fuera del lienzo</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1645"/>
@@ -874,7 +874,7 @@
         <location filename="../model.cpp" line="1635"/>
         <location filename="../model.cpp" line="1693"/>
         <source>全局批注不能关联移动</source>
-        <translation>Una anotación global no puede hacerse referencia a un movimiento</translation>
+        <translation>Una anotación global no puede hacer referencia a un movimiento</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1631"/>
@@ -907,7 +907,7 @@
     <message>
         <location filename="../model.cpp" line="1796"/>
         <source>框标注格式不正确</source>
-        <translation>El formato de anotación de caja no es válido</translation>
+        <translation>El formato de la anotación rectangular no es válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1852"/>
@@ -922,7 +922,7 @@
     <message>
         <location filename="../model.cpp" line="136"/>
         <source>不支持或无法识别的图片格式</source>
-        <translation>Formato de imagen no admitido o no reconocida.</translation>
+        <translation>Formato de imagen no admitido o no reconocido.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="137"/>
@@ -948,7 +948,7 @@
         <location filename="../model.cpp" line="1836"/>
         <location filename="../model.cpp" line="1929"/>
         <source>请将 JSON 与原图 %1 放在同一目录</source>
-        <translation>Coloque el JSON y la imagen de origen %1 en la misma carpeta</translation>
+        <translation>Coloca el JSON y la imagen original %1 en la misma carpeta</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1886"/>
@@ -963,7 +963,7 @@
     <message>
         <location filename="../model.cpp" line="1894"/>
         <source>项目坐标或布局格式不正确</source>
-        <translation>Las coordenadas del proyecto o el formato de diseño no son válidas</translation>
+        <translation>Las coordenadas del proyecto o el formato del diseño no son válidos</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1898"/>
@@ -1011,7 +1011,7 @@
         <location filename="../model.cpp" line="1409"/>
         <location filename="../model.cpp" line="1481"/>
         <source>内嵌图片必须是支持的图片 data URL</source>
-        <translation>La imagen incrustada debe ser una URL de datos de imagen soportada</translation>
+        <translation>La imagen incrustada debe ser una URL de datos de imagen compatible</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1477"/>
@@ -1021,7 +1021,7 @@
     <message>
         <location filename="../model.cpp" line="1818"/>
         <source>请将 JSON 与标注示意图放在同一目录</source>
-        <translation>Mantenga la vista previa JSON y numerada en la misma carpeta</translation>
+        <translation>Guarda el JSON y la vista previa numerada en la misma carpeta</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1820"/>
@@ -1036,7 +1036,7 @@
     <message>
         <location filename="../model.cpp" line="1840"/>
         <source>无法读取反馈原图，图片最多 48 MiB</source>
-        <translation>No se pudo leer el original de la información de revisión; las imágenes están limitadas a 48 MiB</translation>
+        <translation>No se pudo leer la imagen original de los comentarios. El límite es de 48 MiB por imagen.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1941"/>
@@ -1068,12 +1068,12 @@
     <message>
         <location filename="../model.cpp" line="1983"/>
         <source>所属组件格式不正确</source>
-        <translation>Componente parental malformado</translation>
+        <translation>Componente principal incorrecto</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1990"/>
         <source>所属组件状态不正确</source>
-        <translation>Estado de componente parental no válido</translation>
+        <translation>Estado del componente principal no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2003"/>
@@ -1088,17 +1088,17 @@
     <message>
         <location filename="../model.cpp" line="2011"/>
         <source>点标注不能带框坐标</source>
-        <translation>Una anotación de punto no puede llevar coordenadas de caja</translation>
+        <translation>Una anotación de punto no puede tener coordenadas de rectángulo</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2017"/>
         <source>框标注不能带点坐标</source>
-        <translation>Una anotación de caja no puede llevar coordenadas de punto</translation>
+        <translation>Una anotación rectangular no puede tener coordenadas de punto</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2036"/>
         <source>文件保存失败（%1：%2），请检查目录权限和剩余空间</source>
-        <translation>No se pudo guardar el archivo (%1: %2). Compruebe los permisos de carpeta y el espacio libre</translation>
+        <translation>No se pudo guardar el archivo (%1: %2). Comprueba los permisos de la carpeta y el espacio disponible.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2037"/>
@@ -1108,17 +1108,17 @@
     <message>
         <location filename="../model.cpp" line="2153"/>
         <source>探索     收藏     关于</source>
-        <translation>Explorar Guardado Acerca de</translation>
+        <translation>Explorar   Guardados   Acerca de</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2155"/>
         <source>为日常，留一点空白。</source>
-        <translation>Deje un poco de espacio en blanco para cada día.</translation>
+        <translation>Deja un espacio en blanco para cada día.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2158"/>
         <source>点选这里，写下你希望改变的细节。</source>
-        <translation>Haga clic aquí y escriba el detalle que desea cambiar.</translation>
+        <translation>Haz clic aquí y escribe qué detalle quieres cambiar.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2163"/>
@@ -1138,7 +1138,7 @@
     <message>
         <location filename="../model.cpp" line="2164"/>
         <source>慢一点的午后</source>
-        <translation>Una tarde más lenta</translation>
+        <translation>Una tarde tranquila</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2187"/>
@@ -1148,14 +1148,14 @@
     <message>
         <location filename="../model.cpp" line="2190"/>
         <source>© FIELDNOTES · 示例图片，仅用于体验批注</source>
-        <translation>© FIELDNOTES · Imagen de muestra, para probar solo anotaciones</translation>
+        <translation>© FIELDNOTES · Imagen de muestra para probar las anotaciones</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2202"/>
         <location filename="../model.cpp" line="2215"/>
         <location filename="../model.cpp" line="2219"/>
         <source>预览图片过大，请保存项目</source>
-        <translation>La imagen de vista previa es demasiado grande; guarde el proyecto en su lugar</translation>
+        <translation>La vista previa es demasiado grande. Guarda el proyecto.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="2266"/>
@@ -1170,7 +1170,7 @@
     <message>
         <location filename="../platform_mac.mm" line="96"/>
         <source>请在系统设置 → 隐私与安全性 → 屏幕录制中允许 EditHere，然后重试。</source>
-        <translation>Permitir EditHere en Configuración del sistema → Privacidad y seguridad → Grabación de pantalla, y luego volver a intentarlo.</translation>
+        <translation>Autoriza a EditHere en Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla y vuelve a intentarlo.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="217"/>
@@ -1182,7 +1182,7 @@
         <location filename="../platform_mac.mm" line="517"/>
         <location filename="../platform_mac.mm" line="552"/>
         <source>长截图屏幕已断开或显示设置已改变，请重新截图。</source>
-        <translation>La pantalla de captura se desconectó o se cambió la configuración. Tome una nueva captura de pantalla.</translation>
+        <translation>Se ha desconectado la pantalla o ha cambiado su configuración. Haz otra captura.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="285"/>
@@ -1196,23 +1196,23 @@
     <message>
         <location filename="../platform_mac.mm" line="402"/>
         <source>长截图需要在 macOS 桌面会话中运行。</source>
-        <translation>La captura de desplazamiento requiere una sesión de escritorio macOS.</translation>
+        <translation>La captura con desplazamiento requiere una sesión de escritorio macOS.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="416"/>
         <source>自动滚动需要辅助功能权限。请在系统设置 → 隐私与安全性 → 辅助功能中允许 EditHere；也可继续手动滚动。</source>
-        <translation>El desplazamiento automático requiere permiso de accesibilidad. Permitir EditHere en Configuración del sistema → Privacidad y seguridad → Accesibilidad, o continuar el desplazamiento manualmente.</translation>
+        <translation>El desplazamiento automático requiere permiso de accesibilidad. Autoriza a EditHere en Ajustes del Sistema → Privacidad y seguridad → Accesibilidad o desplázate manualmente.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="495"/>
         <source>无法创建 macOS 滚动事件，请继续手动滚动。</source>
-        <translation>No se puede crear un evento de desplazamiento macOS. Continúe desplazándose manualmente.</translation>
+        <translation>No se pudo generar un evento de desplazamiento en macOS. Sigue desplazándote manualmente.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="528"/>
         <location filename="../platform_mac.mm" line="679"/>
         <source>macOS 屏幕采集超时，请检查屏幕录制权限后重试。</source>
-        <translation>Captura de pantalla de macOS tiempo de tiempo. Compruebe el permiso de grabación de pantalla y vuelva a intentar.</translation>
+        <translation>Se agotó el tiempo de espera de la captura en macOS. Comprueba el permiso de grabación de pantalla e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="213"/>
@@ -1220,7 +1220,7 @@
         <location filename="../platform_mac.mm" line="592"/>
         <location filename="../platform_mac.mm" line="686"/>
         <source>无法获取屏幕，请检查屏幕录制权限</source>
-        <translation>No se pudo capturar la pantalla. Compruebe el permiso de grabación de pantalla.</translation>
+        <translation>No se pudo capturar la pantalla. Comprueba el permiso de grabación de pantalla.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="637"/>
@@ -1277,7 +1277,7 @@
     <message>
         <location filename="../settings.cpp" line="112"/>
         <source>打开图片或项目</source>
-        <translation>Imagen o proyecto abierto</translation>
+        <translation>Abrir imagen o proyecto</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="113"/>
@@ -1319,12 +1319,12 @@
     <message>
         <location filename="../settings.cpp" line="113"/>
         <source>贴图（剪贴板）</source>
-        <translation>Imagen del portapapeles de Pin</translation>
+        <translation>Fijar imagen del portapapeles</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="114"/>
         <source>隐藏 / 显示所有贴图</source>
-        <translation>Ocultar / mostrar todas las imágenes pinadas</translation>
+        <translation>Ocultar o mostrar todas las imágenes fijadas</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="115"/>
@@ -1348,17 +1348,17 @@
         <location filename="../settings.cpp" line="119"/>
         <location filename="../settings.cpp" line="128"/>
         <source>文字识别</source>
-        <translation>Reconocimiento de texto</translation>
+        <translation>Reconocer texto</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="120"/>
         <source>取色</source>
-        <translation>Elige un color</translation>
+        <translation>Elegir color</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="121"/>
         <source>长截图</source>
-        <translation>Captura de desplazamiento</translation>
+        <translation>Captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="122"/>
@@ -1378,12 +1378,12 @@
     <message>
         <location filename="../settings.cpp" line="129"/>
         <source>向左旋转 90°</source>
-        <translation>Gire a la izquierda 90°</translation>
+        <translation>Girar 90° a la izquierda</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="130"/>
         <source>向右旋转 90°</source>
-        <translation>Gire a la derecha 90°</translation>
+        <translation>Girar 90° a la derecha</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="131"/>
@@ -1458,7 +1458,7 @@
     <message>
         <location filename="../settings.cpp" line="128"/>
         <source>框选标注</source>
-        <translation>Caja</translation>
+        <translation>Rectángulo</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="129"/>
@@ -1483,12 +1483,12 @@
     <message>
         <location filename="../settings.cpp" line="138"/>
         <source>复制 JSON 内容</source>
-        <translation>Copie el contenido de JSON</translation>
+        <translation>Copiar contenido JSON</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="141"/>
         <source>重新截图</source>
-        <translation>Retomar captura de pantalla</translation>
+        <translation>Repetir captura de pantalla</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="142"/>
@@ -1508,67 +1508,67 @@
     <message>
         <location filename="../settings.cpp" line="169"/>
         <source>请选择有效的更新源。</source>
-        <translation>Elija una fuente de actualización válida.</translation>
+        <translation>Elige una fuente de actualización válida.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="171"/>
         <source>请选择有效的 API 提供商。</source>
-        <translation>Seleccione un proveedor de API válido.</translation>
+        <translation>Selecciona un proveedor de API válido.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="173"/>
         <source>系统提示词过长，请精简到 20000 字以内。</source>
-        <translation>El indicador del sistema es demasiado largo; manténlo por debajo de 20,000 caracteres.</translation>
+        <translation>El mensaje del sistema es demasiado largo. Usa menos de 20 000 caracteres.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="176"/>
         <source>API 配置无效，请检查服务地址、协议和超时时间。</source>
-        <translation>Configuración de API no válida. Compruebe la URL, el protocolo y el tiempo de espera.</translation>
+        <translation>Configuración de API no válida. Comprueba la URL, el protocolo y el tiempo de espera.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="179"/>
         <source>请选择有效的托盘动作。</source>
-        <translation>Elija una acción de bandeja válida.</translation>
+        <translation>Elige una acción válida para la bandeja del sistema.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="181"/>
         <source>请选择有效的外观模式。</source>
-        <translation>Elija un modo de apariencia válido.</translation>
+        <translation>Elige un modo de apariencia válido.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="183"/>
         <source>请选择有效的界面语言。</source>
-        <translation>Elija un idioma de interfaz válido.</translation>
+        <translation>Elige un idioma de interfaz válido.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="185"/>
         <source>请选择有效的原图导出模式。</source>
-        <translation>Elija un modo de exportación de imágenes válido.</translation>
+        <translation>Elige un modo de exportación de imágenes válido.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="187"/>
         <source>请选择有效的默认标注工具。</source>
-        <translation>Elija una herramienta de anotación predeterminada válida.</translation>
+        <translation>Elige una herramienta de anotación predeterminada válida.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="194"/>
         <source>反馈临时目录必须是绝对路径。</source>
-        <translation>La carpeta temporal de información de revisión debe ser una ruta absoluta.</translation>
+        <translation>La carpeta temporal de información de los comentarios debe ser una ruta absoluta.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="196"/>
         <source>反馈临时目录不能指向一个已有文件。</source>
-        <translation>La carpeta temporal de información de revisión no puede apuntar a un archivo existente.</translation>
+        <translation>La carpeta temporal de información de los comentarios no puede apuntar a un archivo existente.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="199"/>
         <source>请选择有效的长截图方向。</source>
-        <translation>Elija una dirección de captura de desplazamiento válida.</translation>
+        <translation>Elige una dirección de captura con desplazamiento válida.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="204"/>
         <source>快捷键配置不完整，请恢复默认后重试。</source>
-        <translation>La configuración de acceso directo está incompleta. Restaurar los valores predeterminados y volver a intentarlo.</translation>
+        <translation>Faltan atajos de teclado. Restaura los valores predeterminados e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="209"/>
@@ -1578,7 +1578,7 @@
     <message>
         <location filename="../settings.cpp" line="215"/>
         <source>“%1”快捷键需要包含 Ctrl、Alt 或 Command / Win，或使用 F1–F24、Print Screen。</source>
-        <translation>El acceso directo “%1” debe incluir Ctrl, Alt o Comando / Ganar, o usar F1–F24 o Pantalla de Impresión.</translation>
+        <translation>El atajo «%1» debe incluir Ctrl, Alt, Comando o Win, o usar F1–F24 o Impr Pant.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="219"/>
@@ -1588,7 +1588,7 @@
     <message>
         <location filename="../settings.cpp" line="224"/>
         <source>包含无法识别的快捷键配置。</source>
-        <translation>Contiene una configuración de acceso directo no reconocida.</translation>
+        <translation>Hay un ajuste de atajo de teclado desconocido.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="416"/>
@@ -1599,12 +1599,12 @@
     <message>
         <location filename="../settings.cpp" line="482"/>
         <source>无法保存设置，请检查配置文件的访问权限。</source>
-        <translation>No se pudo guardar la configuración. Compruebe los permisos de acceso del archivo de configuración.</translation>
+        <translation>No se pudo guardar la configuración. Comprueba los permisos de acceso del archivo de configuración.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="507"/>
         <source>无法保存引导状态，请检查配置文件的访问权限。</source>
-        <translation>No se pudo salvar el estado guía. Compruebe los permisos de acceso del archivo de configuración.</translation>
+        <translation>No se pudo guardar el estado de la guía. Comprueba los permisos del archivo de configuración.</translation>
     </message>
     <message>
         <location filename="../capturesession.cpp" line="57"/>
@@ -1629,23 +1629,23 @@
     <message>
         <location filename="../autostart_linux.cpp" line="67"/>
         <source>程序位置已改变，保存开机启动设置可刷新路径。</source>
-        <translation>La aplicación se ha movido. Guarde la configuración de inicio de sesión para actualizar su ruta.</translation>
+        <translation>La aplicación ha cambiado de ubicación. Guarda los ajustes de inicio automático para actualizar su ruta.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="51"/>
         <source>快捷键授权已取消。</source>
-        <translation>La autorización de acceso directo fue cancelada.</translation>
+        <translation>Se canceló la autorización del atajo de teclado.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="161"/>
         <location filename="../platform_linux.cpp" line="365"/>
         <source>屏幕布局或缩放已改变，请重新开始长截图。</source>
-        <translation>El diseño de la pantalla o la escala cambiaron. Iniciar una nueva captura de desplazamiento.</translation>
+        <translation>Ha cambiado la disposición de las pantallas o la escala. Inicia otra captura con desplazamiento.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="312"/>
         <source>截图快捷键（由桌面授权管理）</source>
-        <translation>Acceso directo de captura de pantalla (gestionado por autorización de escritorio)</translation>
+        <translation>Atajo de captura de pantalla (gestionado por el escritorio)</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="312"/>
@@ -1671,7 +1671,7 @@
     <message>
         <location filename="../scroll_wayland.cpp" line="37"/>
         <source>Wayland 长截图使用已授权的屏幕共享流。请手动滚动；自动滚动需要额外的远程桌面输入授权，此版本未启用。</source>
-        <translation>La captura de desplazamiento Wayland utiliza un flujo de pantalla compartido autorizado. Desplácese manualmente; el desplazamiento automático requiere permiso de entrada de Escritorio remoto adicional, que esta versión no solicita.</translation>
+        <translation>La captura con desplazamiento en Wayland utiliza la pantalla compartida con tu autorización. Desplázate manualmente. El desplazamiento automático necesita un permiso adicional de control remoto que esta versión no solicita.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="74"/>
@@ -1684,7 +1684,7 @@
     <message>
         <location filename="../scroll_wayland.cpp" line="75"/>
         <source>屏幕共享授权失败，请确认桌面支持 ScreenCast Portal 和 PipeWire。</source>
-        <translation>La autorización para compartir pantallas falló. Asegúrese de que su escritorio admita ScreenCast Portal y PipeWire.</translation>
+        <translation>No se pudo autorizar la pantalla compartida. Comprueba que tu escritorio admita el portal ScreenCast y PipeWire.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="88"/>
@@ -1697,13 +1697,13 @@
         <location filename="../scroll_wayland.cpp" line="93"/>
         <location filename="../scroll_wayland.cpp" line="113"/>
         <source>无法连接已授权的 PipeWire 屏幕流。</source>
-        <translation>No se puede conectar a la secuencia de pantallas de PipeWire autorizada.</translation>
+        <translation>No se pudo establecer la conexión con el flujo de pantalla autorizado de PipeWire.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="154"/>
         <location filename="../scroll_wayland.cpp" line="167"/>
         <source>屏幕共享流已断开。</source>
-        <translation>El flujo de pantalla compartida desconectado.</translation>
+        <translation>Se ha desconectado el flujo de pantalla compartida.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="173"/>
@@ -1718,7 +1718,7 @@
     <message>
         <location filename="../scroll_wayland.cpp" line="275"/>
         <source>截图授权失败，请确认桌面已安装截图 Portal。</source>
-        <translation>La autorización de captura de pantalla falló. Compruebe que el portal de captura de pantalla del escritorio está instalado.</translation>
+        <translation>La autorización de captura de pantalla falló. Comprueba que el portal de captura de pantalla del escritorio está instalado.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="284"/>
@@ -1738,23 +1738,23 @@
     <message>
         <location filename="../scroll_wayland.cpp" line="333"/>
         <source>共享屏幕的位置与当前显示布局不一致，请重新选择屏幕。</source>
-        <translation>La posición del monitor compartido no coincide con el diseño de pantalla actual. Seleccione el monitor de nuevo.</translation>
+        <translation>La posición del monitor compartido no coincide con el diseño de pantalla actual. Selecciona el monitor de nuevo.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="392"/>
         <location filename="../scroll_wayland.cpp" line="626"/>
         <source>此安装未包含 PipeWire 支持，Wayland 仅支持普通截图。</source>
-        <translation>Esta instalación no incluye el soporte de PipeWire. Solo las capturas de pantalla ordinarias están disponibles en Wayland.</translation>
+        <translation>Esta instalación no incluye PipeWire. En Wayland solo están disponibles las capturas normales.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="410"/>
         <source>屏幕共享返回了不同的会话，已取消采集。</source>
-        <translation>Compartir la pantalla devolvió una sesión diferente. La captura fue cancelada.</translation>
+        <translation>Se canceló la captura porque se recibió otra sesión de pantalla compartida.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="442"/>
         <source>屏幕共享没有返回单个显示器视频流，请重新选择一个屏幕。</source>
-        <translation>El uso compartido de pantalla no devolvió una sola secuencia de monitor. Seleccione un monitor de nuevo.</translation>
+        <translation>No se recibió el flujo de un único monitor. Vuelve a seleccionar uno.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="461"/>
@@ -1765,45 +1765,45 @@
     <message>
         <location filename="../scroll_wayland.cpp" line="471"/>
         <source>屏幕共享没有提供可读取的像素，请检查桌面的 PipeWire 支持。</source>
-        <translation>El uso compartido de pantalla no proporciona píxeles legibles. Compruebe el soporte de PipeWire de su escritorio.</translation>
+        <translation>No se pueden leer los píxeles de la pantalla compartida. Comprueba que tu escritorio admita PipeWire.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="483"/>
         <source>共享屏幕的布局已改变，请重新截图。</source>
-        <translation>El diseño de la pantalla compartida cambió. Tome una nueva captura de pantalla.</translation>
+        <translation>El diseño de la pantalla compartida cambió. Haz otra captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="489"/>
         <source>共享屏幕的像素尺寸已改变或与显示器不一致，请重新截图。</source>
-        <translation>Las dimensiones de píxeles del monitor compartido cambiaron o no coinciden con la pantalla. Tome una nueva captura de pantalla.</translation>
+        <translation>Las dimensiones de píxeles del monitor compartido cambiaron o no coinciden con la pantalla. Haz otra captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="518"/>
         <location filename="../scroll_wayland.cpp" line="644"/>
         <source>屏幕共享已结束，请重新截图。</source>
-        <translation>El uso compartido de pantalla terminó. Tome una nueva captura de pantalla.</translation>
+        <translation>El uso compartido de pantalla terminó. Haz otra captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="551"/>
         <location filename="../scroll_wayland.cpp" line="574"/>
         <source>屏幕共享会话或选区已改变，请重新截图。</source>
-        <translation>La sesión de compartir pantalla o la región de captura cambiaron. Tome una nueva captura de pantalla.</translation>
+        <translation>La sesión de compartir pantalla o la región de captura cambiaron. Haz otra captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="561"/>
         <location filename="../scroll_wayland.cpp" line="577"/>
         <source>画面读取已取消。</source>
-        <translation>La lectura del marco fue cancelada.</translation>
+        <translation>Se canceló la lectura del fotograma.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="593"/>
         <source>屏幕共享没有提供新的画面，请确认共享仍在进行。</source>
-        <translation>El uso compartido de pantalla no proporciona un nuevo marco. Asegúrese de que compartir sigue activo.</translation>
+        <translation>No se reciben nuevos fotogramas. Comprueba que sigues compartiendo la pantalla.</translation>
     </message>
     <message>
         <location filename="../scroll_wayland.cpp" line="624"/>
         <source>长截图需要正在共享的显示器。请重新截图并在系统授权窗口中选择一个屏幕。</source>
-        <translation>La captura de desplazamiento requiere un monitor compartido activo. Tome una nueva captura de pantalla y seleccione un monitor en el cuadro de diálogo de autorización del sistema.</translation>
+        <translation>La captura con desplazamiento requiere un monitor compartido activo. Haz otra captura de pantalla y seleccione un monitor en el cuadro de diálogo de autorización del sistema.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="413"/>
@@ -1823,7 +1823,7 @@
     <message>
         <location filename="../platform_win.cpp" line="301"/>
         <source>滚动窗口暂时无法接收输入，请先关闭它的弹出对话框。</source>
-        <translation>La ventana de desplazamiento no puede recibir la entrada. Cierra su diálogo primero.</translation>
+        <translation>La ventana no acepta el desplazamiento. Cierra primero su cuadro de diálogo.</translation>
     </message>
     <message>
         <location filename="../platform_win.cpp" line="601"/>
@@ -1835,12 +1835,12 @@
         <location filename="../platform_mac.mm" line="484"/>
         <location filename="../platform_win.cpp" line="307"/>
         <source>滚动步长或屏幕坐标无效。</source>
-        <translation>El paso de desplazamiento o las coordenadas de la pantalla no son válidas.</translation>
+        <translation>El paso de desplazamiento o las coordenadas de la pantalla no son válidos.</translation>
     </message>
     <message>
         <location filename="../platform_win.cpp" line="321"/>
         <source>目标窗口以更高权限运行，Windows 阻止了滚动输入。请用相同权限运行两个应用。</source>
-        <translation>Windows bloqueó la entrada de desplazamiento a una aplicación con privilegios más altos. Ejecute ambas aplicaciones con los mismos privilegios.</translation>
+        <translation>Windows bloqueó la entrada de desplazamiento a una aplicación con privilegios más altos. Ejecuta ambas aplicaciones con los mismos privilegios.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="442"/>
@@ -1857,12 +1857,12 @@
         <location filename="../platform_mac.mm" line="522"/>
         <location filename="../platform_win.cpp" line="331"/>
         <source>长截图区域无效或过大。</source>
-        <translation>La región de captura de desplazamiento es inválida o demasiado grande.</translation>
+        <translation>La región de captura con desplazamiento es inválida o demasiado grande.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="52"/>
         <source>桌面不支持快捷键授权，请在托盘菜单中使用相应操作。</source>
-        <translation>El escritorio no admite la autorización de acceso directo. Utilice la acción correspondiente en el menú de la bandeja.</translation>
+        <translation>El escritorio no admite la autorización de atajos de teclado. Usa la acción correspondiente del menú de la bandeja.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="320"/>
@@ -1885,24 +1885,24 @@
     <message>
         <location filename="../platform_linux.cpp" line="431"/>
         <source>请先松开修饰键和鼠标按键，再使用自动滚动。</source>
-        <translation>Suelte las teclas del modificador y los botones del ratón antes de usar el desplazamiento automático.</translation>
+        <translation>Suelta las teclas modificadoras y los botones del ratón antes de usar el desplazamiento automático.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="460"/>
         <location filename="../platform_mac.mm" line="284"/>
         <location filename="../platform_win.cpp" line="391"/>
         <source>无法读取长截图区域，请检查屏幕采集权限。</source>
-        <translation>No se puede capturar la región seleccionada. Compruebe los permisos de captura de pantalla.</translation>
+        <translation>No se puede capturar la región seleccionada. Comprueba los permisos de captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="26"/>
         <source>视频项目字段缺失或包含未知字段</source>
-        <translation>El proyecto de vídeo tiene campos desconocidos o faltantes</translation>
+        <translation>Faltan campos en el proyecto de vídeo o hay campos desconocidos</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="29"/>
         <source>视频项目缺少字段：%1</source>
-        <translation>El proyecto de vídeo no tiene campo: %1</translation>
+        <translation>Falta un campo del proyecto de vídeo: %1</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="46"/>
@@ -1912,12 +1912,12 @@
     <message>
         <location filename="../videoproject.cpp" line="51"/>
         <source>视频项目不能超过 512 MiB，请减少标注帧或缩小截图后重试</source>
-        <translation>Un proyecto de vídeo no puede superar los 512 MiB. Reduzca los fotogramas anotados o las capturas de pantalla encogidas y vuelva a intentarlo</translation>
+        <translation>El proyecto de vídeo no puede superar los 512 MiB. Reduce el número de fotogramas anotados o el tamaño de las capturas e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="56"/>
         <source>视频帧标识必须能用于安全的图片文件名</source>
-        <translation>El identificador de fotograma de vídeo debe ser seguro de usar en un nombre de archivo de imagen</translation>
+        <translation>El identificador del fotograma debe poder usarse en un nombre de archivo de imagen</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="79"/>
@@ -1938,7 +1938,7 @@
     <message>
         <location filename="../videoproject.cpp" line="95"/>
         <source>标注帧时间超出视频范围</source>
-        <translation>La marca de tiempo de fotogramas anotada está fuera de la duración del vídeo</translation>
+        <translation>La marca de tiempo del fotograma anotado queda fuera del intervalo del vídeo</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="100"/>
@@ -1948,7 +1948,7 @@
     <message>
         <location filename="../videoproject.cpp" line="102"/>
         <source>视频项目包含重复的帧标识或时间戳</source>
-        <translation>El proyecto de vídeo contiene identificadores de fotogramas duplicados o marcas de tiempo</translation>
+        <translation>El proyecto de vídeo contiene identificadores de fotograma o marcas de tiempo duplicados</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="108"/>
@@ -1959,7 +1959,7 @@
         <location filename="../videoproject.cpp" line="117"/>
         <location filename="../videoproject.cpp" line="312"/>
         <source>标注帧总像素超过 1.28 亿，请减少标注帧或缩小截图</source>
-        <translation>Los fotogramas anotados superan los 128 millones de píxeles en total. Reduzca los marcos o las capturas de pantalla retráctiles</translation>
+        <translation>Los fotogramas anotados superan los 128 millones de píxeles en total. Reduce el número de fotogramas o el tamaño de las capturas</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="119"/>
@@ -1976,12 +1976,12 @@
     <message>
         <location filename="../videoproject.cpp" line="136"/>
         <source>视频项目 JSON 格式不正确</source>
-        <translation>El vídeo proyecto JSON formato no es válido</translation>
+        <translation>El formato JSON del proyecto de vídeo no es válido</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="145"/>
         <source>视频反馈工具或导出日期不正确</source>
-        <translation>El identificador de la herramienta de información de revisión de vídeo o la fecha de exportación no es válida</translation>
+        <translation>El identificador de la herramienta de comentarios de vídeo o la fecha de exportación no es válido</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="147"/>
@@ -1997,12 +1997,12 @@
     <message>
         <location filename="../videoproject.cpp" line="161"/>
         <source>视频反馈的帧或批注数量超出限制</source>
-        <translation>El marco de información de revisión de vídeo o el recuento de anotaciones excede el límite</translation>
+        <translation>El número de fotogramas o anotaciones de los comentarios del vídeo supera el límite</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="164"/>
         <source>视频反馈帧尺寸或总像素超出限制</source>
-        <translation>Las dimensiones del fotograma de información de revisión de vídeo o el recuento total de píxeles exceden el límite</translation>
+        <translation>Las dimensiones de los fotogramas o el número total de píxeles de los comentarios del vídeo superan el límite</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="171"/>
@@ -2018,12 +2018,12 @@
     <message>
         <location filename="../videoproject.cpp" line="183"/>
         <source>视频反馈包含重复、无效或不一致的帧时间或标识</source>
-        <translation>La información de revisión de vídeo contiene marcas de tiempo o identificadores duplicados, inválidos o inconsistentes</translation>
+        <translation>La información de los comentarios de vídeo contiene marcas de tiempo o identificadores duplicados, inválidos o inconsistentes</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="185"/>
         <source>视频帧反馈格式不正确</source>
-        <translation>Formato de información de revisión de fotograma de vídeo no válido</translation>
+        <translation>Formato de información de los comentarios de fotograma de vídeo no válido</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="192"/>
@@ -2033,7 +2033,7 @@
     <message>
         <location filename="../videoproject.cpp" line="193"/>
         <source>内嵌或无图模式不能声明视频帧原图文件</source>
-        <translation>Incrustado y ninguno de los modos no puede declarar un archivo de imagen de fotograma</translation>
+        <translation>Los modos «incrustado» y «ninguno» no permiten especificar un archivo de imagen para el fotograma</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="194"/>
@@ -2043,12 +2043,12 @@
     <message>
         <location filename="../videoproject.cpp" line="196"/>
         <source>视频反馈只能包含有批注或移动的对象帧</source>
-        <translation>La información de revisión de vídeo solo puede contener fotogramas con objetos anotados o movidos</translation>
+        <translation>La información de los comentarios de vídeo solo puede contener fotogramas con objetos anotados o movidos</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="199"/>
         <source>视频反馈图片尺寸与视频信息不一致</source>
-        <translation>Las dimensiones de la imagen de información de revisión de vídeo no coinciden con los metadatos de vídeo</translation>
+        <translation>Las dimensiones de la imagen de información de los comentarios de vídeo no coinciden con los metadatos de vídeo</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="223"/>
@@ -2068,32 +2068,32 @@
     <message>
         <location filename="../videoproject.cpp" line="264"/>
         <source>视频信息或标注帧列表格式不正确</source>
-        <translation>Los metadatos de vídeo o el formato de lista de fotogramas anotado no son válidos</translation>
+        <translation>Los metadatos del vídeo o el formato de la lista de fotogramas anotados no son válidos</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="295"/>
         <source>标注帧时间不一致或超出视频范围</source>
-        <translation>Las marcas de tiempo de fotogramas anotadas son inconsistentes o están fuera de la duración del vídeo</translation>
+        <translation>Las marcas de tiempo de los fotogramas anotados son incoherentes o quedan fuera del intervalo del vídeo</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="298"/>
         <source>视频项目包含无效或重复的帧标识或时间戳</source>
-        <translation>El proyecto de vídeo contiene identificadores de trama o marcas de tiempo no válidos o duplicados</translation>
+        <translation>El proyecto de vídeo contiene identificadores de fotograma o marcas de tiempo no válidos o duplicados</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="301"/>
         <source>标注帧缺少可编辑图片项目</source>
-        <translation>Un marco anotado falta en su proyecto de imagen editable</translation>
+        <translation>Falta el proyecto de imagen editable de un fotograma anotado</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="305"/>
         <source>标注帧项目版本或标识不正确</source>
-        <translation>La versión o identificador de proyecto de trama anotado no es válida</translation>
+        <translation>La versión o el identificador del proyecto del fotograma anotado no es válido</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="309"/>
         <source>标注帧尺寸超出限制</source>
-        <translation>Las dimensiones del marco anotado exceden el límite</translation>
+        <translation>Las dimensiones del fotograma anotado superan el límite</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="315"/>
@@ -2108,42 +2108,42 @@
     <message>
         <location filename="../main.cpp" line="105"/>
         <source>无法创建程序数据目录，请检查当前用户的目录权限。</source>
-        <translation>No se pudo crear la carpeta de datos de la aplicación. Verifique los permisos de carpeta del usuario actual.</translation>
+        <translation>No se pudo crear la carpeta de datos de la aplicación. Comprueba los permisos de la carpeta de usuario.</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="205"/>
         <source>无法创建程序锁，请检查程序数据目录的权限。</source>
-        <translation>No se pudo crear el bloqueo de instancia. Compruebe los permisos de la carpeta de datos de la aplicación.</translation>
+        <translation>No se pudo crear el bloqueo de instancia. Comprueba los permisos de la carpeta de datos de la aplicación.</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="239"/>
         <source>无法启动程序通信服务，请退出其他 EditHere 实例后重试。</source>
-        <translation>No se pudo iniciar el servicio de comunicación de aplicaciones. Salir de otras instancias de EditHere y volver a intentarlo.</translation>
+        <translation>No se pudo iniciar el servicio de comunicación entre aplicaciones. Cierra las demás instancias de EditHere e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="33"/>
         <source>已申请开机自启，但 macOS 尚未允许。请在“系统设置 → 通用 → 登录项与扩展”中允许 EditHere，然后重新打开设置确认。</source>
-        <translation>Se solicitó el inicio de sesión, pero macOS no lo ha aprobado. Permitir EditHere en Configuración del sistema → General → Inicio de sesión Elementos y extensiones, y luego volver a abrir la configuración para confirmar.</translation>
+        <translation>macOS aún no ha autorizado el inicio automático. Activa EditHere en Ajustes del Sistema → General → Ítems de inicio y extensiones y vuelve a abrir los ajustes para confirmarlo.</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="72"/>
         <source>无法设置开机自启：请从已安装的 EditHere.app 中运行应用。</source>
-        <translation>No se pudo configurar el inicio de sesión. Ejecute la edición instalada de EditHere.app.</translation>
+        <translation>No se pudo configurar el inicio automático. Ejecuta la versión instalada de EditHere.app.</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="86"/>
         <source>无法%1开机自启：%2</source>
-        <translation>No se pudo iniciar %1 al iniciar sesión: %2</translation>
+        <translation>No se pudo %1 el inicio automático: %2</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="87"/>
         <source>开启</source>
-        <translation>Habilitar</translation>
+        <translation>activar</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="87"/>
         <source>关闭</source>
-        <translation>Deshabilitar</translation>
+        <translation>desactivar</translation>
     </message>
     <message>
         <location filename="../autostart_mac.mm" line="89"/>
@@ -2153,28 +2153,28 @@
     <message>
         <location filename="../autostart_mac.mm" line="96"/>
         <source>macOS 尚未完成更新登录项，请稍后重新打开设置确认。</source>
-        <translation>macOS no ha terminado de actualizar el elemento de inicio de sesión. Reabra la configuración más tarde para confirmar.</translation>
+        <translation>macOS sigue actualizando el ítem de inicio. Vuelve a abrir los ajustes más tarde para confirmarlo.</translation>
     </message>
     <message>
         <location filename="../aifeedbacksnapshot.cpp" line="10"/>
         <source>原图；像素尺寸 %1 × %2。组件移动的 source 在原图中定位。</source>
-        <translation>Imagen original, %1 × %2 píxeles. Las coordenadas de la fuente de movimiento de los componentes se refieren a esta imagen.</translation>
+        <translation>Imagen original de %1 × %2 píxeles. Las coordenadas de origen de los desplazamientos de componentes se refieren a esta imagen.</translation>
     </message>
     <message>
         <location filename="../aifeedbacksnapshot.cpp" line="14"/>
         <source>布局调整后的结果图，与原图尺寸相同。普通批注及 children 的 source 位于此图；movement 的 source 位于原图。</source>
-        <translation>Resultado después de los ajustes de diseño, con las mismas dimensiones que la imagen original. Las anotaciones ordinarias y las coordenadas de origen de los niños se refieren a esta imagen; las coordenadas de la fuente de movimiento se refieren al original.</translation>
+        <translation>Resultado de los ajustes de diseño, con las dimensiones de la imagen original. Las anotaciones normales y las coordenadas de origen de las secundarias se refieren a esta imagen. Las coordenadas de origen de los movimientos se refieren a la original.</translation>
     </message>
     <message>
         <location filename="../aifeedbacksnapshot.cpp" line="16"/>
         <source>本帧没有布局移动，原图也是结果图。普通批注在此图中定位。</source>
-        <translation>Este marco no tiene movimientos de diseño, por lo que la imagen original es también la imagen de resultado. Las anotaciones ordinarias se refieren a esta imagen.</translation>
+        <translation>En este fotograma no se ha movido ningún componente. El resultado coincide con la imagen original, a la que se refieren las anotaciones normales.</translation>
     </message>
     <message>
         <location filename="../aifeedbacksnapshot.cpp" line="33"/>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="47"/>
         <source>一次可解析 8 个视频帧，请分批处理。</source>
-        <translation>Analiza hasta 8 fotogramas de vídeo a la vez. Por favor, divida los marcos.</translation>
+        <translation>Puedes analizar hasta 8 fotogramas a la vez. Divídelos en grupos.</translation>
     </message>
     <message>
         <location filename="../aifeedbacksnapshot.cpp" line="38"/>
@@ -2184,7 +2184,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="46"/>
         <source>请输入有效的 API 基础地址，不能包含账号、密码、查询参数或片段。</source>
-        <translation>Introduzca una URL base de la API válida sin nombre de usuario, contraseña, parámetros de consulta o fragmento.</translation>
+        <translation>Introduce una URL base de la API válida sin nombre de usuario, contraseña, parámetros de consulta o fragmento.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="49"/>
@@ -2194,7 +2194,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="51"/>
         <source>请选择有效的 API 协议。</source>
-        <translation>Seleccione un protocolo API válido.</translation>
+        <translation>Selecciona un protocolo API válido.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="56"/>
@@ -2204,7 +2204,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="60"/>
         <source>请输入有效的模型名称。</source>
-        <translation>Introduzca un nombre de modelo válido.</translation>
+        <translation>Introduce un nombre de modelo válido.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiconfig.cpp" line="61"/>
@@ -2221,7 +2221,7 @@
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="56"/>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="67"/>
         <source>回复未完成，请重试或分批解析。</source>
-        <translation>La respuesta es incompleta. Reintente o divida las anotaciones.</translation>
+        <translation>La respuesta está incompleta. Inténtalo de nuevo o divide las anotaciones en grupos.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="49"/>
@@ -2248,17 +2248,17 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="33"/>
         <source>一次最多整理 100 个批注对象，请分批处理。</source>
-        <translation>Puede procesar hasta 100 objetos de anotación a la vez. Divídelos en lotes.</translation>
+        <translation>Puedes procesar hasta 100 objetos de anotación a la vez. Divídelos en grupos.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="65"/>
         <source>请先添加批注或调整组件，再生成修改意见。</source>
-        <translation>Añada anotaciones o ajuste los componentes antes de generar instrucciones.</translation>
+        <translation>Añade anotaciones o ajusta los componentes antes de generar instrucciones.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="77"/>
         <source>整组意见</source>
-        <translation>Retroalimentación de conjunto completo</translation>
+        <translation>Comentarios sobre todo el conjunto</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="79"/>
@@ -2268,12 +2268,12 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="108"/>
         <source>未能读出修改说明，请重新解析。</source>
-        <translation>No se pudo leer las instrucciones. Por favor, inténtalo de nuevo.</translation>
+        <translation>No se pudieron leer las instrucciones. Inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="124"/>
         <source>还有 %1 处图形化修改未转成文字需求，请重新解析。</source>
-        <translation>Los cambios visuales para %1 elemento(s) no se han interpretado. Por favor, inténtalo de nuevo.</translation>
+        <translation>No se han interpretado los cambios visuales de %1 elemento(s). Inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedbackformat.cpp" line="140"/>
@@ -2283,17 +2283,17 @@
     <message>
         <location filename="../model.cpp" line="2092"/>
         <source>项目页面收藏格式不正确</source>
-        <translation>Formato favorito de página no válida</translation>
+        <translation>Formato de favorito de página no válido</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="292"/>
         <source>关联移动区域无效。</source>
-        <translation>Límires de movimiento no válidos.</translation>
+        <translation>Límites de movimiento no válidos.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="280"/>
         <source>同一页有重复的批注编号。</source>
-        <translation>Duplicar ID de anotación en esta página.</translation>
+        <translation>ID de anotación duplicado en esta página.</translation>
     </message>
     <message>
         <location filename="../imageset.cpp" line="57"/>
@@ -2323,17 +2323,17 @@
     <message>
         <location filename="../model.cpp" line="278"/>
         <source>缺少批注编号。</source>
-        <translation>Identificación de anotación faltante.</translation>
+        <translation>Falta el identificador de la anotación.</translation>
     </message>
     <message>
         <location filename="../imageset.cpp" line="59"/>
         <source>请填写图集批注文字。</source>
-        <translation>Ingrese el texto de la nota del conjunto de imágenes.</translation>
+        <translation>Introduce el texto de la nota del conjunto de imágenes.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="285"/>
         <source>请填写批注文字。</source>
-        <translation>Ingrese el texto de la anotación.</translation>
+        <translation>Introduce el texto de la anotación.</translation>
     </message>
 </context>
 <context>
@@ -2351,7 +2351,7 @@
     <message>
         <location filename="../../features/ai-text/src/aicredentials.cpp" line="43"/>
         <source>请输入有效的 API Key 后再保存。</source>
-        <translation>Ingrese una clave de API válida antes de guardar.</translation>
+        <translation>Introduce una clave de API válida antes de guardar.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aicredentials.cpp" line="54"/>
@@ -2374,17 +2374,17 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="87"/>
         <source>请求超时，请重试或调整超时时间。</source>
-        <translation>La petición escapada. Vuelve a intentar o aumenta el tiempo de espera.</translation>
+        <translation>Se agotó el tiempo de espera de la solicitud. Inténtalo de nuevo o aumenta el tiempo de espera.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="111"/>
         <source>已有请求正在进行，请等待或取消。</source>
-        <translation>Una solicitud ya está en ejecución. Esperen a que termine o lo cancelen.</translation>
+        <translation>Ya hay una solicitud en curso. Espera a que termine o cancélala.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="115"/>
         <source>请填写有效的 API Key。</source>
-        <translation>Ingrese una clave API válida.</translation>
+        <translation>Introduce una clave API válida.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="118"/>
@@ -2395,7 +2395,7 @@
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="119"/>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="255"/>
         <source>一次可解析 16 张图片，请分批处理。</source>
-        <translation>Analizar hasta 16 imágenes a la vez. Por favor, divide las imágenes.</translation>
+        <translation>Puedes analizar hasta 16 imágenes a la vez. Divídelas en grupos.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="121"/>
@@ -2416,12 +2416,12 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="203"/>
         <source>截图解码失败，未发送请求。</source>
-        <translation>No descodifica la captura de pantalla. No se envió ninguna solicitud.</translation>
+        <translation>No se pudo descodificar la captura de pantalla. No se envió ninguna solicitud.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="207"/>
         <source>此接口支持的图片边长为 %1 像素以内，请分区批注。</source>
-        <translation>Esta API admite bordes de imagen de hasta %1 píxeles. Anote regiones más pequeñas.</translation>
+        <translation>Esta API admite imágenes de hasta %1 píxeles por lado. Anota regiones más pequeñas.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="212"/>
@@ -2431,12 +2431,12 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="215"/>
         <source>单张图片超过 5 MiB，请分区批注。</source>
-        <translation>Una imagen supera los 5 MiB. Anotar regiones más pequeñas.</translation>
+        <translation>Una imagen supera los 5 MiB. Anota regiones más pequeñas.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="264"/>
         <source>本次图片总量超过 32 MiB，请分批解析。</source>
-        <translation>Las imágenes superan los 32 MiB en total. Por favor, divide la petición.</translation>
+        <translation>Las imágenes superan los 32 MiB en total. Divide la solicitud.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="282"/>
@@ -2447,7 +2447,7 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="315"/>
         <source>请在设置中填写重定向后的 API 地址。</source>
-        <translation>Ingrese la dirección final de la API en la configuración.</translation>
+        <translation>Introduce la dirección final de la API en la configuración.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="321"/>
@@ -2467,12 +2467,12 @@
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="330"/>
         <source>回复中含有密钥或图片编码，请检查 API 服务。</source>
-        <translation>La respuesta contiene una imagen clave o codificada. Por favor, compruebe el servicio de API.</translation>
+        <translation>La respuesta contiene una clave o una imagen codificada. Comprueba el servicio de la API.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="335"/>
         <source>接口已响应，但没有通过图像输入测试，请核对模型是否支持识图。</source>
-        <translation>La API respondió pero falló la prueba de entrada de la imagen. Compruebe si el modelo apoya la visión.</translation>
+        <translation>La API respondió, pero no superó la prueba de entrada de imágenes. Comprueba si el modelo admite imágenes.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aifeedback.cpp" line="337"/>
@@ -2485,7 +2485,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="81"/>
         <source>预览功能：把图形化修改转成文字需求，结果请核对后再交给 Agent。</source>
-        <translation>Vista previa: convierte las ediciones visuales en requisitos escritos. Revise el resultado antes de entregarlo a un agente.</translation>
+        <translation>Vista previa de los requisitos escritos a partir de los cambios visuales. Revisa el resultado antes de enviárselo a un agente.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="83"/>
@@ -2497,7 +2497,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="89"/>
         <source>切换服务商</source>
-        <translation>Proveedor de conmutadores</translation>
+        <translation>Cambiar de proveedor</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="103"/>
@@ -2507,12 +2507,12 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="105"/>
         <source>%1 条</source>
-        <translation>%1 artículos</translation>
+        <translation>%1 elementos</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="109"/>
         <source>选择画面</source>
-        <translation>Elige la imagen</translation>
+        <translation>Elegir imagen</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="112"/>
@@ -2527,7 +2527,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="125"/>
         <source>放大</source>
-        <translation>Agrandar</translation>
+        <translation>Ampliar</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="131"/>
@@ -2574,28 +2574,28 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="191"/>
         <source>本次补充要求</source>
-        <translation>Instrucciones para esta carrera</translation>
+        <translation>Instrucciones para este análisis</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="191"/>
         <source>补充要求，例如：简短一些，按页面区域排列</source>
-        <translation>Instrucciones adicionales, por ejemplo, mantenerla concisa, grupo por región de página</translation>
+        <translation>Instrucciones adicionales, por ejemplo, «Sé breve y agrupa los cambios por zona de la página».</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="199"/>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="397"/>
         <source>正在读取连接配置…</source>
-        <translation>Conexión de carga...</translation>
+        <translation>Cargando conexión…</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="203"/>
         <source>系统提示词</source>
-        <translation>Indicación del sistema</translation>
+        <translation>Mensaje del sistema</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="205"/>
         <source>查看并手动修改发给模型的系统提示词。</source>
-        <translation>Vea y edite el mensaje del sistema enviado al modelo.</translation>
+        <translation>Consulta y edita el mensaje del sistema que se envía al modelo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="207"/>
@@ -2616,12 +2616,12 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="210"/>
         <source>复制修改说明</source>
-        <translation>Copie las instrucciones</translation>
+        <translation>Copiar instrucciones</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="218"/>
         <source>系统提示词已更新，下次解析时生效。</source>
-        <translation>Proyectivo del sistema actualizado. Se utilizará para el siguiente análisis.</translation>
+        <translation>Mensaje del sistema actualizado. Se usará en el próximo análisis.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="225"/>
@@ -2631,7 +2631,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="228"/>
         <source>保存修改说明</source>
-        <translation>Guarde las instrucciones</translation>
+        <translation>Guardar instrucciones</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="228"/>
@@ -2666,7 +2666,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="252"/>
         <source>先在 API 设置中保存 Key。</source>
-        <translation>Guarde una clave en la configuración de la API primero.</translation>
+        <translation>Guarda primero una clave en los ajustes de la API.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="252"/>
@@ -2691,12 +2691,12 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="291"/>
         <source>结合画面理解每条批注…</source>
-        <translation>Leer cada anotación en contexto...</translation>
+        <translation>Leyendo cada anotación en su contexto…</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="291"/>
         <source>结合画面、批注和拖动调整，生成可直接交给 Agent 的文字需求。</source>
-        <translation>Interprete imágenes, anotaciones y elementos arrastrados como requisitos para su agente.</translation>
+        <translation>Convierte imágenes, anotaciones y elementos arrastrados en requisitos para tu agente.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="293"/>
@@ -2706,7 +2706,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="293"/>
         <source>点击右上角服务商，填写 API Key。</source>
-        <translation>Abra el proveedor en la parte superior derecha e introduzca una clave API.</translation>
+        <translation>Abre el selector de proveedores arriba a la derecha e introduce una clave de API.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="301"/>
@@ -2727,7 +2727,7 @@
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="63"/>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="80"/>
         <source>AI 解析（预览功能）</source>
-        <translation>Análisis de IA (característica de vista previa)</translation>
+        <translation>Análisis de IA (vista previa)</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="315"/>
@@ -2742,7 +2742,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="354"/>
         <source>还没有配置任何服务商，点击打开 API 设置。</source>
-        <translation>Ningún proveedor está configurado todavía. Haga clic para abrir la configuración de la API.</translation>
+        <translation>Aún no hay proveedores configurados. Haz clic para abrir los ajustes de la API.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="382"/>
@@ -2755,12 +2755,12 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="277"/>
         <source>已恢复连接预设，密钥草稿保持不变。</source>
-        <translation>Se restablecen los valores predeterminados de la conexión. Los borradores clave se mantuvieron.</translation>
+        <translation>Se han restablecido los ajustes de conexión. Se conservan los borradores de las claves.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="284"/>
         <source>请先输入 API Key。</source>
-        <translation>Ingrese una clave de API primero.</translation>
+        <translation>Introduce primero una clave de API.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="285"/>
@@ -2780,12 +2780,12 @@
     <message>
         <location filename="../../features/ai-text/src/aipromptdialog.cpp" line="16"/>
         <source>EditHere 系统提示词</source>
-        <translation>EditHere aviso del sistema</translation>
+        <translation>Mensaje del sistema de EditHere</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aipromptdialog.cpp" line="20"/>
         <source>这段提示词会随每次解析一起发送给所选服务商。修改只影响本机，可随时恢复默认。</source>
-        <translation>Este mensaje se envía al proveedor seleccionado con cada análisis. Los cambios permanecen en esta máquina y puede restaurar el valor predeterminado en cualquier momento.</translation>
+        <translation>Este mensaje se envía al proveedor seleccionado con cada análisis. Los cambios se guardan en este equipo. Puedes restaurar el mensaje predeterminado cuando quieras.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aipromptdialog.cpp" line="29"/>
@@ -2805,18 +2805,18 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="340"/>
         <source>已恢复内置系统提示词。</source>
-        <translation>Se ha restaurado el indicador del sistema incorporado.</translation>
+        <translation>Se ha restaurado el mensaje del sistema predeterminado.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="340"/>
         <source>系统提示词已修改，保存设置后生效。</source>
-        <translation>Cambio del mensaje del sistema; guarde la configuración para aplicarlo.</translation>
+        <translation>El mensaje del sistema ha cambiado. Guarda los ajustes para aplicarlo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="402"/>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="422"/>
         <source>有未保存的密钥修改。</source>
-        <translation>Los cambios clave aún no se han guardado.</translation>
+        <translation>Aún no se han guardado los cambios en la clave.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="421"/>
@@ -2826,7 +2826,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="429"/>
         <source>请等待当前操作完成后再保存。</source>
-        <translation>Espere a que finalice la operación actual antes de guardar.</translation>
+        <translation>Espera a que termine la operación en curso antes de guardar.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="438"/>
@@ -2861,12 +2861,12 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="538"/>
         <source>AI 解析（预览功能）</source>
-        <translation>Análisis de IA (característica de vista previa)</translation>
+        <translation>Análisis de IA (vista previa)</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="539"/>
         <source>选择服务商，连接用于解析批注的模型。预览功能，结果请核对后再用。</source>
-        <translation>Elija un proveedor y conecte el modelo que interpreta las anotaciones. Esta es una vista previa; revise el resultado antes de usar.</translation>
+        <translation>Elige un proveedor y conecta el modelo que interpretará las anotaciones. Revisa el resultado antes de usarlo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="540"/>
@@ -2876,7 +2876,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="545"/>
         <source>输入 API Key</source>
-        <translation>Introduzca la clave de la API</translation>
+        <translation>Introduce la clave de la API</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="547"/>
@@ -2896,12 +2896,12 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="550"/>
         <source>清空后点击“保存设置”，才会删除系统凭据库中此服务商的密钥。</source>
-        <translation>Borre la tecla y, a continuación, seleccione Guardar configuración para eliminarla de la tienda de credenciales del sistema.</translation>
+        <translation>Borra la clave y selecciona «Guardar ajustes» para eliminarla del almacén de credenciales del sistema.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="551"/>
         <source>密钥操作</source>
-        <translation>Acciones clave</translation>
+        <translation>Acciones de la clave</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="553"/>
@@ -2916,17 +2916,17 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="554"/>
         <source>点击“保存设置”后生效。</source>
-        <translation>Aplicar cuando guarda la configuración.</translation>
+        <translation>Se aplicará al guardar los ajustes.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="555"/>
         <source>截图仅在你点击解析时发送给所选提供商，API 调用可能计费。</source>
-        <translation>Las capturas de pantalla van al proveedor seleccionado solo cuando inicia el análisis. Pueden aplicarse cargos de API.</translation>
+        <translation>Las capturas solo se envían al proveedor seleccionado cuando inicias el análisis. El uso de la API puede tener un coste.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="556"/>
         <source>发送内置小图验证连接和识图能力，不发送当前截图或批注。</source>
-        <translation>Envía una pequeña imagen incorporada para probar la conexión y la entrada de la imagen. Tus capturas de pantalla y anotaciones permanecen locales.</translation>
+        <translation>Envía una pequeña imagen de prueba para comprobar la conexión y la compatibilidad con imágenes. Tus capturas y anotaciones se quedan en este equipo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="557"/>
@@ -2946,7 +2946,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="564"/>
         <source>支持图片输入的模型名称</source>
-        <translation>Nombre del modelo con soporte de entrada de imagen</translation>
+        <translation>Nombre del modelo que admite imágenes</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="565"/>
@@ -2971,7 +2971,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="572"/>
         <source>例如：使用中文、按页面区域分组、精简说明。</source>
-        <translation>Por ejemplo: utilice el inglés, grupo por página de la región, manténgalo conciso.</translation>
+        <translation>Por ejemplo, «Usa el inglés, agrupa los cambios por zona de la página y sé breve».</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="573"/>
@@ -2981,13 +2981,13 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="574"/>
         <source>恢复地址、模型和协议，保留密钥草稿。</source>
-        <translation>Restaurar la URL, modelo y protocolo. Mantenga los borradores clave.</translation>
+        <translation>Restaurar la URL, el modelo y el protocolo sin borrar los borradores de las claves.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="575"/>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="581"/>
         <source>系统提示词</source>
-        <translation>Indicación del sistema</translation>
+        <translation>Mensaje del sistema</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="576"/>
@@ -2997,24 +2997,24 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="581"/>
         <source>系统提示词 · 已修改</source>
-        <translation>Proyectar el sistema · editado</translation>
+        <translation>Mensaje del sistema · editado</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="582"/>
         <source>查看并手动修改发给模型的系统提示词。</source>
-        <translation>Vea y edite el mensaje del sistema enviado al modelo.</translation>
+        <translation>Consulta y edita el mensaje del sistema que se envía al modelo.</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="583"/>
         <source>正在使用你修改过的系统提示词，点开可继续编辑或恢复默认。</source>
-        <translation>Usando el mensaje del sistema editado. Abra para editarla de nuevo o restaurar el valor predeterminado.</translation>
+        <translation>Se usa el mensaje del sistema editado. Ábrelo para modificarlo o restaurar el predeterminado.</translation>
     </message>
 </context>
 <context>
     <name>h2d::B2Window</name>
     <message>
         <source>请先在设置的实验室中开启 AI 解析。</source>
-        <translation>Habilitar el análisis de IA en la configuración → Laboratorios primero.</translation>
+        <translation>Activa primero el análisis de IA en Ajustes → Laboratorio.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="175"/>
@@ -3040,8 +3040,8 @@
         <location filename="../b2window.cpp" line="312"/>
         <source>当前正在等待提交批注返回给 AI。
 确定要取消本次会话并返回吗？</source>
-        <translation>Esperando a enviar anotaciones de vuelta a la IA.
-¿Cancelar esta sesión y regresar?</translation>
+        <translation>La IA espera tus anotaciones.
+¿Quieres cancelar esta sesión y volver?</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="570"/>
@@ -3067,7 +3067,7 @@
     <message>
         <location filename="../b2window.cpp" line="850"/>
         <source>WebView2 系统容器桥接</source>
-        <translation>Puente de contenedores nativo WebView2</translation>
+        <translation>Puente nativo del contenedor WebView2</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="851"/>
@@ -3077,38 +3077,38 @@
     <message>
         <location filename="../b2window.cpp" line="856"/>
         <source>Windows 本机离线 OCR</source>
-        <translation>Windows OCR sin conexión</translation>
+        <translation>OCR de Windows sin conexión</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="857"/>
         <source>Windows WinRT OCR 可用</source>
-        <translation>Windows WinRT OCR disponible</translation>
+        <translation>OCR de Windows mediante WinRT disponible</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="857"/>
         <source>未检测到系统语言 OCR 引擎</source>
-        <translation>No se detecta ningún motor OCR en lenguaje de sistema</translation>
+        <translation>No se ha detectado ningún motor OCR para el idioma del sistema</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="862"/>
         <source>本地回环资产与媒体服务</source>
-        <translation>Servicio local de activos y medios de Loopback</translation>
+        <translation>Servicio local de recursos y archivos multimedia</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="863"/>
         <source>127.0.0.1:%1 · 零磁盘复制直传无损 PNG</source>
-        <translation>127.0.0.1: %1 · Entrega de PNG sin pérdida de copia cero</translation>
+        <translation>127.0.0.1:%1 · Transferencia de PNG sin pérdidas ni copias intermedias</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1264"/>
         <source>选择反馈临时目录</source>
-        <translation>Elija la carpeta temporal de información de revisión</translation>
+        <translation>Elegir carpeta temporal de comentarios</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1331"/>
         <location filename="../b2window.cpp" line="1343"/>
         <source>无法打开浏览器，请访问：%1</source>
-        <translation>No se pudo abrir el navegador. Por favor visite: %1</translation>
+        <translation>No se pudo abrir el navegador. Visita %1</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1338"/>
@@ -3123,7 +3123,7 @@
     <message>
         <location filename="../b2window.cpp" line="1472"/>
         <source>导出反馈 JSON</source>
-        <translation>Retroalimentación de exportación JSON</translation>
+        <translation>Exportar comentarios en JSON</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1473"/>
@@ -3144,12 +3144,12 @@
         <location filename="../b2window.cpp" line="2130"/>
         <location filename="../b2window.cpp" line="2143"/>
         <source>未找到对应页面。</source>
-        <translation>No se encontró la página de coincidencia.</translation>
+        <translation>No se encontró la página correspondiente.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1756"/>
         <source>图像编码失败。</source>
-        <translation>No se codificó la imagen.</translation>
+        <translation>No se pudo codificar la imagen.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1767"/>
@@ -3159,7 +3159,7 @@
     <message>
         <location filename="../b2window.cpp" line="1771"/>
         <source>保存批注图片</source>
-        <translation>Guardar Imagen Anotada</translation>
+        <translation>Guardar imagen anotada</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1771"/>
@@ -3174,7 +3174,7 @@
     <message>
         <location filename="../b2window.cpp" line="1822"/>
         <source>保存 EditHere 项目</source>
-        <translation>Guardar EditHere Proyecto</translation>
+        <translation>Guardar proyecto de EditHere</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1823"/>
@@ -3184,42 +3184,42 @@
     <message>
         <location filename="../b2window.cpp" line="1895"/>
         <source>当前没有等待返回的 AI 会话。</source>
-        <translation>No hay sesión de IA pendiente esperando respuesta.</translation>
+        <translation>No hay ninguna sesión de IA a la espera de respuesta.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1988"/>
         <source>请先填写或保存有效的 API Key。</source>
-        <translation>Por favor, introduzca o guarde una clave API válida primero.</translation>
+        <translation>Introduce o guarda primero una clave de API válida.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1992"/>
         <source>当前已有 AI 请求正在运行，请等待完成或先取消。</source>
-        <translation>Una solicitud de IA ya está en ejecución. Espere o cancele primero.</translation>
+        <translation>Ya hay una solicitud de IA en curso. Espera a que termine o cancélala.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2002"/>
         <source>当前为示例模式，请先「屏幕截图」或导入本地图片后再执行真实 AI 解析。</source>
-        <translation>El modo de muestra está activo. Capture una captura de pantalla o importe una imagen antes de realizar análisis de IA en vivo.</translation>
+        <translation>Estás en modo de ejemplo. Haz una captura o importa una imagen antes de iniciar un análisis de IA real.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2017"/>
         <source>尚未配置「%1」的 API Key，请前往 设置 → 实验室 填写并保存。</source>
-        <translation>La clave API para "%1" no está configurada. Abra Configuración → Laboratorios para agregar y guardar uno.</translation>
+        <translation>Falta la clave de API de «%1». Añádela y guárdala en Ajustes → Laboratorio.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2021"/>
         <source>已有 AI 解析请求正在运行，请先等待或取消。</source>
-        <translation>Una solicitud de análisis de IA ya está en ejecución. Espere o cancele primero.</translation>
+        <translation>Ya hay un análisis de IA en curso. Espera a que termine o cancélalo.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2123"/>
         <source>快捷键格式无效：%1</source>
-        <translation>Formato de acceso directo no válido: %1</translation>
+        <translation>Formato de atajo no válido: %1</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2166"/>
         <source>导出诊断日志</source>
-        <translation>Registro de diagnóstico de exportación</translation>
+        <translation>Exportar registro de diagnóstico</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2168"/>
@@ -3250,7 +3250,7 @@
         <location filename="../b2window.cpp" line="396"/>
         <location filename="../b2window.cpp" line="402"/>
         <source>保存项目失败</source>
-        <translation>No se pudo salvar el proyecto</translation>
+        <translation>No se pudo guardar el proyecto</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="387"/>
@@ -3266,23 +3266,23 @@
         <location filename="../b2window.cpp" line="1791"/>
         <location filename="../b2window.cpp" line="1830"/>
         <source>工作台已切换，请重新保存。</source>
-        <translation>El espacio de trabajo ha cambiado. Ahorre de nuevo.</translation>
+        <translation>El espacio de trabajo ha cambiado. Intenta guardar de nuevo.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1795"/>
         <location filename="../b2window.cpp" line="1806"/>
         <source>工作台页面尚未同步，请重新保存。</source>
-        <translation>La página del espacio de trabajo aún no se ha sincronizado. Intenta salvar de nuevo.</translation>
+        <translation>La página del espacio de trabajo aún no se ha sincronizado. Intenta guardar de nuevo.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="387"/>
         <source>当前工作台有未保存的截图或批注。是否先保存项目？</source>
-        <translation>El espacio de trabajo tiene capturas de pantalla o anotaciones no guardadas. ¿Salvar el proyecto primero?</translation>
+        <translation>Hay capturas o anotaciones sin guardar. ¿Quieres guardar primero el proyecto?</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1297"/>
         <source>当前无法自动安装更新，请检查更新或打开发布页。</source>
-        <translation>La actualización no se puede instalar automáticamente ahora mismo. Compruebe las actualizaciones o abra la página de lanzamiento.</translation>
+        <translation>Ahora no se puede instalar la actualización automáticamente. Vuelve a buscar actualizaciones o abre la página de versiones.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1801"/>
@@ -3292,22 +3292,22 @@
     <message>
         <location filename="../b2window.cpp" line="396"/>
         <source>无法取得当前批注，请重试保存。</source>
-        <translation>No se pudieron recuperar las anotaciones actuales. Intenta salvar de nuevo.</translation>
+        <translation>No se pudieron recuperar las anotaciones actuales. Intenta guardar de nuevo.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2205"/>
         <source>更新操作正在进行，请稍候…</source>
-        <translation>Se está llevando a cabo una operación de actualización. Por favor, espera...</translation>
+        <translation>Actualización en curso. Espera un momento…</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="2146"/>
         <source>更新源已更改，请重新检查。</source>
-        <translation>La fuente de la actualización ha cambiado. Compruebe las actualizaciones de nuevo.</translation>
+        <translation>La fuente de la actualización ha cambiado. Comprueba las actualizaciones de nuevo.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1841"/>
         <source>正在处理当前项目的保存确认，请稍候。</source>
-        <translation>La confirmación de guardar para este proyecto ya está en curso. Por favor, espere.</translation>
+        <translation>Ya se ha pedido confirmación para guardar este proyecto. Espera un momento.</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1797"/>
@@ -3317,7 +3317,7 @@
     <message>
         <location filename="../b2window.cpp" line="1817"/>
         <source>这个路径用于保存 AI 反馈，请将草稿另存为其他文件。</source>
-        <translation>Elija un archivo diferente para el borrador. Este camino está reservado para la información de revisión de la IA.</translation>
+        <translation>Elige otro archivo para el borrador. Esta ruta está reservada para los comentarios de la IA.</translation>
     </message>
 </context>
 <context>
@@ -3335,12 +3335,12 @@
     <message>
         <location filename="../canvas.cpp" line="659"/>
         <source>%1 · %2 / %3 · 滚轮切换大小</source>
-        <translation>%1 · %2 / %3 · Desplácese para cambiar el tamaño</translation>
+        <translation>%1 · %2 / %3 · Usa la rueda para cambiar el tamaño</translation>
     </message>
     <message>
         <location filename="../canvas.cpp" line="663"/>
         <source>单击批注 · 拖动框选</source>
-        <translation>Haga clic para anotar · Arrastre para seleccionar</translation>
+        <translation>Haz clic para anotar · Arrastra para seleccionar</translation>
     </message>
 </context>
 <context>
@@ -3406,7 +3406,7 @@
         <location filename="../capturetoolbar.cpp" line="408"/>
         <location filename="../capturetoolbar.cpp" line="512"/>
         <source>文字识别</source>
-        <translation>Reconocimiento de texto</translation>
+        <translation>Reconocer texto</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="411"/>
@@ -3425,12 +3425,12 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="529"/>
         <source>点击输入精确尺寸</source>
-        <translation>Haga clic para escribir un tamaño exacto</translation>
+        <translation>Haz clic para introducir un tamaño exacto</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="530"/>
         <source>点击选择固定比例</source>
-        <translation>Haga clic para elegir una relación fija</translation>
+        <translation>Haz clic para elegir una proporción fija</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1810"/>
@@ -3458,7 +3458,7 @@
         <location filename="../capturetoolbar.cpp" line="509"/>
         <location filename="../capturetoolbar.cpp" line="631"/>
         <source>长截图</source>
-        <translation>Captura de desplazamiento</translation>
+        <translation>Captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="555"/>
@@ -3485,7 +3485,7 @@
         <location filename="../capturetoolbar.cpp" line="531"/>
         <location filename="../capturetoolbar.cpp" line="1786"/>
         <source>固定比例</source>
-        <translation>Relación fija</translation>
+        <translation>Proporción fija</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1721"/>
@@ -3495,7 +3495,7 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="1729"/>
         <source>自定义比例</source>
-        <translation>Relación personalizada</translation>
+        <translation>Proporción personalizada</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1729"/>
@@ -3510,17 +3510,17 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="1841"/>
         <source>从对角收缩 1 px</source>
-        <translation>Encoge 1 px de la esquina más alejada</translation>
+        <translation>Reducir 1 px desde la esquina opuesta</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1842"/>
         <source>向外扩展 1 px</source>
-        <translation>Crecer 1 px hacia afuera</translation>
+        <translation>Ampliar 1 px hacia fuera</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1790"/>
         <source>截图历史</source>
-        <translation>Capturar la historia</translation>
+        <translation>Historial de capturas</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1800"/>
@@ -3540,7 +3540,7 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="1814"/>
         <source>文字识别语言</source>
-        <translation>Lenguaje de reconocimiento</translation>
+        <translation>Idioma de reconocimiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1828"/>
@@ -3555,7 +3555,7 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="1849"/>
         <source>移动指针 1 px</source>
-        <translation>Mueva el puntero por 1 px</translation>
+        <translation>Mover el puntero 1 px</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1844"/>
@@ -3571,7 +3571,7 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="631"/>
         <source>撤销绘制后可开始长截图</source>
-        <translation>Deshaga el marcado para iniciar una captura de desplazamiento</translation>
+        <translation>Deshaz las marcas para iniciar una captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="401"/>
@@ -3658,23 +3658,23 @@
     <message>
         <location filename="../controller.cpp" line="480"/>
         <source>当前桌面不支持全局快捷键。设置仍可保存；请使用托盘菜单，或在系统快捷键设置中绑定 EditHere --capture。</source>
-        <translation>Este escritorio no admite accesos directos globales. La configuración aún se puede guardar; utilice el menú de la bandeja o enlace EditHere --capture en la configuración del acceso directo del sistema.</translation>
+        <translation>Este escritorio no admite atajos globales. Puedes guardar los ajustes y usar el menú de la bandeja o asignar un atajo del sistema a EditHere --capture.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="93"/>
         <source>已启用系统元素识别</source>
-        <translation>El reconocimiento de elementos del sistema está en</translation>
+        <translation>Reconocimiento de elementos del sistema activado</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="95"/>
         <source>请在系统设置中授予辅助功能权限，图片识别仍可直接使用。</source>
-        <translation>Otorgar permiso de accesibilidad en Configuración del sistema. El reconocimiento de imágenes sigue funcionando sin él.</translation>
+        <translation>Concede permiso de accesibilidad en Ajustes del Sistema. El reconocimiento de imágenes funciona sin este permiso.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="139"/>
         <source>无法记录引导状态，下次启动时可能再次显示。
 </source>
-        <translation>No se pudo guardar el estado de la guía; puede mostrar de nuevo en el próximo lanzamiento.
+        <translation>No se pudo guardar el estado de la guía. Puede que vuelva a aparecer la próxima vez que abras la aplicación.
 </translation>
     </message>
     <message>
@@ -3688,7 +3688,7 @@
     <message>
         <location filename="../controller.cpp" line="322"/>
         <source>打开图片或项目</source>
-        <translation>Imagen o proyecto abierto</translation>
+        <translation>Abrir imagen o proyecto</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="332"/>
@@ -3698,17 +3698,17 @@
     <message>
         <location filename="../controller.cpp" line="194"/>
         <source>“%1”快捷键未能注册，请右键托盘打开设置修改。</source>
-        <translation>No se pudo registrar el atajo “%1”. Abra Configuración desde el menú de la bandeja para cambiarlo.</translation>
+        <translation>No se pudo registrar el atajo «%1». Abre Ajustes desde el menú de la bandeja para cambiarlo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="333"/>
         <source>贴图（剪贴板）</source>
-        <translation>Imagen del portapapeles de Pin</translation>
+        <translation>Fijar imagen del portapapeles</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="334"/>
         <source>隐藏 / 显示所有贴图</source>
-        <translation>Ocultar / mostrar todas las imágenes pinadas</translation>
+        <translation>Ocultar o mostrar todas las imágenes fijadas</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="323"/>
@@ -3723,7 +3723,7 @@
     <message>
         <location filename="../controller.cpp" line="325"/>
         <source>检查更新…</source>
-        <translation>Compruebe si hay actualizaciones...</translation>
+        <translation>Buscar actualizaciones…</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="326"/>
@@ -3743,29 +3743,29 @@
     <message>
         <location filename="../controller.cpp" line="418"/>
         <source>界面语言加载失败，请重新安装 EditHere。</source>
-        <translation>No se pudo cargar el idioma de la interfaz. Por favor, vuelva a instalar EditHere.</translation>
+        <translation>No se pudo cargar el idioma de la interfaz. Vuelve a instalar EditHere.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="398"/>
         <source>
 开机自启未能恢复：</source>
         <translation>
-El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
+No se pudo restaurar el inicio automático: </translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="529"/>
         <source>EditHere 开机自启</source>
-        <translation>EditHere se inicia en el inicio de sesión</translation>
+        <translation>EditHere se abre al iniciar sesión</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="599"/>
         <source>示例产品页面</source>
-        <translation>Página del producto de la muestra</translation>
+        <translation>Página de producto de ejemplo</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="661"/>
         <source>EditHere 更新</source>
-        <translation>EditHere Actualización</translation>
+        <translation>Actualización de EditHere</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="664"/>
@@ -3781,17 +3781,17 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="936"/>
         <source>只能对当前屏幕选区进行长截图，请重新截取屏幕。</source>
-        <translation>La captura de desplazamiento requiere una selección de la pantalla actual. Tome una nueva captura de pantalla.</translation>
+        <translation>La captura con desplazamiento requiere una selección de la pantalla actual. Haz otra captura de pantalla.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="940"/>
         <source>长截图选区过小，请选择至少 64 × 120 px 的内容区域。</source>
-        <translation>La selección es muy pequeña. Seleccione una región de contenido de al menos 64 × 120 px.</translation>
+        <translation>La selección es muy pequeña. Selecciona una región de contenido de al menos 64 × 120 px.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1352"/>
         <source>无法匹配相邻画面，采集已停止。可完成已有部分或返回选区重试。</source>
-        <translation>No puede coincidir con marcos adyacentes. La captura se ha detenido. Finalice la parte capturada o vuelva a la selección.</translation>
+        <translation>No se pudieron alinear los fotogramas consecutivos. La captura se ha detenido. Finaliza la parte capturada o vuelve a la selección.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1067"/>
@@ -3806,7 +3806,7 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="662"/>
         <source>发现新版本 %1。</source>
-        <translation>Una nueva versión, %1, está disponible.</translation>
+        <translation>Versión original %1 disponible. Si la instalas, podrías perder la traducción al español.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="673"/>
@@ -3816,12 +3816,12 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="675"/>
         <source>稍后提醒</source>
-        <translation>Recuérdame Más Tarde</translation>
+        <translation>Recordármelo más tarde</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="715"/>
         <source>EditHere 安装结果</source>
-        <translation>EditHere resultado de instalación</translation>
+        <translation>Resultado de la instalación de EditHere</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="719"/>
@@ -3841,7 +3841,7 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="725"/>
         <source>暂存目录：%1</source>
-        <translation>Directorio de estadificación: %1</translation>
+        <translation>Directorio de preparación: %1</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="832"/>
@@ -3858,12 +3858,12 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
         <location filename="../controller.cpp" line="1107"/>
         <location filename="../controller.cpp" line="1288"/>
         <source>页面一直在变化，等待稳定画面超时。请暂停动画后重试。</source>
-        <translation>Se espera esperar a que la página se asiente. Haga una pausa en las animaciones y vuelva a intentarlo.</translation>
+        <translation>Se agotó el tiempo de espera sin que la página se estabilizara. Pausa las animaciones e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1108"/>
         <source>画面采集超时，请返回选区重试。</source>
-        <translation>Captura de pantalla cronometrada. Vuelva a la selección e inténtelo de nuevo.</translation>
+        <translation>Se agotó el tiempo de espera de la captura. Vuelve a la selección e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1148"/>
@@ -3873,40 +3873,40 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="1260"/>
         <source>原滚动窗口已关闭、移动或被遮挡，请返回选区重试。</source>
-        <translation>La ventana original estaba cerrada, movida o cubierta. Vuelva a la selección e inténtelo de nuevo.</translation>
+        <translation>La ventana original se ha cerrado, movido o cubierto. Vuelve a la selección e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1276"/>
         <source>屏幕选区采集失败，请重新选择区域。</source>
-        <translation>No se puede capturar la selección de pantalla. Seleccione la región de nuevo.</translation>
+        <translation>No se puede capturar la selección de pantalla. Selecciona la región de nuevo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1324"/>
         <source>长截图选区超过图像上限，请缩小区域后重试。</source>
-        <translation>La selección supera el límite de imagen. Seleccione una región más pequeña e inténtelo de nuevo.</translation>
+        <translation>La selección supera el límite de tamaño. Selecciona una región más pequeña e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1337"/>
         <location filename="../controller.cpp" line="1351"/>
         <source>已达长截图上限，可以完成已拼接的部分。</source>
-        <translation>Se ha alcanzado el límite de captura. Puedes terminar la porción cosida.</translation>
+        <translation>Se ha alcanzado el límite de captura. Puedes finalizar la parte ya unida.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1347"/>
         <source>内容没有产生可拼接的滚动，请选择可滚动的内容区域。</source>
-        <translation>No se puede coser ningún nuevo contenido de desplazamiento. Seleccione una región de contenido desplazable.</translation>
+        <translation>No se puede añadir más contenido. Selecciona una región que admita desplazamiento.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1360"/>
         <source>滚动过快，新画面与已拼接部分没有重叠。
 请稍微往回滚动，对上后会继续拼接。</source>
-        <translation>Se desplaza demasiado rápido: la nueva vista ya no se superpone a la parte cosida.
-Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.</translation>
+        <translation>Te has desplazado demasiado rápido y la vista ya no se solapa con la captura.
+Retrocede un poco para que ambas coincidan y se reanude la captura.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1429"/>
         <source>已停止截图，可调整选区后重新开始。</source>
-        <translation>Captura cancelada. Ajuste la selección y comience de nuevo.</translation>
+        <translation>Captura cancelada. Ajusta la selección y vuelve a empezar.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1480"/>
@@ -3917,17 +3917,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../controller.cpp" line="1547"/>
         <location filename="../controller.cpp" line="1576"/>
         <source>采集已暂停，正在保存长截图。</source>
-        <translation>La captura se detuvo. Guardar la captura de pantalla de desplazamiento.</translation>
+        <translation>Captura detenida. Guarda la captura con desplazamiento.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1555"/>
         <source>保存长截图</source>
-        <translation>Guardar captura de desplazamiento</translation>
+        <translation>Guardar captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1555"/>
         <source>PNG 图像 (*.png)</source>
-        <translation>Imágenes de PNG (*.png)</translation>
+        <translation>Imágenes PNG (*.png)</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1564"/>
@@ -3937,33 +3937,33 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../controller.cpp" line="1606"/>
         <source>长截图</source>
-        <translation>Captura de desplazamiento</translation>
+        <translation>Captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1689"/>
         <source>第 %1 张 · 已不在缓存里</source>
-        <translation>No. No. %1 · ya no está en la caché</translation>
+        <translation>N.º %1 · ya no está en la caché</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1690"/>
         <source>第 %1 张 · %2 × %3</source>
-        <translation>No. No. %1 · %2 × %3</translation>
+        <translation>N.º %1 · %2 × %3</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1711"/>
         <location filename="../controller.cpp" line="1735"/>
         <source>这张截图已经不在缓存里了。</source>
-        <translation>Esa captura ya no está en el caché.</translation>
+        <translation>Esa captura ya no está en la caché.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1730"/>
         <source>已记住这个样式，以后每次截图都从这里开始。</source>
-        <translation>Estilo recordado: cada captura a partir de ahora comienza a partir de ella.</translation>
+        <translation>Estilo guardado. Se aplicará a las próximas capturas.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1740"/>
         <source>历史截图</source>
-        <translation>Captura más temprana</translation>
+        <translation>Captura más antigua</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1744"/>
@@ -3993,7 +3993,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../controller.cpp" line="1863"/>
         <source>PNG 图片 (*.png);;JPEG 图片 (*.jpg);;所有文件 (*)</source>
-        <translation>Imagen PNG (*.png);; imagen JPEG (*.jpg);;Todos los archivos (*)</translation>
+        <translation>Imagen PNG (*.png);;Imagen JPEG (*.jpg);;Todos los archivos (*)</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1567"/>
@@ -4005,17 +4005,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../controller.cpp" line="422"/>
         <location filename="../controller.cpp" line="541"/>
         <source>“%1”快捷键未能恢复，请在设置中更换组合键。</source>
-        <translation>No se pudo restaurar el atajo “%1”. Seleccione otra combinación de teclas en Configuración.</translation>
+        <translation>No se pudo restaurar el atajo “%1”. Selecciona otra combinación de teclas en Configuración.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="444"/>
         <source>“%1”快捷键无法注册，请更换组合键。</source>
-        <translation>No se pudo registrar el atajo “%1”. Elija otra combinación de claves.</translation>
+        <translation>No se pudo registrar el atajo «%1». Elige otra combinación de teclas.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1526"/>
         <source>选区尺寸已调整，点击开始从新选区采集。</source>
-        <translation>Selección redimida. Haga clic en Inicio para capturar la nueva región.</translation>
+        <translation>Ha cambiado el tamaño de la selección. Pulsa Iniciar para capturar la nueva región.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1872"/>
@@ -4025,7 +4025,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../controller.cpp" line="1872"/>
         <source>无法写入 %1，请检查目录是否存在以及是否可写。</source>
-        <translation>No se pudo escribir %1. Compruebe que la carpeta existe y es escribible.</translation>
+        <translation>No se pudo escribir en %1. Comprueba que la carpeta existe y tienes permiso de escritura.</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1938"/>
@@ -4038,7 +4038,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../diagnosticspage.cpp" line="54"/>
         <source>无法打开日志目录，可以复制上方路径手动打开。</source>
-        <translation>No se pudo abrir la carpeta de registro. Copie la ruta de acceso para abrirla manualmente.</translation>
+        <translation>No se pudo abrir la carpeta de registros. Copia la ruta para abrirla manualmente.</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="68"/>
@@ -4048,7 +4048,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../diagnosticspage.cpp" line="69"/>
         <source>遇到问题后，导出日志并随问题描述一起反馈。日志记录程序版本、运行环境、操作状态和错误，不包含截图、视频或批注内容。日志仅保存在本机，不会自动上传。</source>
-        <translation>Cuando se produce un problema, exportar los registros y enviarlos con una descripción del problema. Los registros contienen la versión de la aplicación, el entorno de tiempo de ejecución, el estado de operación y los errores. No incluyen capturas de pantalla, vídeos o contenido de anotaciones. Los registros permanecen en este equipo y nunca se cargan automáticamente.</translation>
+        <translation>Si surge un problema, exporta los registros y envíalos junto con una descripción de lo ocurrido. Contienen la versión de la aplicación, el entorno de ejecución, el estado de las operaciones y los errores. No incluyen capturas, vídeos ni anotaciones. Se guardan en este equipo y nunca se envían automáticamente.</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="70"/>
@@ -4058,17 +4058,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../diagnosticspage.cpp" line="71"/>
         <source>将近期日志和运行环境汇总为一个文本文件，方便反馈问题。</source>
-        <translation>Guarde los registros recientes y los detalles de tiempo de ejecución en un archivo de texto para ayudar a informar de un problema.</translation>
+        <translation>Guarda los registros recientes y los detalles del entorno en un archivo de texto para informar de un problema.</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="72"/>
         <source>打开日志目录</source>
-        <translation>Abrir la carpeta de registro</translation>
+        <translation>Abrir carpeta de registros</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="73"/>
         <source>查看程序自动保存的日志文件。</source>
-        <translation>Vea los archivos de registro guardados automáticamente por la aplicación.</translation>
+        <translation>Consulta los registros que la aplicación guarda automáticamente.</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="78"/>
@@ -4078,17 +4078,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../diagnosticspage.cpp" line="82"/>
         <source>自动记录错误，并限制日志大小；旧日志会自动轮换。</source>
-        <translation>Los errores se registran automáticamente. El tamaño del registro es limitado y los registros más antiguos se giran.</translation>
+        <translation>Los errores se registran automáticamente. Al alcanzar el límite de tamaño, se sustituyen los registros más antiguos.</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="83"/>
         <source>日志写入失败：%1</source>
-        <translation>No se pudo escribir los registros: %1</translation>
+        <translation>No se pudieron escribir los registros: %1</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="88"/>
         <source>导出诊断日志</source>
-        <translation>Diagnóstico de exportación</translation>
+        <translation>Exportar diagnóstico</translation>
     </message>
     <message>
         <location filename="../diagnosticspage.cpp" line="90"/>
@@ -4110,7 +4110,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <name>h2d::Editor</name>
     <message>
         <source>复位并取消选框，保留原图和文字批注 (Delete)</source>
-        <translation>Restablecer el componente y eliminar su contorno. Mantenga la imagen y los comentarios. (Eliminar)</translation>
+        <translation>Restablecer el componente y eliminar su contorno sin borrar la imagen ni los comentarios (Supr)</translation>
     </message>
     <message>
         <source>取消选框</source>
@@ -4141,7 +4141,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="255"/>
         <source>无法使用？</source>
-        <translation>¿Necesita ayuda?</translation>
+        <translation>¿Necesitas ayuda?</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="673"/>
@@ -4151,7 +4151,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="685"/>
         <source>重新截图</source>
-        <translation>Retomar captura de pantalla</translation>
+        <translation>Repetir captura de pantalla</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="686"/>
@@ -4161,7 +4161,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="688"/>
         <source>设置</source>
-        <translation>Configuración</translation>
+        <translation>Ajustes</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="689"/>
@@ -4222,7 +4222,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="700"/>
         <source>AI 正在等待你的修改意见</source>
-        <translation>La IA está esperando su opinión</translation>
+        <translation>La IA espera tus comentarios</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="702"/>
@@ -4232,12 +4232,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="704"/>
         <source>完成并返回 AI</source>
-        <translation>Terminar y volver a la IA</translation>
+        <translation>Finalizar y volver a la IA</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="705"/>
         <source>圈出位置，或添加一条全局意见。</source>
-        <translation>Marque un lugar o agregue una nota general.</translation>
+        <translation>Marca un punto o añade una nota general.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="718"/>
@@ -4279,7 +4279,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="808"/>
         <source>框选</source>
-        <translation>Caja</translation>
+        <translation>Rectángulo</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="808"/>
@@ -4294,7 +4294,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1033"/>
         <source>源视频未找到，可查看已保存的批注画面，或重新指定视频。</source>
-        <translation>Video de fuente no encontrado. Puede ver fotogramas anotados guardados o localizar el vídeo de nuevo.</translation>
+        <translation>No se encuentra el vídeo original. Puedes ver los fotogramas anotados que guardaste o volver a localizar el vídeo.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1131"/>
@@ -4312,27 +4312,27 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../editor.cpp" line="464"/>
         <location filename="../editor.cpp" line="957"/>
         <source>整组意见</source>
-        <translation>Retroalimentación de grupo</translation>
+        <translation>Comentarios del conjunto</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="935"/>
         <source>只返回有批注的页面；AI 按页面 ID 维护组图</source>
-        <translation>Solo se devuelven páginas anotadas; AI mantiene el conjunto de imágenes utilizando los ID de página</translation>
+        <translation>Solo se devuelven las páginas anotadas. La IA conserva el conjunto mediante los ID de página.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="959"/>
         <source>针对整个项目的要求会单独返回给 AI，无需给每一页重复批注。</source>
-        <translation>Los comentarios sobre todo el proyecto se devuelven por separado; no es necesario repetirlo en cada página.</translation>
+        <translation>Los comentarios generales se devuelven por separado. No hace falta repetirlos en cada página.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="972"/>
         <source>整组意见不能超过 10000 字符</source>
-        <translation>La información de revisión de grupo no puede exceder los 10.000 caracteres</translation>
+        <translation>Los comentarios del conjunto no pueden superar los 10 000 caracteres</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1265"/>
         <source>退出全屏</source>
-        <translation>Salida a pantalla completa</translation>
+        <translation>Salir de pantalla completa</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1389"/>
@@ -4352,28 +4352,28 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../editor.cpp" line="1401"/>
         <location filename="../editor.cpp" line="2848"/>
         <source>复制 JSON 文本（携带原图信息），适用于无法发送文件的 Agent。</source>
-        <translation>Copie el texto JSON incluyendo la imagen original, para los agentes que no pueden aceptar archivos.</translation>
+        <translation>Copiar el texto JSON con la imagen original para agentes que no admiten archivos.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1402"/>
         <location filename="../editor.cpp" line="2849"/>
         <source>复制 JSON 文本（默认不携带原图信息），适用于无法发送文件的 Agent。</source>
-        <translation>Copie el texto JSON (imagen original excluida por defecto), para los agentes que no pueden recibir archivos.</translation>
+        <translation>Copiar el texto JSON sin la imagen original de forma predeterminada para agentes que no admiten archivos.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2807"/>
         <source>AI 解析（预览）：把画面与批注转成文字需求，结果请核对。</source>
-        <translation>Análisis de IA (vista previa): convierte capturas de pantalla y anotaciones en requisitos escritos; revise el resultado.</translation>
+        <translation>Análisis de IA (vista previa). Convierte capturas y anotaciones en requisitos escritos. Revisa el resultado.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1462"/>
         <source>展开批注框</source>
-        <translation>Expande la caja de anotaciones</translation>
+        <translation>Expandir cuadro de anotaciones</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1462"/>
         <source>收起批注框</source>
-        <translation>Colapsa la caja de anotaciones</translation>
+        <translation>Contraer cuadro de anotaciones</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1469"/>
@@ -4383,7 +4383,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1470"/>
         <source>位置变化</source>
-        <translation>Se movió</translation>
+        <translation>Movido</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1471"/>
@@ -4393,7 +4393,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1472"/>
         <source>框 (%1,%2)→(%3,%4)</source>
-        <translation>Caja (%1,%2)→(%3,%4)</translation>
+        <translation>Rectángulo (%1,%2) → (%3,%4)</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1530"/>
@@ -4414,7 +4414,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1539"/>
         <source>写下你的想法…</source>
-        <translation>Escriba lo que tiene en mente...</translation>
+        <translation>Escribe tu idea…</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1639"/>
@@ -4429,12 +4429,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1640"/>
         <source>收起批注全文</source>
-        <translation>Colapsa el texto completo de la anotación</translation>
+        <translation>Contraer texto de la anotación</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1640"/>
         <source>展开批注全文</source>
-        <translation>Expanda el texto completo de la anotación</translation>
+        <translation>Expandir texto de la anotación</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1705"/>
@@ -4444,12 +4444,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1750"/>
         <source>点击此处为这次移动添加文字…</source>
-        <translation>Haga clic aquí para agregar texto para este movimiento...</translation>
+        <translation>Haz clic aquí para describir este movimiento…</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1765"/>
         <source>移动 (%1,%2) → (%3,%4)</source>
-        <translation>Muévete (%1,%2) → (%3,%4)</translation>
+        <translation>Movimiento (%1,%2) → (%3,%4)</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1574"/>
@@ -4469,7 +4469,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../editor.cpp" line="2194"/>
         <location filename="../editor.cpp" line="2934"/>
         <source>携带原图信息（嵌入 JSON）</source>
-        <translation>Incluir imagen original (incrustado en JSON)</translation>
+        <translation>Incluir imagen original (incrustada en JSON)</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2222"/>
@@ -4491,7 +4491,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2230"/>
         <source>&lt;h3&gt;1. 发送 JSON 文本被截断，又无法发送 JSON 文件？&lt;/h3&gt;&lt;p&gt;在“复制 JSON 内容”按钮内的选项中选择“不携带原图信息”，再复制 JSON 内容，并向 Agent 一起上传原图。&lt;/p&gt;&lt;h3&gt;2. 都不支持上传，只支持对话怎么办？&lt;/h3&gt;&lt;p&gt;可以尝试发送不包含原图信息的 JSON 文本。但由于没有附带原图，暂时无法确认效果。&lt;/p&gt;&lt;h3&gt;3. AI 没认出来原图信息怎么办？&lt;/h3&gt;&lt;p&gt;可以在提示词中加一句：“参考 JSON 文件中的图片信息……”；如果仍失败，建议使用第一种方式。&lt;/p&gt;&lt;h3&gt;4. 粘贴文件时只有 JSON，没有图片？&lt;/h3&gt;&lt;p&gt;部分客户端只接收文件列表中的一个附件。先粘贴“复制 JSON 内容”，再用“复制带批注图片”（Ctrl+C）单独粘贴 PNG 图片。按钮若未显示，可从底部“更多”菜单进入。组图和视频按需逐页或逐帧复制，也可保存图片后拖入客户端。&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;1. ¿El texto JSON se trunca y los archivos JSON no se pueden enviar?&lt;/h3&gt;&lt;p&gt;Elija “Excluir imagen original” dentro del botón “Copiar contenido JSON”, copiar el texto JSON y cargar la imagen original al Agente por separado.&lt;/p&gt;&lt;h3&gt;2. ¿Qué pasa si solo se admiten mensajes de chat?&lt;/h3&gt;&lt;p&gt;Puede intentar enviar texto JSON sin la imagen original. Su efectividad no se puede confirmar sin la imagen.&lt;/p&gt;&lt;h3&gt;3. ¿Qué pasa si la IA no reconoce la imagen original?&lt;/h3&gt;&lt;p&gt;Agregue “Consulte la información de la imagen en el archivo JSON...” a su mensaje. Si sigue fallando, utilice el primer método.&lt;/p&gt;&lt;h3&gt;4. Solo se pega JSON, sin la imagen?&lt;/h3&gt;&lt;p&gt;Algunos clientes aceptan solo un archivo adjunto de una lista de archivos. Pegue “Copiar texto JSON” primero, luego use “Copiar imagen anotada” (Ctrl+C) para pegar un PNG por separado. Si el botón está oculto, ábralo desde el menú inferior “Más”. Para conjuntos de imágenes y vídeos, copie las páginas o marcos necesarios individualmente, o guarde imágenes y arrástrelas al cliente.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;1. ¿Se corta el texto JSON y no puedes enviar archivos JSON?&lt;/h3&gt;&lt;p&gt;Elige «Excluir imagen original» en «Copiar contenido JSON», copia el texto JSON y envía la imagen original al agente por separado.&lt;/p&gt;&lt;h3&gt;2. ¿Y si solo se admiten mensajes de chat?&lt;/h3&gt;&lt;p&gt;Prueba a enviar el texto JSON sin la imagen original. Sin ella no se puede garantizar el resultado.&lt;/p&gt;&lt;h3&gt;3. ¿Y si la IA no reconoce la imagen original?&lt;/h3&gt;&lt;p&gt;Añade «Consulta los datos de imagen del archivo JSON…» a tu mensaje. Si falla, usa el primer método.&lt;/p&gt;&lt;h3&gt;4. ¿Solo se pega el JSON, sin la imagen?&lt;/h3&gt;&lt;p&gt;Algunos clientes solo aceptan un archivo adjunto. Usa primero «Copiar texto JSON» y pega el texto. Después usa «Copiar imagen anotada» (Ctrl+C) y pega el PNG por separado. Si el botón está oculto, abre el menú «Más» de la parte inferior. Para conjuntos de imágenes y vídeos, copia las páginas o los fotogramas uno a uno o guarda las imágenes y arrástralas al cliente.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1693"/>
@@ -4508,7 +4508,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2813"/>
         <source>复制 JSON 内容</source>
-        <translation>Copie el contenido de JSON</translation>
+        <translation>Copiar contenido JSON</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2830"/>
@@ -4518,12 +4518,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2313"/>
         <source>在调整后的画面批注 · 滚轮切换范围 · 单击或拖动框选</source>
-        <translation>Anotar en la imagen ajustada · Desplácese para cambiar la región · Haga clic o arrastre para seleccionar</translation>
+        <translation>Anotar en la imagen ajustada · Usa la rueda para cambiar de región · Haz clic o arrastra para seleccionar</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="499"/>
         <source>重新指定视频</source>
-        <translation>Vuelve a localizar el vídeo</translation>
+        <translation>Volver a localizar el vídeo</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="500"/>
@@ -4540,7 +4540,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="707"/>
         <source>可拖入图片或视频，也可粘贴图片</source>
-        <translation>Suelte una imagen o un vídeo aquí, o pegue una imagen</translation>
+        <translation>Suelta una imagen o un vídeo aquí o pega una imagen</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1551"/>
@@ -4551,12 +4551,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1557"/>
         <source>是，作为子批注</source>
-        <translation>Sí, como una anotación infantil</translation>
+        <translation>Sí, como anotación secundaria</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1560"/>
         <source>否，独立对象</source>
-        <translation>No, objeto separado</translation>
+        <translation>No, como objeto independiente</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1597"/>
@@ -4571,33 +4571,33 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1604"/>
         <source>识别的区域文字</source>
-        <translation>Texto de la región reconocida</translation>
+        <translation>Texto reconocido en la región</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1701"/>
         <source>属于上级 · %1</source>
-        <translation>Pertenece a los padres · %1</translation>
+        <translation>Pertenece al elemento principal · %1</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2038"/>
         <source>这个框是指大爆炸移动后的内容吗？</source>
-        <translation>¿Esta caja está destinada al contenido movido en la vista despiezada?</translation>
+        <translation>¿Se refiere este rectángulo al contenido que has movido en la vista despiezada?</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2255"/>
         <location filename="../editor.cpp" line="2875"/>
         <source>JSON 与配套图片文件已复制</source>
-        <translation>Archivos de imagen JSON y complementarios copiados</translation>
+        <translation>Se han copiado el JSON y las imágenes adjuntas</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2314"/>
         <source>滚轮切换范围 · 单击批注 · 拖动框选</source>
-        <translation>Desplácese para cambiar la región · Haga clic para anotar · Arrastre para seleccionar</translation>
+        <translation>Usa la rueda para cambiar de región · Haz clic para anotar · Arrastra para seleccionar</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2329"/>
         <source>悬停滚轮选范围 · 拖边改宽高 · 拖角等比 · 点标注或框选可添加意见</source>
-        <translation>Pasa el flote y desplázate para elegir una región · Arrastra los bordes para cambiar el tamaño · Arrastra una esquina a escala proporcionalmente · Usa punto o cuadro para dejar una nota</translation>
+        <translation>Usa la rueda sobre la imagen para elegir una región · Arrastra los bordes para cambiar su tamaño o una esquina para mantener las proporciones · Usa Punto o Rectángulo para añadir una nota</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2517"/>
@@ -4607,7 +4607,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2538"/>
         <source>保存 EditHere 项目</source>
-        <translation>Guardar EditHere proyecto</translation>
+        <translation>Guardar proyecto de EditHere</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2537"/>
@@ -4617,7 +4617,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="712"/>
         <source>切换适应窗口 / 原始像素 1:1</source>
-        <translation>Cambiar entre el ajuste a la ventana / píxeles nativos 1:1</translation>
+        <translation>Alternar entre ajuste a la ventana y tamaño real (1:1)</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2540"/>
@@ -4627,46 +4627,46 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2559"/>
         <source>项目已保存，可双击继续编辑</source>
-        <translation>Proyecto salvado. Haga doble clic para seguir editando.</translation>
+        <translation>Proyecto guardado. Haz doble clic para seguir editándolo.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2559"/>
         <source>项目已保存，可从 EditHere 导入继续编辑</source>
-        <translation>Proyecto salvado. Importarlo desde EditHere para seguir editando.</translation>
+        <translation>Proyecto guardado. Impórtalo en EditHere para seguir editándolo.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2608"/>
         <location filename="../editor.cpp" line="2630"/>
         <location filename="../editor.cpp" line="2984"/>
         <source>请先完成或取消当前 AI 批注任务</source>
-        <translation>Finalizar o cancelar la tarea actual de anotación de IA primero</translation>
+        <translation>Finaliza o cancela primero la tarea de anotación de IA en curso</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2615"/>
         <location filename="../editor.cpp" line="2690"/>
         <source>保留当前修改？</source>
-        <translation>¿Guardar sus cambios?</translation>
+        <translation>¿Guardar los cambios?</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2615"/>
         <location filename="../editor.cpp" line="2691"/>
         <source>当前批注或布局修改尚未保存。是否先保存项目？</source>
-        <translation>Los cambios de anotación o de diseño no se han guardado todavía. ¿Salvar el proyecto primero?</translation>
+        <translation>Hay anotaciones o cambios de diseño sin guardar. ¿Quieres guardar primero el proyecto?</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2695"/>
         <source>不再提醒，可在设置中修改</source>
-        <translation>No vuelva a preguntar, se puede cambiar en la configuración</translation>
+        <translation>No volver a preguntar (puedes cambiarlo en Ajustes)</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2721"/>
         <source>项目组图</source>
-        <translation>Conjunto de imagen de proyecto</translation>
+        <translation>Conjunto de imágenes del proyecto</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2749"/>
         <source>剪贴板图片</source>
-        <translation>Imagen del portaparable</translation>
+        <translation>Imagen del portapapeles</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2770"/>
@@ -4711,7 +4711,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2799"/>
         <source>未勾选时将 JSON 与原图作为独立文件复制。</source>
-        <translation>Cuando no esté marcada, copie JSON y la imagen original como archivos separados.</translation>
+        <translation>Si desmarcas esta opción, el JSON y la imagen original se copiarán en archivos separados.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2804"/>
@@ -4726,17 +4726,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2841"/>
         <source>原图作为配套文件保存；请将 JSON 与图片一起交给 Agent。</source>
-        <translation>El original es un archivo complementario; envíe el JSON y las imágenes al agente juntos.</translation>
+        <translation>Envía el JSON y las imágenes al agente juntos. La imagen original va en un archivo aparte.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2842"/>
         <source>图片编码仅在预览中折叠，复制文件包含完整原图。</source>
-        <translation>La codificación de imágenes se dobla solo en esta vista previa; los archivos copiados contienen la imagen original completa.</translation>
+        <translation>Los datos de imagen solo se ocultan en esta vista previa. Los archivos copiados contienen la imagen original completa.</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2801"/>
         <source>标准化 JSON</source>
-        <translation>JSON Estándar</translation>
+        <translation>JSON estándar</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2812"/>
@@ -4756,7 +4756,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2991"/>
         <source>拖入的图片</source>
-        <translation>Imagen caída</translation>
+        <translation>Imagen arrastrada</translation>
     </message>
 </context>
 <context>
@@ -4765,17 +4765,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../platform_mac.mm" line="1083"/>
         <location filename="../platform_win.cpp" line="1131"/>
         <source>全局快捷键只支持一组按键，不能使用连续组合。</source>
-        <translation>El acceso directo global admite solo una combinación de teclas, no una secuencia.</translation>
+        <translation>El atajo global solo admite una combinación de teclas, no una secuencia.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="1091"/>
         <source>不支持此按键，请使用字母、数字、F1–F20 或方向与导航键。</source>
-        <translation>Esta clave no es soportada. Utilice una letra, un dígito, una F1–F20 o una tecla de navegación.</translation>
+        <translation>Tecla no admitida. Usa una letra, un dígito, F1–F20 o una tecla de navegación.</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="1127"/>
         <source>无法监听系统快捷键（错误 %1）。</source>
-        <translation>No se podía escuchar los atajos del sistema (error %1).</translation>
+        <translation>No se pudieron detectar los atajos del sistema (error %1).</translation>
     </message>
     <message>
         <location filename="../platform_mac.mm" line="1139"/>
@@ -4785,7 +4785,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../platform_win.cpp" line="1139"/>
         <source>不支持此按键，请使用字母、数字、F1–F24、PrintScreen 或方向与导航键。</source>
-        <translation>Esta clave no es soportada. Utilice una letra, un dígito, F1-F24, pantalla impresa o una tecla de navegación o flecha.</translation>
+        <translation>Tecla no admitida. Usa una letra, un dígito, F1–F24, Impr Pant, una tecla de navegación o una flecha.</translation>
     </message>
     <message>
         <location filename="../platform_win.cpp" line="1153"/>
@@ -4795,7 +4795,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../platform_win.cpp" line="1160"/>
         <source>这个快捷键已被其他应用或系统占用，请更换一组按键。</source>
-        <translation>Este acceso directo ya es utilizado por otra aplicación o por el sistema. Elige una combinación diferente.</translation>
+        <translation>Este atajo ya es utilizado por otra aplicación o por el sistema. Elige una combinación diferente.</translation>
     </message>
     <message>
         <location filename="../platform_win.cpp" line="1161"/>
@@ -4805,7 +4805,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../platform_linux.cpp" line="232"/>
         <source>请选择单个快捷键组合。</source>
-        <translation>Elige una única combinación de acceso directo.</translation>
+        <translation>Elige una única combinación de teclas.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="253"/>
@@ -4830,12 +4830,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../platform_linux.cpp" line="273"/>
         <source>此按键无法注册为全局快捷键。</source>
-        <translation>Esta clave no se puede registrar como un atajo global.</translation>
+        <translation>Esta tecla no se puede registrar como atajo global.</translation>
     </message>
     <message>
         <location filename="../platform_linux.cpp" line="294"/>
         <source>快捷键已被其他程序占用。</source>
-        <translation>El acceso directo ya es utilizado por otra aplicación.</translation>
+        <translation>Otra aplicación ya usa este atajo.</translation>
     </message>
 </context>
 <context>
@@ -4874,7 +4874,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="138"/>
         <source>先放进一张界面图</source>
-        <translation>Comiencen con una captura de pantalla de su interfaz de usuario</translation>
+        <translation>Empieza con una captura de la interfaz</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="138"/>
@@ -4884,22 +4884,22 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="138"/>
         <source>写下风格与意图</source>
-        <translation>Anote el estilo y la intención</translation>
+        <translation>Describe el estilo y la intención</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="139"/>
         <source>用大爆炸调整布局</source>
-        <translation>Ajuste el diseño con la vista despiezada</translation>
+        <translation>Ajusta el diseño con la vista despiezada</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="139"/>
         <source>把反馈交给 AI</source>
-        <translation>Entregue los comentarios a su IA</translation>
+        <translation>Envía los comentarios a tu IA</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="139"/>
         <source>随时回来看看</source>
-        <translation>Vuelva en cualquier momento</translation>
+        <translation>Vuelve cuando quieras</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="143"/>
@@ -4909,37 +4909,37 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="157"/>
         <source>点导入打开图片或项目，也可以直接截图。图片还能拖进窗口，或从剪贴板粘贴。</source>
-        <translation>Haga clic en Importar para abrir una imagen o proyecto, o tome una captura de pantalla. También puedes soltar una imagen en la ventana o pegarla desde el portapapeles.</translation>
+        <translation>Pulsa Importar para abrir una imagen o un proyecto o haz una captura de pantalla. También puedes soltar una imagen en la ventana o pegarla desde el portapapeles.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="161"/>
         <source>选中智能选块，把鼠标放在目标上。滚轮可切换所有包含鼠标的框：向上更大，向下更小；单击添加批注。</source>
-        <translation>Elija Smart seleccione y pase el cursor sobre su objetivo. Desplácese para desplazarse por cada cuadro debajo del cursor, hacia arriba para más grande, hacia abajo para más pequeño, luego haga clic para agregar una anotación.</translation>
+        <translation>Elige Selección inteligente y sitúa el puntero sobre la zona que te interesa. Gira la rueda hacia arriba para seleccionar una región mayor o hacia abajo para elegir una menor. Haz clic para añadir una anotación.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="165"/>
         <source>圈出位置后，写清想要的风格和改变，例如「更轻盈、安静，减少装饰」。整页方向可用全局批注表达。</source>
-        <translation>Una vez que haya marcado un lugar, describa el estilo y el cambio que desea, por ejemplo, “más ligero, más tranquilo, menos decoración”. Utilice una anotación global para la dirección de toda la página.</translation>
+        <translation>Marca una zona y describe el cambio de estilo que buscas, por ejemplo, «más claro, más sobrio y con menos adornos». Usa una anotación global para dar indicaciones sobre toda la página.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="169"/>
         <source>打开大爆炸后，选块并拖动来移动布局。拖边缘可自由拉伸，拖角点会等比缩放。调整结果会随反馈保存。</source>
-        <translation>Con la vista despiezada activada, seleccione un bloque y arrástrelo para mover el diseño. Arrastre un borde para estirar el bloque libremente o una esquina para cambiar su tamaño de forma proporcional. Sus ajustes se guardan junto con la información de revisión.</translation>
+        <translation>Activa la vista despiezada, selecciona un bloque y arrástralo para moverlo. Arrastra un borde para estirarlo o una esquina para mantener las proporciones. Los ajustes se guardan junto con los comentarios.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="175"/>
         <source>点「查看 JSON」，检查批注与布局变化，再复制 JSON 给 AI。JSON 默认包含原图，让 AI 能结合画面理解你的意图。</source>
-        <translation>Haga clic en “Ver JSON” para revisar las anotaciones y los cambios de diseño, luego copie el JSON a su IA. El JSON incluye la imagen de origen de forma predeterminada, por lo que la IA puede ver la imagen y comprender su intención.</translation>
+        <translation>Pulsa «Ver JSON» para revisar las anotaciones y los cambios de diseño. Copia el JSON y envíaselo a tu IA. Incluye la imagen original de forma predeterminada para que la IA pueda verla y entender tus indicaciones.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="176"/>
         <source>点更多操作，选择「查看 JSON」，检查批注与布局变化，再复制 JSON 给 AI。JSON 默认包含原图。</source>
-        <translation>Haga clic en Más acciones y elija “Ver JSON” para revisar las anotaciones y los cambios de diseño, luego copie el JSON a su IA. El JSON incluye la imagen de origen por defecto.</translation>
+        <translation>En Más acciones, elige «Ver JSON» para revisar las anotaciones y los cambios de diseño. Copia el JSON y envíaselo a tu IA. Incluye la imagen original de forma predeterminada.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="181"/>
         <source>右上角的问号随时能从头打开引导。现在开始试试；按 Esc 或点跳过，也能直接回到编辑。</source>
-        <translation>El signo de interrogación en la esquina superior derecha vuelve a abrir la guía desde el principio en cualquier momento. Pruébelo ahora: presionar Esc o hacer clic en Omitir lo lleva directamente a la edición.</translation>
+        <translation>Pulsa el signo de interrogación de la esquina superior derecha para volver al principio de la guía cuando quieras. Prueba ahora a pulsar Esc u Omitir para empezar a editar.</translation>
     </message>
 </context>
 <context>
@@ -4949,47 +4949,47 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../explosion.cpp" line="244"/>
         <location filename="../explosion.cpp" line="301"/>
         <source>悬停滚轮切换所有区域 · 单击确认 · 拖动可手动分块 · Ctrl 多选</source>
-        <translation>Pasa el cursor y desplázate para hacer ciclos en todas las regiones · Haz clic para confirmar · Arrastra para dividir manualmente · Ctrl a multi-select</translation>
+        <translation>Rueda para cambiar de región · Clic para confirmar · Arrastra para dividir · Ctrl para seleccionar varias</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="232"/>
         <location filename="../explosion.cpp" line="245"/>
         <location filename="../explosion.cpp" line="292"/>
         <source>拖动移动 · 边缘调整宽高 · 角点等比缩放 · 滚轮缩放 · Ctrl 多选 · Esc 返回选块</source>
-        <translation>Arrastre para mover · Bordes para cambiar el tamaño · Esquinas a escala proporcionalmente · Desplácese para hacer zoom · Ctrl a multi-select · Esc volver a la selección</translation>
+        <translation>Arrastra para mover · Bordes para cambiar el tamaño · Esquinas para mantener las proporciones · Rueda para ampliar · Ctrl para seleccionar varios · Esc para volver</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="263"/>
         <location filename="../explosion.cpp" line="294"/>
         <source>拖动画框创建一个可调整的区域</source>
-        <translation>Arrastre para dibujar una región ajustable</translation>
+        <translation>Arrastra para dibujar una región ajustable</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="263"/>
         <source>悬停滚轮切换所有区域 · 单击确认</source>
-        <translation>Pase el cursor y desplácese para hacer un ciclo de todas las regiones · Haga clic para confirmar</translation>
+        <translation>Usa la rueda para cambiar de región · Haz clic para confirmar</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="281"/>
         <source>拖动可手动划分区域</source>
-        <translation>Arrastre para dividir las regiones manualmente</translation>
+        <translation>Arrastra para dividir las regiones manualmente</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="282"/>
         <location filename="../explosion.cpp" line="296"/>
         <location filename="../explosion.cpp" line="642"/>
         <source>%1 · %2 / %3 · 滚轮切换范围，单击确认</source>
-        <translation>%1 · %2 / %3 · Desplácese para cambiar la región, haga clic para confirmar</translation>
+        <translation>%1 · %2 / %3 · Usa la rueda para cambiar de región y haz clic para confirmar</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="304"/>
         <source>大爆炸组件画布</source>
-        <translation>Vista despiezada el lienzo de componentes</translation>
+        <translation>Lienzo de componentes en vista despiezada</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="591"/>
         <source>这个区域没有图像内容，请框选已有组件</source>
-        <translation>Esta región no tiene contenido de imagen. Seleccione un componente existente en su lugar.</translation>
+        <translation>Esta región no tiene contenido de imagen. Selecciona un componente existente en su lugar.</translation>
     </message>
 </context>
 <context>
@@ -5003,17 +5003,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../explosion.cpp" line="804"/>
         <location filename="../explosion.cpp" line="805"/>
         <source>显示分解框</source>
-        <translation>Mostrar cajas de descomposición</translation>
+        <translation>Mostrar contornos de los componentes</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="807"/>
         <source>宽</source>
-        <translation>W</translation>
+        <translation>An.</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="807"/>
         <source>高</source>
-        <translation>H</translation>
+        <translation>Al.</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="807"/>
@@ -5023,11 +5023,11 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../explosion.cpp" line="813"/>
         <source>为当前组件添加批注</source>
-        <translation>Añada una anotación para este componente</translation>
+        <translation>Añadir una anotación a este componente</translation>
     </message>
     <message>
         <source>复位组件</source>
-        <translation>Componente de reinicio</translation>
+        <translation>Restablecer componente</translation>
     </message>
     <message>
         <location filename="../explosion.cpp" line="813"/>
@@ -5037,7 +5037,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../explosion.cpp" line="845"/>
         <source>单击选择一个区域</source>
-        <translation>Haga clic para seleccionar una región</translation>
+        <translation>Haz clic para seleccionar una región</translation>
     </message>
 </context>
 <context>
@@ -5045,7 +5045,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../ocrdialog.cpp" line="70"/>
         <source>识别语言</source>
-        <translation>Lenguaje de reconocimiento</translation>
+        <translation>Idioma de reconocimiento</translation>
     </message>
     <message>
         <location filename="../ocrdialog.cpp" line="94"/>
@@ -5063,7 +5063,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../ocrdialog.cpp" line="98"/>
         <location filename="../ocrdialog.cpp" line="129"/>
         <source>重新识别</source>
-        <translation>Reconózcalo de nuevo</translation>
+        <translation>Volver a reconocer</translation>
     </message>
     <message>
         <location filename="../ocrdialog.cpp" line="100"/>
@@ -5109,27 +5109,27 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../ocr.cpp" line="678"/>
         <location filename="../ocr.cpp" line="788"/>
         <source>安装包缺少文字识别组件，请重新安装 EditHere。</source>
-        <translation>A la copia instalada le falta el componente de reconocimiento de texto. Por favor, vuelva a instalar EditHere.</translation>
+        <translation>Falta el componente de reconocimiento de texto. Vuelve a instalar EditHere.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="684"/>
         <source>无法创建临时目录，请检查磁盘空间与访问权限。</source>
-        <translation>No se pudo crear una carpeta temporal. Compruebe el espacio libre y los permisos.</translation>
+        <translation>No se pudo crear una carpeta temporal. Comprueba el espacio libre y los permisos.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="692"/>
         <source>无法写入临时图片，请检查磁盘空间与访问权限。</source>
-        <translation>No podía escribir la imagen temporal. Compruebe el espacio libre y los permisos.</translation>
+        <translation>No se pudo escribir la imagen temporal. Comprueba el espacio disponible y los permisos.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="731"/>
         <source>系统没有安装文字识别语言包。请在「系统设置 → 通用 → 语言与地区」中添加语言后重试。</source>
-        <translation>No se instala ningún lenguaje de reconocimiento. Agregue uno en Configuración del sistema → General → Idioma y región, luego inténtelo de nuevo.</translation>
+        <translation>No hay idiomas de reconocimiento instalados. Añade uno en Ajustes del Sistema → General → Idioma y región e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="733"/>
         <source>系统没有安装「%1」的文字识别语言包。请在「系统设置 → 通用 → 语言与地区」中添加该语言后重试。</source>
-        <translation>No se instala ningún lenguaje de reconocimiento para “%1”. Agregue ese idioma en Configuración del sistema → General → Idioma y región, luego inténtelo de nuevo.</translation>
+        <translation>No hay reconocimiento de texto para «%1». Añade el idioma en Ajustes del Sistema → General → Idioma y región e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="737"/>
@@ -5156,7 +5156,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../ocr.cpp" line="853"/>
         <source>无法启动 Tesseract。</source>
-        <translation>No podía comenzar Tesseract.</translation>
+        <translation>No se pudo iniciar Tesseract.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="858"/>
@@ -5174,22 +5174,22 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../ocr.cpp" line="849"/>
         <location filename="../ocr.cpp" line="897"/>
         <source>文字识别超时，请重试。</source>
-        <translation>Reconocimiento de texto cronometrado. Por favor, inténtalo de nuevo.</translation>
+        <translation>Se agotó el tiempo de espera del reconocimiento de texto. Inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="901"/>
         <source>无法读取待识别的图片。</source>
-        <translation>La imagen para leer no se pudo abrir.</translation>
+        <translation>No se pudo abrir la imagen para leerla.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="909"/>
         <source>系统没有安装文字识别语言包。请在「设置 → 时间和语言 → 语言和区域」中为需要的语言添加「光学字符识别」可选功能。</source>
-        <translation>No se instala ningún lenguaje de reconocimiento. Agregue la función opcional “Reconocimiento óptico de caracteres” para los idiomas que necesita en Configuración → Tiempo e idioma → Idioma y región.</translation>
+        <translation>No hay idiomas de reconocimiento instalados. Añade «Reconocimiento óptico de caracteres» a los idiomas que necesites en Configuración → Hora e idioma → Idioma y región.</translation>
     </message>
     <message>
         <location filename="../ocr.cpp" line="913"/>
         <source>系统没有安装「%1」的文字识别语言包。请在「设置 → 时间和语言 → 语言和区域」中为该语言添加「光学字符识别」可选功能。</source>
-        <translation>No se instala ningún lenguaje de reconocimiento para “%1”. Agregue la función opcional “Reconocimiento óptico de caracteres” en Configuración → Tiempo y lenguaje → Idioma y región.</translation>
+        <translation>No hay reconocimiento de texto para «%1». Añade «Reconocimiento óptico de caracteres» en Configuración → Hora e idioma → Idioma y región.</translation>
     </message>
 </context>
 <context>
@@ -5197,7 +5197,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="53"/>
         <source>EditHere · 选择截图区域</source>
-        <translation>EditHere · Seleccione un área de captura de pantalla</translation>
+        <translation>EditHere · Selecciona un área de captura de pantalla</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="393"/>
@@ -5212,17 +5212,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="470"/>
         <source>移动到要取色的位置 · C 复制颜色值 · Shift 切换格式 · Esc 结束取色</source>
-        <translation>Muévete para elegir el color · C copy · Formato de ciclo de cambio · Esc exit picker</translation>
+        <translation>Mueve el puntero para elegir un color · C para copiar el valor · Mayús para cambiar de formato · Esc para salir</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="487"/>
         <source>在选区内拖动画笔</source>
-        <translation>Arrastre dentro de la selección para dibujar</translation>
+        <translation>Arrastra dentro de la selección para dibujar</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="487"/>
         <source>在选区内拖出马赛克区域</source>
-        <translation>Arrastre dentro de la selección para pixelar un área</translation>
+        <translation>Arrastra dentro de la selección para pixelar una zona</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="488"/>
@@ -5242,7 +5242,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="491"/>
         <source>拖动移动选区 · 8 锚点缩放 · 双击复制</source>
-        <translation>Arrastre para moverse · Cambiar el tamaño con 8 identificadores · Haga doble clic para copiar</translation>
+        <translation>Arrastra para mover · Usa los ocho controles para cambiar el tamaño · Doble clic para copiar</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="492"/>
@@ -5262,7 +5262,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="495"/>
         <source>取色</source>
-        <translation>Elige un color</translation>
+        <translation>Elegir color</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="496"/>
@@ -5272,7 +5272,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="486"/>
         <source>拖动截图 · 单击智能吸附窗口 · 松手后可批注、贴图或取色 · Esc 取消</source>
-        <translation>Arrastre para capturar · Haga clic en la ventana para tomar · Anotar, pin o seleccionar el color después de la liberación · Cancelar Esc</translation>
+        <translation>Arrastra para capturar · Haz clic para capturar una ventana · Suelta para anotar, fijar o elegir un color · Esc para cancelar</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="563"/>
@@ -5282,17 +5282,17 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="589"/>
         <source>C 复制 · Shift 切换</source>
-        <translation>C copy · Formato de cambio</translation>
+        <translation>C para copiar · Mayús para cambiar</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="482"/>
         <source>%1  ·  %2 / %3  ·  滚轮 ↑ 更大 ↓ 更小</source>
-        <translation>%1 · %2 / %3 · Pergamino ↑ más grande ↓ más pequeño</translation>
+        <translation>%1 · %2 / %3 · Rueda ↑ ampliar ↓ reducir</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="480"/>
         <source>松开鼠标完成选区 · Esc 取消</source>
-        <translation>Liberar para seleccionar · Cancelación de Esc</translation>
+        <translation>Suelta para seleccionar · Esc para cancelar</translation>
     </message>
 </context>
 <context>
@@ -5300,7 +5300,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../pinnedimagewindow.cpp" line="60"/>
         <source>置顶图片 %1 × %2</source>
-        <translation>Imagen anclada %1 × %2</translation>
+        <translation>Imagen fijada %1 × %2</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="433"/>
@@ -5316,7 +5316,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../pinnedimagewindow.cpp" line="66"/>
         <source>拖动移动 · 拖边缘缩放 · 滚轮缩放 · Ctrl+滚轮调节透明度 · 双击关闭 · 右键更多选项</source>
-        <translation>Arrastre para mover · Cambiar el tamaño en los bordes · Desplácese hacia el zoom · Ctrl+scroll ajusta la opacidad · Haga doble clic para cerrar · Haga clic con el botón derecho para obtener más opciones</translation>
+        <translation>Arrastra para mover · Bordes para cambiar el tamaño · Rueda para ampliar · Ctrl + rueda para ajustar la opacidad · Doble clic para cerrar · Clic derecho para ver más opciones</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="438"/>
@@ -5326,22 +5326,22 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../pinnedimagewindow.cpp" line="440"/>
         <source>文字识别</source>
-        <translation>Reconocimiento de texto</translation>
+        <translation>Reconocer texto</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="443"/>
         <source>旋转</source>
-        <translation>Gire</translation>
+        <translation>Girar</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="444"/>
         <source>向左旋转 90°</source>
-        <translation>Gire a la izquierda 90°</translation>
+        <translation>Girar 90° a la izquierda</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="445"/>
         <source>向右旋转 90°</source>
-        <translation>Gire a la derecha 90°</translation>
+        <translation>Girar 90° a la derecha</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="449"/>
@@ -5376,7 +5376,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../pinnedimagewindow.cpp" line="472"/>
         <source>回到截图位置</source>
-        <translation>Volver a donde fue capturado</translation>
+        <translation>Volver a la posición de captura</translation>
     </message>
     <message>
         <location filename="../pinnedimagewindow.cpp" line="451"/>
@@ -5395,28 +5395,28 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../scrollcapture.cpp" line="24"/>
         <source>无法开始长截图，请重新选择捕捉区域。</source>
-        <translation>No se puede empezar a desplazarse por la captura. Seleccione el área de captura de nuevo.</translation>
+        <translation>No se pudo iniciar la captura con desplazamiento. Vuelve a seleccionar la zona de captura.</translation>
     </message>
     <message>
         <location filename="../scrollcapture.cpp" line="32"/>
         <location filename="../scrollcapture.cpp" line="49"/>
         <source>已达长截图尺寸上限。</source>
-        <translation>Se ha alcanzado el límite de tamaño de captura de desplazamiento.</translation>
+        <translation>Se ha alcanzado el límite de tamaño de captura con desplazamiento.</translation>
     </message>
     <message>
         <location filename="../scrollcapture.cpp" line="51"/>
         <source>捕捉区域尺寸发生变化，请重新选择。</source>
-        <translation>La región de captura cambió de tamaño. Seleccione de nuevo.</translation>
+        <translation>La región de captura cambió de tamaño. Selecciona de nuevo.</translation>
     </message>
     <message>
         <location filename="../scrollcapture.cpp" line="53"/>
         <source>无法可靠拼接当前画面，请缩小到滚动内容区域后重试。</source>
-        <translation>No se puede coser de manera confiable este marco. Seleccione solo el contenido de desplazamiento y vuelva a intentarlo.</translation>
+        <translation>No se puede alinear el fotograma con precisión. Selecciona solo el contenido que se desplaza e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../scrollpng.cpp" line="15"/>
         <source>无法保存超长 PNG，请检查磁盘空间和目录权限。</source>
-        <translation>No se puede salvar el PNG ultra largo. Compruebe el espacio disponible en disco y los permisos de carpeta.</translation>
+        <translation>No se pudo guardar la captura larga en PNG. Comprueba el espacio disponible y los permisos de la carpeta.</translation>
     </message>
 </context>
 <context>
@@ -5424,12 +5424,12 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../capturetoolbar.cpp" line="1140"/>
         <source>EditHere · 长截图</source>
-        <translation>EditHere · Captura de desplazamiento</translation>
+        <translation>EditHere · Captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1154"/>
         <source>当前长图尺寸（像素）</source>
-        <translation>Tamaño de captura de desplazamiento actual (px)</translation>
+        <translation>Tamaño de captura con desplazamiento actual (px)</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1161"/>
@@ -5448,7 +5448,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../capturetoolbar.cpp" line="1562"/>
         <location filename="../capturetoolbar.cpp" line="1563"/>
         <source>停止长截图</source>
-        <translation>Detener la captura de desplazamiento</translation>
+        <translation>Detener la captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1219"/>
@@ -5490,53 +5490,53 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../capturetoolbar.cpp" line="1286"/>
         <source>反向滚动时自动裁剪超出区域的内容</source>
-        <translation>Recorte automáticamente el contenido más allá de los límites cuando se desplace hacia atrás</translation>
+        <translation>Recortar automáticamente el contenido sobrante al retroceder</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1547"/>
         <location filename="../capturetoolbar.cpp" line="1590"/>
         <source>重新开始长截图后可启用自动滚动</source>
-        <translation>Reinicie la captura de desplazamiento para habilitar el desplazamiento automático</translation>
+        <translation>Reinicia la captura para activar el desplazamiento automático</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1550"/>
         <source>重新开始长截图</source>
-        <translation>Reinicie la captura de desplazamiento</translation>
+        <translation>Reiniciar captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1551"/>
         <source>开始长截图</source>
-        <translation>Iniciar la captura de desplazamiento</translation>
+        <translation>Iniciar captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1582"/>
         <source>裁去上方内容，保留当前区域及下方</source>
-        <translation>Recortar por encima y mantener la región actual hacia abajo</translation>
+        <translation>Recortar por arriba y conservar desde la región actual hacia abajo</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1583"/>
         <source>裁去左侧内容，保留当前区域及右侧</source>
-        <translation>Recorte a la izquierda y mantenga la región actual hacia la derecha</translation>
+        <translation>Recortar por la izquierda y conservar desde la región actual hacia la derecha</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1584"/>
         <source>裁去下方内容，保留当前区域及上方</source>
-        <translation>Recorte por debajo y mantenga la región actual hacia arriba</translation>
+        <translation>Recortar por abajo y conservar desde la región actual hacia arriba</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1585"/>
         <source>裁去右侧内容，保留当前区域及左侧</source>
-        <translation>Recorte a la derecha y mantenga la región actual hacia la izquierda</translation>
+        <translation>Recortar por la derecha y conservar desde la región actual hacia la izquierda</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1592"/>
         <source>自动向下滚动并拼接</source>
-        <translation>Auto desplácese hacia abajo y cose</translation>
+        <translation>Desplazar hacia abajo y unir las capturas automáticamente</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1593"/>
         <source>水平截图请手动滚动或拖动滚动条</source>
-        <translation>Desplácese manualmente o arrastre la barra de desplazamiento horizontal</translation>
+        <translation>Desplázate manualmente o arrastra la barra horizontal</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1169"/>
@@ -5555,13 +5555,13 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../capturetoolbar.cpp" line="1192"/>
         <source>自动滚动（默认手动滚动）</source>
-        <translation>Desplácese automáticamente (desplazamiento manual por defecto)</translation>
+        <translation>Desplazamiento automático (manual de forma predeterminada)</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1203"/>
         <location filename="../capturetoolbar.cpp" line="1204"/>
         <source>裁剪长截图</source>
-        <translation>Captura de desplazamiento de recorte</translation>
+        <translation>Recortar captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1284"/>
@@ -5572,55 +5572,55 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../capturetoolbar.cpp" line="1493"/>
         <source>超大长图请使用 PNG 保存；当前尺寸超过复制、贴图和编辑的图像上限。</source>
-        <translation>Guarde esta gran captura como PNG. Sus dimensiones superan los límites para copiar, fijar y editar.</translation>
+        <translation>Guarda esta captura como PNG. Es demasiado grande para copiarla, fijarla o editarla.</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1515"/>
         <source>正在自动滚动 · %1 × %2 px
 已追加 %3 帧，随时可停止</source>
         <translation>Desplazamiento automático · %1 × %2 px
-%3 marcos añadidos. Deténganse en cualquier momento</translation>
+%3 fotogramas añadidos. Puedes parar cuando quieras</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1517"/>
         <source>请在选区内上下滚动页面
 %1 × %2 px · 已追加 %3 帧</source>
-        <translation>Desplácese hacia arriba o hacia abajo dentro de la selección
-%1 × %2 px · %3 marcos añadidos</translation>
+        <translation>Desplázate hacia arriba o abajo dentro de la selección
+%1 × %2 px · %3 fotogramas añadidos</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1518"/>
         <source>请在选区内左右滚动或拖动水平滚动条
 %1 × %2 px · 已追加 %3 帧</source>
-        <translation>Desplácese hacia la izquierda o hacia la derecha dentro de la selección, o arrastre la barra de desplazamiento horizontal
-%1 × %2 px · %3 marcos añadidos</translation>
+        <translation>Desplázate a izquierda o derecha dentro de la selección o arrastra la barra horizontal
+%1 × %2 px · %3 fotogramas añadidos</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1586"/>
         <source>上裁剪</source>
-        <translation>Recorte por encima de la vista actual</translation>
+        <translation>Recortar por encima de la vista actual</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1586"/>
         <source>左裁剪</source>
-        <translation>Recorte a la izquierda de la vista actual</translation>
+        <translation>Recortar a la izquierda de la vista actual</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1587"/>
         <source>下裁剪</source>
-        <translation>Recorte debajo de la vista actual</translation>
+        <translation>Recortar por debajo de la vista actual</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1587"/>
         <source>右裁剪</source>
-        <translation>Decorte el derecho de la vista actual</translation>
+        <translation>Recortar a la derecha de la vista actual</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1617"/>
         <source>在预览中点击并拖动，调整蓝色裁剪线。
 点击另一端裁剪按钮可切换边界。</source>
-        <translation>Haga clic y arrastre la vista previa para mover la línea de recorte azul.
-Haga clic en el otro botón de recorte para ajustar el borde opuesto.</translation>
+        <translation>Arrastra la línea azul de recorte en la vista previa.
+Pulsa el otro botón de recorte para ajustar el borde opuesto.</translation>
     </message>
 </context>
 <context>
@@ -5628,12 +5628,12 @@ Haga clic en el otro botón de recorte para ajustar el borde opuesto.</translati
     <message>
         <location filename="../capturetoolbar.cpp" line="793"/>
         <source>拖动沿方向微调选区</source>
-        <translation>Arrastre para ajustar la región a lo largo del eje de desplazamiento</translation>
+        <translation>Arrastra para ajustar la región en el eje de desplazamiento</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="793"/>
         <source>拖动移动选区 · 拖边缘调整大小</source>
-        <translation>Arrastre para mover la región · Arrastrar bordes para cambiar el tamaño</translation>
+        <translation>Arrastra para mover la región · Arrastra los bordes para cambiar el tamaño</translation>
     </message>
 </context>
 <context>
@@ -5642,12 +5642,12 @@ Haga clic en el otro botón de recorte para ajustar el borde opuesto.</translati
         <location filename="../settingsdialog.cpp" line="274"/>
         <location filename="../settingsdialog.cpp" line="786"/>
         <source>选择反馈临时目录</source>
-        <translation>Elija la carpeta temporal de comentarios</translation>
+        <translation>Elegir carpeta temporal de comentarios</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="575"/>
         <source>正在检查更新…</source>
-        <translation>Comprobar si hay actualizaciones...</translation>
+        <translation>Buscar actualizaciones…</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="840"/>
@@ -5660,13 +5660,13 @@ Haga clic en el otro botón de recorte para ajustar el borde opuesto.</translati
         <location filename="../settingsdialog.cpp" line="840"/>
         <location filename="../settingsdialog.cpp" line="903"/>
         <source>打开发布页</source>
-        <translation>Abra la página de lanzamientos</translation>
+        <translation>Abrir página de versiones</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="586"/>
         <location filename="../settingsdialog.cpp" line="604"/>
         <source>无法打开浏览器，请访问：%1</source>
-        <translation>No se pudo abrir el navegador. Por favor visite: %1</translation>
+        <translation>No se pudo abrir el navegador. Visita %1</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="510"/>
@@ -5679,13 +5679,13 @@ Haga clic en el otro botón de recorte para ajustar el borde opuesto.</translati
     <message>
         <location filename="../settingsdialog.cpp" line="533"/>
         <source>关闭</source>
-        <translation>Soy Yinji, un desarrollador estudiantil, y EditHere es mantenido actualmente solo por mí.
+        <translation>Soy Yinji, estudiante y desarrollador. Actualmente me ocupo yo solo de mantener EditHere.
 
-Empezó por algo simple. Con la codificación de vibraciones, la IA se siente como una máquina de deseos: aparece una frase y una pantalla de trabajo. Pero en el momento en que un detalle necesita cambiar, la idea es perfectamente clara, y decirlo en voz alta es la parte difícil. Así que quería marcar la solicitud justo en la imagen: ¿qué parte, qué tan grande, moverla a dónde? Que la idea se vea primero, luego se construya. De eso surgió EditHere.
+Todo empezó con una idea sencilla. Al programar con IA, parece que basta con pedir un deseo. Escribes una frase y aparece una pantalla que funciona. Pero cuando quieres cambiar un detalle, sabes exactamente lo que buscas y lo difícil es explicarlo. Quería indicarlo directamente sobre la imagen, señalando qué parte cambiar, qué tamaño darle y adónde moverla. Primero ver la idea y después hacerla realidad. Así nació EditHere.
 
-La búsqueda de empleo se está llevando la mayor parte de mi tiempo en este momento, por lo que las actualizaciones vienen lentamente, pero no se detendrán: varias características que he planeado están en camino. Espero que EditHere se convierta en un punto de partida para más herramientas que replanteen la forma en que las personas y la IA trabajan juntas, y para construir el mejor software de interacción humano-IA que pueda.
+Ahora dedico casi todo mi tiempo a buscar trabajo. Las actualizaciones llegan despacio, pero seguirán llegando. Ya tengo varias funciones en mente. Espero que EditHere sea el punto de partida para crear más herramientas que nos ayuden a replantear cómo colaboramos con la IA. Quiero crear el mejor software de interacción entre personas e IA que esté en mi mano.
 
-Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cuéntame sobre el problema que golpeaste. Gracias por darle una oportunidad.</translation>
+Si EditHere te resulta útil, te agradecería mucho una estrella en GitHub. También puedes contarme qué problema te has encontrado. Gracias por probarlo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="535"/>
@@ -5695,7 +5695,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="569"/>
         <source>更新源已保存。</source>
-        <translation>Actualizar el origen guardado.</translation>
+        <translation>Fuente de actualizaciones guardada.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="589"/>
@@ -5705,7 +5705,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="617"/>
         <source>正在检查安装条件并准备更新，当前工作将保留到安装器就绪。</source>
-        <translation>Revisar los requisitos de instalación y preparar la actualización. Su trabajo actual permanecerá abierto hasta que el instalador esté listo.</translation>
+        <translation>Comprobando los requisitos y preparando la actualización. Tu trabajo seguirá abierto hasta que el instalador esté listo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="696"/>
@@ -5715,7 +5715,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="698"/>
         <source>设置</source>
-        <translation>Configuración</translation>
+        <translation>Ajustes</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="700"/>
@@ -5730,7 +5730,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="693"/>
         <source>贴图窗口快捷键</source>
-        <translation>Atajos de imagen anclados</translation>
+        <translation>Atajos de imágenes fijadas</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="702"/>
@@ -5746,17 +5746,17 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="710"/>
         <source>在其他应用中也可使用；清空则停用。</source>
-        <translation>También funciona en otras aplicaciones; despéjalo para desactivar.</translation>
+        <translation>También funciona en otras aplicaciones. Borra el atajo para desactivarlo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="711"/>
         <source>在 EditHere 编辑窗口中使用；清空则停用。</source>
-        <translation>Se utiliza en la ventana del editor EditHere; despéjelo para deshabilitar.</translation>
+        <translation>Funciona en el editor de EditHere. Borra el atajo para desactivarlo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="713"/>
         <source>点击录制快捷键</source>
-        <translation>Haga clic para grabar un acceso directo</translation>
+        <translation>Haz clic para registrar un atajo</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="715"/>
@@ -5771,7 +5771,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="715"/>
         <source>长截图</source>
-        <translation>Captura de desplazamiento</translation>
+        <translation>Captura con desplazamiento</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="716"/>
@@ -5781,12 +5781,12 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="716"/>
         <source>关于与更新</source>
-        <translation>Acerca y actualizaciones</translation>
+        <translation>Acerca de y actualizaciones</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="716"/>
         <source>实验室</source>
-        <translation>Laboratorios</translation>
+        <translation>Laboratorio</translation>
     </message>
     <message>
         <source>AI 解析</source>
@@ -5794,7 +5794,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     </message>
     <message>
         <source>在批注工作台显示 AI 解析。运行时，画面和批注会发送给你配置的模型服务。关闭后仍可将批注返回给 Agent。</source>
-        <translation>Mostrar análisis de IA en el espacio de trabajo. Ejecutarlo envía la imagen y las anotaciones a su proveedor de modelos configurado. Aún puede devolver los comentarios a su agente cuando esté desactivado.</translation>
+        <translation>Mostrar el análisis de IA en el espacio de trabajo. Al iniciarlo, se envían la imagen y las anotaciones al proveedor configurado. Aunque lo desactives, podrás seguir enviando comentarios a tu agente.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="726"/>
@@ -5805,7 +5805,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="728"/>
         <source>选择适合你的界面。跟随系统会随系统外观自动切换。</source>
-        <translation>Elige la interfaz que más te convenga. Siga los interruptores del sistema con la apariencia de su sistema.</translation>
+        <translation>Elige el tema de la interfaz. «Seguir al sistema» adapta el tema al del sistema operativo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="730"/>
@@ -5828,48 +5828,48 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
         <location filename="../settingsdialog.cpp" line="734"/>
         <location filename="../settingsdialog.cpp" line="737"/>
         <source>界面语言</source>
-        <translation>Lenguaje de interfaz</translation>
+        <translation>Idioma de la interfaz</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="736"/>
         <source>切换后立即预览；保存后生效，取消则回到原来的语言。</source>
-        <translation>Previsualizaciones inmediatas; se aplica una vez que se guarda, y Cancelar restaura el idioma anterior.</translation>
+        <translation>Verás el cambio al instante. Guarda para confirmarlo o pulsa Cancelar para recuperar el idioma anterior.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="743"/>
         <location filename="../settingsdialog.cpp" line="746"/>
         <source>文字识别语言</source>
-        <translation>Lenguaje de reconocimiento</translation>
+        <translation>Idioma de reconocimiento</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="745"/>
         <source>截图后点击文字识别或按 T 时使用的语言。跟随系统由系统已安装的识别语言决定。</source>
-        <translation>El lenguaje utilizado cuando se elige el reconocimiento de texto o se presiona T. “System” sigue los idiomas instalados en el ordenador.</translation>
+        <translation>Se usa al elegir Reconocer texto o pulsar T. «Sistema» utiliza los idiomas instalados en el equipo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="750"/>
         <source>启动后立即截图</source>
-        <translation>Captura de pantalla justo después del lanzamiento</translation>
+        <translation>Capturar la pantalla al abrir la aplicación</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="766"/>
         <source>开机时启动 EditHere</source>
-        <translation>Iniciar EditHere en el inicio de sesión</translation>
+        <translation>Abrir EditHere al iniciar sesión</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="767"/>
         <source>请保留程序所在文件夹；移动后需重新设置。</source>
-        <translation>Mantenga la carpeta de la aplicación donde está; tendrá que configurar esto de nuevo después de moverlo.</translation>
+        <translation>Si mueves la carpeta de la aplicación, tendrás que volver a configurar esta opción.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="768"/>
         <source>打开图片时自动适应窗口</source>
-        <translation>Apto para la ventana al abrir una imagen</translation>
+        <translation>Ajustar las imágenes a la ventana al abrirlas</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="769"/>
         <source>关闭后以 100% 显示，仍可随时缩放或使用适应窗口。</source>
-        <translation>Cuando está apagado, las imágenes se abren al 100%; todavía puede hacer zoom o adaptarse a la ventana en cualquier momento.</translation>
+        <translation>Si desactivas esta opción, las imágenes se abrirán al 100 %. Podrás cambiar el zoom o ajustarlas a la ventana en cualquier momento.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="770"/>
@@ -5879,7 +5879,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="771"/>
         <source>关闭后反馈 JSON 不包含窗口标题，应用名称与页面描述仍会保留。</source>
-        <translation>Cuando está apagado, la información de revisión JSON omite los títulos de la ventana. Se conservan los nombres de las aplicaciones y las descripciones de las páginas.</translation>
+        <translation>Si desactivas esta opción, el JSON de comentarios omitirá los títulos de las ventanas y conservará los nombres de las aplicaciones y las descripciones de las páginas.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="772"/>
@@ -5889,7 +5889,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="773"/>
         <source>自动在本机识别批注区域文字。关闭后导出 JSON 不包含识别文字，项目仍保留结果。</source>
-        <translation>Reconozca automáticamente el texto de la región de anotación localmente. Cuando está desactivado, la información de revisión JSON excluye el texto; los proyectos lo mantienen.</translation>
+        <translation>Reconoce automáticamente en este equipo el texto de la región anotada. Si desactivas la opción, el JSON de comentarios omitirá el texto, pero los proyectos lo conservarán.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="774"/>
@@ -5899,7 +5899,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="775"/>
         <source>未勾选时将 JSON 与原图作为独立文件复制。</source>
-        <translation>Cuando no esté marcada, copie JSON y la imagen original como archivos separados.</translation>
+        <translation>Si desmarcas esta opción, el JSON y la imagen original se copiarán en archivos separados.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="776"/>
@@ -5909,48 +5909,48 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="777"/>
         <source>默认不携带原图信息；也可在复制按钮内的选项中快速切换。</source>
-        <translation>Imagen original excluida de forma predeterminada; utilice las opciones dentro del botón de copia para cambiar.</translation>
+        <translation>De forma predeterminada se excluye la imagen original. Puedes cambiarlo en las opciones del botón de copia.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="778"/>
         <source>关闭批注窗口时询问是否保存</source>
-        <translation>Pregunte por guardar cuando se cierre la ventana de anotación</translation>
+        <translation>Preguntar si se quieren guardar los cambios al cerrar la ventana de anotación</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="780"/>
         <source>关闭后不再弹出「是否保存当前修改」，直接放弃未保存的批注。在批注窗口里勾选「不再提醒」会关掉这一项。</source>
-        <translation>Cuando esto está apagado, el cierre ya no pregunta si guardar: las notas no guardadas simplemente se descartan. Ticking &amp;quot;No vuelvas a preguntar&amp;quot; en la ventana de anotación se apaga.</translation>
+        <translation>Si desactivas esta opción, las notas sin guardar se descartarán al cerrar la ventana sin pedir confirmación. También se desactiva al marcar «No volver a preguntar» en la ventana de anotación.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="782"/>
         <source>反馈临时目录</source>
-        <translation>Carpeta temporal de feedback</translation>
+        <translation>Carpeta temporal de comentarios</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="783"/>
         <source>默认：缓存目录下的 feedback</source>
-        <translation>Predeterminado: información de revisión en el directorio de caché</translation>
+        <translation>Por defecto, la carpeta feedback del directorio de caché</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="784"/>
         <source>自定义反馈 JSON 临时文件的保存位置。留空使用默认缓存目录。</source>
-        <translation>Dónde almacenar los archivos temporales de JSON de información de revisión. Deje vacío para usar el directorio de caché predeterminado.</translation>
+        <translation>Carpeta para los archivos JSON temporales de comentarios. Déjala en blanco para usar la caché predeterminada.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="788"/>
         <source>包含原图的 JSON 可独立还原。保存项目始终包含原图。</source>
-        <translation>JSON que incluye la imagen de origen es totalmente autónomo. Guardar un proyecto siempre incluye la imagen de origen.</translation>
+        <translation>Si el JSON incluye la imagen original, no necesitas enviar otros archivos. Los proyectos siempre incluyen la imagen original.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="790"/>
         <location filename="../settingsdialog.cpp" line="800"/>
         <source>默认标注工具</source>
-        <translation>Herramienta de anotación por defecto</translation>
+        <translation>Herramienta de anotación predeterminada</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="792"/>
         <source>长截图默认由你滚动页面；截取时仍可切换方向和自动裁剪。</source>
-        <translation>Desplácese de la página manualmente por defecto. Puede cambiar de dirección y de auto-recorte mientras captura.</translation>
+        <translation>El desplazamiento es manual de forma predeterminada. Durante la captura puedes cambiar la dirección y el recorte automático.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="794"/>
@@ -5970,7 +5970,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="797"/>
         <source>反向滚动时自动裁剪</source>
-        <translation>Auto-recorte al desplazarse hacia atrás</translation>
+        <translation>Recorte automático al retroceder</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="798"/>
@@ -5980,7 +5980,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="799"/>
         <source>分块采集并保存 PNG；超过编辑器图像上限时可保存，复制、贴图和编辑受图像大小限制。</source>
-        <translation>Captura en trozos y guarda como PNG. Las capturas grandes se pueden guardar más allá del límite de imagen del editor; copiar, anclar y editar permanece sujeto a límites de tamaño de imagen.</translation>
+        <translation>Captura por partes y guarda en PNG. Puedes guardar capturas que superen el límite del editor. Para copiarlas, fijarlas o editarlas se sigue aplicando el límite de tamaño.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="801"/>
@@ -5995,7 +5995,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="801"/>
         <source>框选标注</source>
-        <translation>Caja</translation>
+        <translation>Rectángulo</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="801"/>
@@ -6015,7 +6015,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="813"/>
         <source>保存包含批注和布局调整的图片。</source>
-        <translation>Guarde una imagen con las anotaciones y los ajustes de diseño.</translation>
+        <translation>Guardar una imagen con las anotaciones y los ajustes de diseño.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="820"/>
@@ -6025,7 +6025,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="822"/>
         <source>截图、批注与布局调整，让设计修改意见更清楚。</source>
-        <translation>Capturas de pantalla, anotaciones y ajustes de diseño que hacen que la información de revisión de diseño sea más clara.</translation>
+        <translation>Capturas, anotaciones y ajustes de diseño para comunicar tus ideas con claridad.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="831"/>
@@ -6040,7 +6040,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="834"/>
         <source>中国大陆优先 AtomGit，其他地区优先 GitHub。手动选择后自动保存。</source>
-        <translation>Prefiere AtomGit en China continental y GitHun en otro lugar. Las selecciones manuales se guardan automáticamente.</translation>
+        <translation>Se da prioridad a AtomGit en China continental y a GitHub en el resto del mundo. La selección manual se guarda automáticamente.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="854"/>
@@ -6052,22 +6052,22 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
         <location filename="../settingsdialog.cpp" line="854"/>
         <location filename="../settingsdialog.cpp" line="1074"/>
         <source>保存设置</source>
-        <translation>Guardar configuraciones</translation>
+        <translation>Guardar ajustes</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="901"/>
         <source> 此版本不满足可信安装条件，请前往发布页手动下载。</source>
-        <translation> Esta versión no se puede instalar con los requisitos de confianza configurados. Abra la página de lanzamiento para descargarlo manualmente.</translation>
+        <translation> Esta versión no cumple los requisitos de confianza configurados. Abre la página de versiones para descargarla manualmente.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="1102"/>
         <source>密钥已保存；其他设置保存失败：%1</source>
-        <translation>Las teclas guardadas; no se pudieron guardar otras configuraciones: %1</translation>
+        <translation>Se han guardado las claves, pero no los demás ajustes: %1</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="537"/>
         <source>在浏览器中打开 EditHere 的 GitHub 仓库。</source>
-        <translation>Abre el repositorio EditHere en GitHUb en su navegador.</translation>
+        <translation>Abrir el repositorio de EditHere en GitHub en el navegador.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="523"/>
@@ -6078,18 +6078,18 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
 最近在忙秋招，更新会慢一些，但不会停，很多设想中的功能也在逐步实现。我希望能从 EditHere 出发，挖掘更多人与 AI 交互的创新工具，开发最好的人机交互软件！
 
 如果你觉得它有用，欢迎在 GitHub 点一个 Star，这对我很重要，或把遇到的问题提给我。感谢使用它的你。</source>
-        <translation>Soy Yinji, un estudiante desarrollador.
+        <translation>Soy Yinji, estudiante y desarrollador.
 
-Empezó por algo simple. Con la codificación de vibraciones, la IA se siente como una máquina de deseos: aparece una frase y una pantalla de trabajo. Pero en el momento en que un detalle necesita cambiar, la idea es perfectamente clara, y decirlo en voz alta es la parte difícil. Así que quería marcar la solicitud justo en la imagen: ¿qué parte, qué tan grande, moverla a dónde? Que la idea se vea primero, luego se construya. De eso surgió EditHere.
+Todo empezó con una idea sencilla. Al programar con IA, parece que basta con pedir un deseo. Escribes una frase y aparece una pantalla que funciona. Pero cuando quieres cambiar un detalle, sabes exactamente lo que buscas y lo difícil es explicarlo. Quería indicarlo directamente sobre la imagen, señalando qué parte cambiar, qué tamaño darle y adónde moverla. Primero ver la idea y después hacerla realidad. Así nació EditHere.
 
-La búsqueda de empleo se está llevando la mayor parte de mi tiempo en este momento, por lo que las actualizaciones vienen lentamente, pero no se detendrán: varias características que he planeado están en camino. Espero que EditHere se convierta en un punto de partida para más herramientas que replanteen la forma en que las personas y la IA trabajan juntas, y para construir el mejor software de interacción humano-IA que pueda.
+Ahora dedico casi todo mi tiempo a buscar trabajo. Las actualizaciones llegan despacio, pero seguirán llegando. Ya tengo varias funciones en mente. Espero que EditHere sea el punto de partida para crear más herramientas que nos ayuden a replantear cómo colaboramos con la IA. Quiero crear el mejor software de interacción entre personas e IA que esté en mi mano.
 
-Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cuéntame sobre el problema que golpeaste. Gracias por usarlo.</translation>
+Si EditHere te resulta útil, te agradecería mucho una estrella en GitHub. También puedes contarme qué problema te has encontrado. Gracias por probarlo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="751"/>
         <source>关闭后启动时只驻留托盘；可使用托盘菜单或全局快捷键开始截图。</source>
-        <translation>Cuando esté apagado, inicie en la bandeja; utilice el menú de la bandeja o un acceso directo global para capturar.</translation>
+        <translation>Si desactivas esta opción, EditHere se iniciará en la bandeja. Usa el menú de la bandeja o un atajo global para hacer una captura.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="752"/>
@@ -6119,17 +6119,17 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="762"/>
         <source>macOS 使用原生状态栏菜单，暂不支持自定义单击和双击。请从菜单选择动作或使用快捷键。</source>
-        <translation>macOS utiliza el menú de la barra de estado nativa y actualmente no admite clics individuales o dobles personalizados. Elija una acción en el menú o utilice un acceso directo.</translation>
+        <translation>macOS usa el menú nativo de la barra de estado y no permite personalizar el clic ni el doble clic. Elige una acción del menú o usa un atajo.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="764"/>
         <source>单击会等待系统双击间隔；菜单动作和快捷键立即响应。Linux 的双击支持取决于桌面托盘。</source>
-        <translation>Los clics individuales esperan el intervalo de doble clic del sistema; las acciones del menú y los accesos directos responden inmediatamente. El soporte de doble clic en Linux depende de la bandeja de escritorio.</translation>
+        <translation>Un clic espera a que pase el intervalo de doble clic del sistema. El menú y los atajos responden de inmediato. En Linux, el doble clic depende de la bandeja del escritorio.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="826"/>
         <source>关于为什么做 EditHere，以及怎样参与。</source>
-        <translation>Por qué EditHere existe y cómo involucrarse.</translation>
+        <translation>Por qué nació EditHere y cómo colaborar.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="829"/>
@@ -6139,7 +6139,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="830"/>
         <source>启动时检查更新</source>
-        <translation>Compruebe si hay actualizaciones sobre el lanzamiento</translation>
+        <translation>Buscar actualizaciones al iniciar</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="836"/>
@@ -6149,12 +6149,12 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="838"/>
         <source>检查更新</source>
-        <translation>Compruebe si hay actualizaciones</translation>
+        <translation>Buscar actualizaciones</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="844"/>
         <source>也可以加入 QQ 群 1018416966（反馈信息专用）；加群时请说明来自 GitHub。</source>
-        <translation>También puede unirse al grupo QQ 1018416966 (solo comentarios); mencionar que usted vino de GitHud cuando se unió.</translation>
+        <translation>También puedes unirte al grupo de QQ 1018416966 (solo para comentarios). Indica que vienes de GitHub al solicitar el acceso.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="846"/>
@@ -6169,7 +6169,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="849"/>
         <source>关闭设置并打开使用引导；未保存的设置将不会保存。</source>
-        <translation>Cierra la configuración y abre la guía; los ajustes no guardados no se guardarán.</translation>
+        <translation>Cierra los ajustes y abre la guía. Se perderán los cambios sin guardar.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="842"/>
@@ -6180,17 +6180,17 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="815"/>
         <source>打开 JSON 预览，可查看或复制反馈。</source>
-        <translation>Abra la vista previa de JSON para ver o copiar los comentarios.</translation>
+        <translation>Abrir la vista previa del JSON para consultar o copiar los comentarios.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="817"/>
         <source>将 JSON 与配套原图文件复制到剪贴板。</source>
-        <translation>Copie JSON y sus archivos de imagen originales en el portapapeles.</translation>
+        <translation>Copiar el JSON y sus imágenes originales al portapapeles.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="862"/>
         <source>界面语言加载失败，请重新安装 EditHere。</source>
-        <translation>No se pudo cargar el idioma de la interfaz. Por favor, vuelva a instalar EditHere.</translation>
+        <translation>No se pudo cargar el idioma de la interfaz. Vuelve a instalar EditHere.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="716"/>
@@ -6233,12 +6233,12 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../capturetoolbar.cpp" line="259"/>
         <source>图片内沿的一条描边</source>
-        <translation>Un golpe justo dentro del borde</translation>
+        <translation>Un trazo en la cara interior del borde</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="261"/>
         <source>每次截图都设置</source>
-        <translation>Uso para cada captura</translation>
+        <translation>Usar en todas las capturas</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="262"/>
@@ -6259,7 +6259,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../updatechecker.cpp" line="203"/>
         <location filename="../updatechecker.cpp" line="353"/>
         <source>更新信息过大，请稍后重试。</source>
-        <translation>La información de actualización es demasiado grande. Intenta de nuevo más tarde.</translation>
+        <translation>La información de actualización es demasiado grande. Inténtalo de nuevo más tarde.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="113"/>
@@ -6267,7 +6267,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../updatechecker.cpp" line="263"/>
         <location filename="../updatechecker.cpp" line="372"/>
         <source>无法读取更新信息，请稍后重试。</source>
-        <translation>No se pudo leer la información de actualización. Intenta de nuevo más tarde.</translation>
+        <translation>No se pudo leer la información de actualización. Inténtalo de nuevo más tarde.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="134"/>
@@ -6283,17 +6283,17 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="195"/>
         <source>当前版本高于已发布的正式版 %1。</source>
-        <translation>Su versión es más nueva que la versión estable publicada %1.</translation>
+        <translation>Tu versión es posterior a la versión estable publicada (%1).</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="197"/>
         <source>已是最新正式版 %1。</source>
-        <translation>Está en la última versión estable %1.</translation>
+        <translation>Ya tienes la última versión estable (%1).</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="223"/>
         <source>GitHub 和 Gitee 均无法检查更新，请检查网络后重试。</source>
-        <translation>No se pudo comprobar GitHub o Gitee para actualizaciones. Revisa tu conexión e inténtalo de nuevo.</translation>
+        <translation>No se pudieron buscar actualizaciones en GitHub ni en Gitee. Revisa tu conexión e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="229"/>
@@ -6304,17 +6304,17 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="231"/>
         <source>已检查 %1，正式版为 %2；%3 未能完成检查，暂时无法确认最新版本。</source>
-        <translation>Comprobado %1: su liberación estable es %2. No se pudo terminar de comprobar %3, por lo que la última versión no se ha confirmado todavía.</translation>
+        <translation>La versión estable de %1 es %2. No se pudo completar la comprobación en %3, por lo que aún no sabemos si es la última versión.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="278"/>
         <source>%1 均无法检查更新，请检查网络后重试。</source>
-        <translation>No se pudo comprobar las actualizaciones de %1. Revisa tu conexión e inténtalo de nuevo.</translation>
+        <translation>No se pudieron buscar actualizaciones en %1. Revisa tu conexión e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="412"/>
         <source>检查超时，请检查网络后重试。</source>
-        <translation>El cheque se agotó. Revisa tu conexión e inténtalo de nuevo.</translation>
+        <translation>Se agotó el tiempo de espera de la comprobación. Revisa tu conexión e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="361"/>
@@ -6326,7 +6326,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../updatechecker.cpp" line="456"/>
         <location filename="../updatechecker.cpp" line="931"/>
         <source>未找到适合当前系统的更新包，请前往发布页手动下载。</source>
-        <translation>Ningún paquete de actualización coincide con este sistema. Descargue manualmente desde la página de versiones.</translation>
+        <translation>Ningún paquete de actualización coincide con este sistema. Descarga el instalador manualmente desde la página de versiones.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="489"/>
@@ -6343,7 +6343,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="587"/>
         <source>更新签名或校验文件过大，已停止更新。</source>
-        <translation>La firma de actualización o el archivo checksum es demasiado grande. La actualización se ha detenido.</translation>
+        <translation>La firma o el archivo de sumas de comprobación supera el tamaño permitido. Se ha detenido la actualización.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="604"/>
@@ -6354,7 +6354,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../updatechecker.cpp" line="630"/>
         <location filename="../updatechecker.cpp" line="899"/>
         <source>已取消更新，当前工作保持不变。</source>
-        <translation>Actualización cancelada. Su trabajo actual no ha cambiado.</translation>
+        <translation>Actualización cancelada. Tu trabajo sigue intacto.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="639"/>
@@ -6369,7 +6369,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="677"/>
         <source>安装器准备超时，更新已取消，当前工作保持不变。</source>
-        <translation>Preparación del instalador cronograma. La actualización fue cancelada y su trabajo actual no ha cambiado.</translation>
+        <translation>Se agotó el tiempo de espera al preparar el instalador. Se ha cancelado la actualización sin afectar a tu trabajo.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="684"/>
@@ -6390,7 +6390,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="711"/>
         <source>安装器准备失败，当前工作保持不变。</source>
-        <translation>La preparación del instalador falló. Su trabajo actual no ha cambiado.</translation>
+        <translation>La preparación del instalador falló. Tu trabajo actual no ha cambiado.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="723"/>
@@ -6400,7 +6400,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="791"/>
         <source>上次安装未完成。请检查安装日志和恢复信息。</source>
-        <translation>La instalación anterior no terminó. Compruebe el registro de instalación y la información de recuperación.</translation>
+        <translation>La instalación anterior no terminó. Comprueba el registro de instalación y la información de recuperación.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="793"/>
@@ -6415,7 +6415,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="470"/>
         <source>未找到校验文件，无法验证安装包完整性。</source>
-        <translation>No se encontró el archivo checksum, por lo que no se puede verificar la integridad del instalador.</translation>
+        <translation>No se encontró el archivo de sumas de comprobación. No se puede verificar la integridad del instalador.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="821"/>
@@ -6425,12 +6425,12 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../updatechecker.cpp" line="191"/>
         <source>发现新版本 %1。</source>
-        <translation>Una nueva versión %1 está disponible.</translation>
+        <translation>Versión original %1 disponible. Si la instalas, podrías perder la traducción al español.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="824"/>
         <source>校验文件失败。</source>
-        <translation>La comprobación de archivo de suma de comprobación falló.</translation>
+        <translation>No se pudo verificar el archivo de sumas de comprobación.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="536"/>
@@ -6443,24 +6443,24 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../updateauth.cpp" line="116"/>
         <location filename="../updatechecker.cpp" line="867"/>
         <source>更新签名无效或与本次安装包不一致，已停止更新。请前往发布页手动下载。</source>
-        <translation>La firma de actualización no es válida o no coincide con este instalador. La actualización se ha detenido. Abra la página de lanzamiento para descargarlo manualmente.</translation>
+        <translation>La firma de la actualización no es válida o no corresponde a este instalador. Se ha detenido la actualización. Abre la página de versiones para descargarlo manualmente.</translation>
     </message>
     <message>
         <location filename="../updateauth.cpp" line="167"/>
         <location filename="../updatechecker.cpp" line="460"/>
         <location filename="../updatechecker.cpp" line="834"/>
         <source>未配置可信发布者，程序内安装已停用。请前往发布页手动下载。</source>
-        <translation>No se configura ningún editor de confianza, por lo que la instalación en la aplicación está deshabilitada. Descargue manualmente desde la página de versiones.</translation>
+        <translation>No hay ningún editor de confianza configurado. La instalación desde la aplicación está desactivada. Descarga el instalador desde la página de versiones.</translation>
     </message>
     <message>
         <location filename="../updateauth.cpp" line="217"/>
         <source>安装包的发布者签名无效或无法验证，已停止更新。请前往发布页手动下载。</source>
-        <translation>La firma del editor del instalador no es válida o no se puede verificar. La actualización se detuvo. Descargue manualmente desde la página de versiones.</translation>
+        <translation>La firma del editor del instalador no es válida o no se puede verificar. La actualización se detuvo. Descarga el instalador manualmente desde la página de versiones.</translation>
     </message>
     <message>
         <location filename="../updateauth.cpp" line="219"/>
         <source>安装包签名与内置的可信发布者不一致，已停止更新。请前往发布页手动下载。</source>
-        <translation>El firmante del instalador no coincide con el editor de confianza incorporado. La actualización se detuvo. Descargue manualmente desde la página de versiones.</translation>
+        <translation>El firmante del instalador no coincide con el editor de confianza incorporado. La actualización se detuvo. Descarga el instalador manualmente desde la página de versiones.</translation>
     </message>
     <message>
         <location filename="../updatechecker.cpp" line="848"/>
@@ -6478,17 +6478,17 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../videoplayback.cpp" line="453"/>
         <source>视频无法播放：%1。已保存的批注画面仍可查看。</source>
-        <translation>No se puede reproducir el vídeo: %1. Los marcos anotados guardados todavía están disponibles.</translation>
+        <translation>No se puede reproducir el vídeo (%1). Los fotogramas anotados que guardaste siguen disponibles.</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="448"/>
         <source>正在打开视频…</source>
-        <translation>Video de apertura...</translation>
+        <translation>Abriendo vídeo…</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="449"/>
         <source>正在定位画面…</source>
-        <translation>Buscando enmarcar...</translation>
+        <translation>Buscando fotograma…</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="452"/>
@@ -6503,7 +6503,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../videoplayback.cpp" line="401"/>
         <source>当前视频没有可用的画面时间戳，无法安全关联批注</source>
-        <translation>Este vídeo no tiene marca de tiempo de fotograma utilizable, por lo que las anotaciones no se pueden vincular de manera confiable a él</translation>
+        <translation>El vídeo no tiene marcas de tiempo válidas para vincular las anotaciones a los fotogramas con precisión</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="415"/>
@@ -6518,7 +6518,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../videoplayback.cpp" line="423"/>
         <source>%1 · 点击查看批注</source>
-        <translation>%1 · Haga clic para ver las anotaciones</translation>
+        <translation>%1 · Haz clic para ver las anotaciones</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="441"/>
@@ -6530,37 +6530,37 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
         <location filename="../videoplayback.cpp" line="441"/>
         <location filename="../videoplayback.cpp" line="443"/>
         <source>暂停</source>
-        <translation>Pausa</translation>
+        <translation>Pausar</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="450"/>
         <source>播放中 · 暂停后即可批注</source>
-        <translation>Jugar · Pausar para anotar</translation>
+        <translation>En reproducción · Pausa para anotar</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="451"/>
         <source>已暂停 · 开始批注时保存当前画面</source>
-        <translation>Pausado · El marco se guarda cuando comienzas a anotar</translation>
+        <translation>En pausa · El fotograma se guarda al empezar a anotar</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="457"/>
         <source>向前定位 1 秒</source>
-        <translation>Busca de vuelta 1 segundo</translation>
+        <translation>Retroceder 1 segundo</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="457"/>
         <source>向后定位 1 秒</source>
-        <translation>Busque hacia adelante 1 segundo</translation>
+        <translation>Avanzar 1 segundo</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="458"/>
         <source>视频时间轴</source>
-        <translation>Línea de tiempo de vídeo</translation>
+        <translation>Línea de tiempo del vídeo</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="459"/>
         <source>重新指定视频</source>
-        <translation>Vuelve a localizar el vídeo</translation>
+        <translation>Volver a localizar el vídeo</translation>
     </message>
 </context>
 </TS>

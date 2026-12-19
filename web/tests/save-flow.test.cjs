@@ -27,7 +27,7 @@ async function main(){
   async function viewJson(){
     await menu();await page.locator('#save-settings').click();
     assert(await page.locator('#export-dialog').isHidden(),'selecting view mode must not open the viewer');
-    assert.equal(await page.locator('#save-json').getAttribute('aria-label'),'查看 JSON 文件');
+    assert.equal(await page.locator('#save-json').getAttribute('aria-label'),'Ver archivo JSON');
     await page.locator('#save-json').click();await page.locator('#export-dialog').waitFor({state:'visible'});
   }
   async function utility(){if(await page.locator('#utility-toggle').isVisible()&&await page.locator('#utility-toggle').getAttribute('aria-expanded')!=='true')await page.locator('#utility-toggle').click();}
@@ -49,7 +49,7 @@ async function main(){
     assert.equal(await page.locator('#save-json').evaluate(el=>el===document.activeElement),true);
     await page.locator('#save-json').click();
     assert.equal(JSON.parse(await page.evaluate(()=>window.copiedJSON)).image.mode,'none','text defaults independently to no image');await menu();await page.locator('#save-options [data-save-mode="content"]').click();await page.locator('#copy-content-options-toggle').click();await page.locator('#copy-content-options [data-copy-image="embedded"]').click();await page.locator('#save-json').click();assert.equal(await page.evaluate(()=>window.copiedJSON),initial);assert(await page.locator('#save-options').isHidden());
-    assert.equal(await page.locator('#save-json').getAttribute('aria-label'),'复制 JSON 内容');
+    assert.equal(await page.locator('#save-json').getAttribute('aria-label'),'Copiar contenido JSON');
     await page.reload();assert.equal(await page.locator('body').getAttribute('data-save-mode'),'content');await note();
     await viewJson();assert.equal(await page.locator('#image-mode,#include-preview').count(),0);assert.equal(await page.locator('#embed-image').isChecked(),true);
     await page.locator('#copy-json-options-toggle').click();await page.locator('#copy-json-options [data-copy-image="none"]').click();
@@ -59,7 +59,7 @@ async function main(){
     await page.evaluate(()=>{window.rejectCopy=true;});await page.locator('#save-json').click();
     await page.locator('#export-dialog').waitFor({state:'visible'});
     assert.equal(JSON.parse(await page.locator('#json-preview').inputValue()).objects[0].annotations[0].text,'游戏主页更清晰 ✨');
-    assert((await page.locator('#export-hint').textContent()).includes('剪贴板不可用'));
+    assert((await page.locator('#export-hint').textContent()).includes('El portapapeles no está disponible'));
     await page.locator('[data-close="export-dialog"]').click();
     await menu();const downloadsBefore=downloads.length;await page.locator('#save-options [data-save-mode="project"]').click();
     assert.equal(downloads.length,downloadsBefore,'selecting project mode must not download');
@@ -68,7 +68,7 @@ async function main(){
     const stream=await projectDownload.createReadStream(),chunks=[];for await(const chunk of stream)chunks.push(chunk);
     assert.equal(JSON.parse(Buffer.concat(chunks)).schemaVersion,'edithere-web-project-1');assert.equal(await page.locator('body').getAttribute('data-save-mode'),'project');
     await utility();await page.locator('#copy-annotated').click();
-    await page.waitForFunction(()=>document.querySelector('#toast').textContent==='带批注图片已复制');
+    await page.waitForFunction(()=>document.querySelector('#toast').textContent==='Imagen anotada copiada');
     const png=Buffer.from(await page.evaluate(()=>window.copiedPNG));
     assert.deepEqual(png.subarray(0,8),Buffer.from([137,80,78,71,13,10,26,10]));
     assert.equal(downloads.length,downloadsBefore+1,'copy success must not download another file');
@@ -80,18 +80,18 @@ async function main(){
     const fallbackPng=await fallback.createReadStream(),fallbackChunks=[];
     for await(const chunk of fallbackPng)fallbackChunks.push(chunk);
     assert.deepEqual(Buffer.concat(fallbackChunks),png);
-    assert.match(await page.locator('#toast').textContent(),/图片剪贴板不可用/);
+    assert.match(await page.locator('#toast').textContent(),/No se pueden copiar imágenes al portapapeles/);
     assert.equal(await page.locator('body').getAttribute('data-save-mode'),'project');
     await utility();assert.equal(await page.locator('#save-project use').getAttribute('href'),'#i-save');
     await page.locator('#help').click();
     for(const id of ['edit','share','recover']){await page.locator('#help-tab-'+id).click();assert(await page.locator('#help-panel-'+id).isVisible());}
-    assert((await page.locator('#help-panel-recover').innerText()).includes('重试发送'));
+    assert((await page.locator('#help-panel-recover').innerText()).includes('Reintentar envío'));
     await page.evaluate(()=>{document.body.dataset.agentState='completed';document.body.dataset.messageState='failed';});
-    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('重试发送'));
+    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('Reintentar envío'));
     await page.evaluate(()=>{document.body.dataset.messageState='unsupported';});
-    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('复制反馈路径'));
+    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('Copia la ruta de los comentarios'));
     await page.evaluate(()=>{delete document.body.dataset.messageState;document.body.dataset.agentState='pending';});
-    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('无法自动保存'));
+    await page.waitForFunction(()=>document.querySelector('#help-session-status').textContent.includes('no puede guardar los comentarios automáticamente'));
     await page.evaluate(()=>{delete document.body.dataset.agentState;});
     await page.locator('#help-tab-recover').press('Home');assert.equal(await page.locator('#help-tab-edit').getAttribute('aria-selected'),'true');
     await page.screenshot({path:path.join(output,'tutorial-480.png')});await page.locator('[data-close="help-dialog"]').click();
@@ -123,7 +123,7 @@ async function main(){
     videoProject.frames=[{...videoProject.document,timestampUs:0}];delete videoProject.document;
     await page.setViewportSize({width:480,height:720});await page.evaluate(()=>{window.rejectCopy=false;});
     await page.locator('#file-input').setInputFiles({name:'video.edithere-web.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(videoProject))});
-    await page.waitForFunction(()=>document.querySelector('#media-meta').textContent.includes('视频'));
+    await page.waitForFunction(()=>document.querySelector('#media-meta').textContent.includes('Vídeo'));
     await viewJson();await page.locator('#embed-image').check();
     const videoJSON=await downloadText(page);await page.locator('#copy-json-options-toggle').click();await page.locator('#copy-json-options [data-copy-image="embedded"]').click();await page.locator('#copy-json').click();
     assert.equal(await page.evaluate(()=>window.copiedJSON),videoJSON,'video delivery retains the exact same snapshot');

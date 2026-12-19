@@ -15,6 +15,7 @@
 #include <QFileInfo>
 #include <QJsonDocument>
 #include <QLocalSocket>
+#include <QLocale>
 #include <cstdio>
 #include <memory>
 using namespace h2d;
@@ -64,8 +65,11 @@ int main(int argc, char **argv) {
     auto args = app.arguments();
     args.removeFirst();
     if (args == QStringList{"--help"} || args == QStringList{"help"} || args.isEmpty()) {
-        std::puts("EditHere Agent CLI " EDITHERE_VERSION "\n"
-                  "Usage:\n"
+        const auto language = loadSettings().language;
+        const bool spanish = language == LanguageMode::Spanish ||
+            (language == LanguageMode::System && QLocale::system().language() == QLocale::Spanish);
+        std::printf("EditHere Agent CLI " EDITHERE_VERSION "\n"
+                  "%s\n"
                   "  edithere-cli --help | --version\n"
                   "  edithere-cli status\n"
                   "  edithere-cli windows\n"
@@ -75,7 +79,19 @@ int main(int argc, char **argv) {
                   "  edithere-cli capture\n"
                   "  edithere-cli export <project> --output <new.json> [--embed-image | --no-image] [--preview]\n"
                   "  edithere-cli annotate <image-video-or-project> --output <new.json> [--embed-image | --no-image] [--preview] [--timeout <seconds>] [--page-context <page>]\n\n"
-                  "capture --annotate opens the editor directly on the display under the pointer, or on the specified target.\n"
+                  , spanish ? "Uso:" : "Usage:");
+        if (spanish) {
+            std::puts("capture --annotate abre el editor en la pantalla del puntero o en el destino indicado.\n"
+                      "capture --annotate y annotate esperan a que pulses «Finalizar y volver a la IA» (1800 s por defecto, entre 1 y 86400 s).\n"
+                      "Por defecto se guarda la imagen original junto al JSON. La carpeta debe existir y los archivos de salida deben ser nuevos.\n"
+                      "Los vídeos se exportan como video-feedback-1 con fotogramas fechados y un índice de objetos vinculado mediante frameId.\n"
+                      "El vídeo original se referencia por su ruta. --embed-image incrusta los originales, --no-image conserva solo los metadatos y --preview añade vistas previas PNG numeradas sin pérdidas.\n"
+                      "capture sin opciones solo confirma la solicitud. No crea una sesión de IA ni activa «Finalizar y volver a la IA».\n"
+                      "open solo confirma la solicitud. capture --output guarda un PNG nuevo sin abrir el editor. status y windows son de solo lectura.\n"
+                      "Los manifiestos edithere-image-set-1 conservan los ID de página. Solo se devuelven las páginas anotadas.\n"
+                      "Cada resultado es un objeto JSON UTF-8 en stdout. Al cancelar o agotarse el tiempo no se escriben comentarios.\n"
+                      "Códigos de salida: 0 éxito, 2 argumentos, protocolo o ambigüedad, 3 no disponible, 4 ocupado, 5 entrada o salida, 6 cancelación, 7 tiempo agotado, 8 se requiere acceso al escritorio.");
+        } else std::puts("capture --annotate opens the editor directly on the display under the pointer, or on the specified target.\n"
                   "capture --annotate and annotate wait for Finish and return to AI (default timeout 1800s; range 1..86400).\n"
                   "Feedback saves the original beside JSON by default. Output and sidecars must not exist; their parent must exist.\n"
                   "Video projects export video-feedback-1: timestamped frames and an object index linked by frameId.\n"

@@ -113,13 +113,13 @@ Function ShowUpdateConfirmation
     ${OrIf} $AutomaticUpdate == 1
         Abort
     ${EndIf}
-    !insertmacro MUI_HEADER_TEXT "Actualizar la versión instalada" "Actualice los archivos sin perder sus ajustes, proyectos ni opciones de instalación."
+    !insertmacro MUI_HEADER_TEXT "Actualizar la versión instalada" "Actualiza los archivos sin perder tus ajustes, proyectos ni opciones de instalación."
     nsDialogs::Create 1018
     Pop $0
     ${If} $0 == error
         Abort
     ${EndIf}
-    ${NSD_CreateLabel} 0 8u 100% 20u "EditHere ya está instalado. Pulse el botón para actualizarlo."
+    ${NSD_CreateLabel} 0 8u 100% 20u "EditHere ya está instalado. Pulsa el botón para actualizarlo."
     Pop $0
     ${NSD_CreateLabel} 0 42u 100% 14u "Versión actual: $PreviousVersion"
     Pop $0
@@ -135,7 +135,7 @@ FunctionEnd
 Function ShowCompletion
     ${If} $UpdateMode == 1
         SendMessage $mui.FinishPage.Title ${WM_SETTEXT} 0 "STR:Actualización de EditHere completada"
-        SendMessage $mui.FinishPage.Text ${WM_SETTEXT} 0 "STR:La versión instalada se ha actualizado. Ya puede usar EditHere."
+        SendMessage $mui.FinishPage.Text ${WM_SETTEXT} 0 "STR:La versión instalada se ha actualizado. Ya puedes usar EditHere."
     ${Else}
         SendMessage $mui.FinishPage.Title ${WM_SETTEXT} 0 "STR:Instalación de EditHere completada"
     ${EndIf}
@@ -208,7 +208,7 @@ Function ReadPreviousVersion
     ${If} $PreviousVersion != ""
         ${VersionCompare} "$PreviousVersion" "${APP_VERSION}" $0
         ${If} $0 == 1
-            StrCpy $FailureStep "Ya hay una versión más reciente de EditHere ($PreviousVersion). Utilice el instalador más reciente."
+            StrCpy $FailureStep "Ya hay una versión más reciente de EditHere ($PreviousVersion). Usa el instalador más reciente."
             Call ReportEarlyFailure
             MessageBox MB_ICONINFORMATION "$FailureStep" /SD IDOK
             SetErrorLevel 1
@@ -330,7 +330,7 @@ Section "EditHere y habilidad del agente (obligatorio)" Core
         Abort
     stage_complete:
 SectionEnd
-Section "Iniciar al iniciar sesión en Windows (área de notificación)" Startup
+Section "Abrir al iniciar sesión en Windows (área de notificación)" Startup
 SectionEnd
 Section "Añadir la herramienta de línea de comandos al PATH del usuario" CommandPath
 SectionEnd
@@ -396,7 +396,7 @@ Function .onInit
     StrCpy $WorkerStarted 0
     StrCpy $RecoveryLaunchAttempted 0
     StrCpy $HandoffId ""
-    StrCpy $FailureStep "No se pudo preparar el instalador. Ejecute de nuevo el paquete de instalación."
+    StrCpy $FailureStep "No se pudo preparar el instalador. Ejecuta de nuevo el paquete de instalación."
     ${GetOptions} $Parameters "/HANDOFF=" $HandoffId
     Call PrepareMaintenanceWorker
     ${IfNot} ${RunningX64}
@@ -432,7 +432,7 @@ Function .onInit
         ; the worker; the executable may be temporarily absent after a crash.
         ${If} $UpdateMode != 1
         ${OrIf} $RegisteredDirectoryMatches == 1
-            StrCpy $FailureStep "Para actualizar la versión portable, indique la carpeta de la versión portable existente."
+            StrCpy $FailureStep "Para actualizar la versión portable, indica la carpeta de la versión portable existente."
             Call ReportEarlyFailure
             MessageBox MB_ICONSTOP "$FailureStep" /SD IDOK
             SetErrorLevel 1
@@ -507,7 +507,7 @@ Section "Uninstall"
     CopyFiles /SILENT "$INSTDIR\maintain.ps1" "$PLUGINSDIR\maintain.ps1"
     CopyFiles /SILENT "$INSTDIR\integrate.ps1" "$PLUGINSDIR\integrate.ps1"
     ${If} ${Errors}
-        MessageBox MB_ICONSTOP "No se pudo preparar el programa de desinstalación. Ejecute el instalador para reparar la instalación antes de desinstalar." /SD IDOK
+        MessageBox MB_ICONSTOP "No se pudo preparar el programa de desinstalación. Ejecuta el instalador para reparar la instalación antes de desinstalar." /SD IDOK
         SetErrorLevel 1
         Abort
     ${EndIf}
@@ -518,7 +518,7 @@ Section "Uninstall"
     Pop $0
     Pop $1
     ${If} $0 != 0
-        MessageBox MB_ICONSTOP "No se ha completado la desinstalación:$\r$\n$1$\r$\nPuede ejecutar de nuevo el desinstalador para reintentar la operación." /SD IDOK
+        MessageBox MB_ICONSTOP "No se ha completado la desinstalación:$\r$\n$1$\r$\nPuedes ejecutar de nuevo el desinstalador para reintentar la operación." /SD IDOK
         SetErrorLevel 1
         Abort
     ${EndIf}

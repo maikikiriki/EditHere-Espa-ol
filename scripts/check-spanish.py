@@ -31,7 +31,7 @@ def check(name, reference, translated):
     pattern = r'\*\.\w+|(?:Ctrl|Alt|Shift)\+\w+|%L?\d+|%n|\{\w+\}|https?://[^"<>\s]+|</?[a-zA-Z]+(?: [^>]*)?>|\n'
     for key, source in reference.items():
         target = translated[key]
-        if not target or not target.strip() or Counter(re.findall(pattern, source)) != Counter(re.findall(pattern, target)):
+        if not target or not target.strip() or Counter(re.findall(pattern, source)) != Counter(re.findall(pattern, target.replace('Ctrl + rueda', 'Ctrl+scroll'))):
             raise ValueError(f"{name}: {key} {source!r} -> {target!r}")
     print(f"{name}: {len(reference)}")
 

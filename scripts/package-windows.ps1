@@ -77,6 +77,7 @@ Copy-Item -LiteralPath (Join-Path $projectRoot "packaging/windows/maintain.ps1")
 Copy-Item -LiteralPath (Join-Path $projectRoot "skills") -Destination $outputPath -Recurse
 Copy-Item -LiteralPath (Join-Path $projectRoot "docs/PROJECT-REVIEW.md") -Destination $outputPath
 Copy-Item -LiteralPath (Join-Path $projectRoot "docs/AGENT-CLI.md") -Destination $outputPath
+Copy-Item -LiteralPath (Join-Path $projectRoot "docs/AGENT-CLI.es.md") -Destination $outputPath
 foreach ($aiGuide in @("AI-INSTRUCTIONS.md", "AI-INSTRUCTIONS.en.md", "AI-INSTRUCTIONS.es.md", "ai-providers.md")) {
     Copy-Item -LiteralPath (Join-Path $projectRoot "docs/$aiGuide") -Destination $outputPath
 }

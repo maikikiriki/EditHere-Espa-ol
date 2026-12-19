@@ -18,3 +18,5 @@ Desinstalación
 Cierra EditHere y las herramientas de línea de comandos. En Aplicaciones instaladas de Windows, selecciona EditHere y elige Desinstalar. Guarda una copia de tus proyectos antes de actualizar o retirar la aplicación. Para la versión portable, separa primero los proyectos de la carpeta del programa.
 
 La documentación original y las licencias se conservan en el paquete.
+
+Para conectar un asistente, consulta AGENT-CLI.es.md. La búsqueda de actualizaciones al iniciar solo muestra un aviso. Si quieres conservar la localización, no instales una versión original encima. Compila de nuevo la rama localizacion-es cuando incorpore los cambios que necesites.

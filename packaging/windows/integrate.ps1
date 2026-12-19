@@ -79,7 +79,7 @@ function Read-Value([string]$keyPath,[string]$name) {
             'MultiString' { ,@([string[]]$value) }
             'String' { [string]$value }
             'ExpandString' { [string]$value }
-            default { throw "Unsupported registry value kind: $kind" }
+            default { throw "Tipo de valor del Registro no admitido: $kind" }
         }
         return [pscustomobject]@{ keyPresent=$true; present=$true; kind=$kind; data=$data }
     } finally { if($key){$key.Dispose()} }
@@ -114,7 +114,7 @@ function Write-Tree([string]$keyPath,$saved) {
     try { foreach($entry in @($saved.values)){Set-SavedValue $key ([string]$entry.name) $entry.value} }
     finally { $key.Dispose() }
     foreach($child in @($saved.children)) {
-        if([string]$child.name -match '[\\/]'){throw 'Invalid registry snapshot child.'}
+        if([string]$child.name -match '[\\/]'){throw 'Subclave no válida en la copia del Registro.'}
         Write-Tree ($keyPath+'\'+$child.name) $child.tree
     }
 }
@@ -137,7 +137,7 @@ function Restore-Value([string]$keyPath,[string]$name,$saved) {
 }
 function Read-PathState {
     $saved=Read-Value $environmentKey 'Path'
-    if($saved.present -and $saved.kind -notin @('String','ExpandString')){throw 'PATH registry type is not supported.'}
+    if($saved.present -and $saved.kind -notin @('String','ExpandString')){throw 'Tipo de valor de PATH no admitido en el Registro.'}
     $raw=if($saved.present){[string]$saved.data}else{''}
     # Keep a single PATH token as an array: PowerShell otherwise unwraps it to
     # a string and indexed snapshot enumeration sees its first character.
@@ -235,9 +235,9 @@ try {
     $registeredLocation=if($uninstall){[string]$uninstall.GetValue('InstallLocation','')}else{''}
     if($uninstall){$uninstall.Dispose()}
     if($Mode -ne 'Restore' -and (($previousRoot -and !(SamePath $previousRoot $root)) -or
-       ($registeredLocation -and !(SamePath $registeredLocation $root)))){throw 'El directorio de instalación es inconsistente con el registro existente y la configuración del sistema no se ha modificado.'}
+       ($registeredLocation -and !(SamePath $registeredLocation $root)))){throw 'El directorio de instalación no coincide con el registrado. No se han modificado los ajustes del sistema.'}
     if($Mode -eq 'Snapshot') {
-        if(!$SnapshotPath){throw 'SnapshotPath is required.'}
+        if(!$SnapshotPath){throw 'Se necesita SnapshotPath.'}
         $pathState=Read-PathState
         $ownTokens=@(for($index=0;$index -lt $pathState.tokens.Count;$index++) {
             if(SamePath $pathState.tokens[$index] $root){[pscustomobject]@{index=$index;token=$pathState.tokens[$index]}}
@@ -258,9 +258,9 @@ try {
         exit 0
     }
     if($Mode -eq 'Restore') {
-        if(!$SnapshotPath){throw 'SnapshotPath is required.'}
+        if(!$SnapshotPath){throw 'Se necesita SnapshotPath.'}
         $saved=[IO.File]::ReadAllText($SnapshotPath) | ConvertFrom-Json
-        if($saved.schema -ne 1 -or !(SamePath ([string]$saved.installDirectory) $root) -or [string]$saved.registryRoot -cne $RegistryRoot){throw 'Registry snapshot identity mismatch.'}
+        if($saved.schema -ne 1 -or !(SamePath ([string]$saved.installDirectory) $root) -or [string]$saved.registryRoot -cne $RegistryRoot){throw 'La copia del Registro no corresponde a esta instalación.'}
         Restore-Tree $appKey $saved.trees.installer
         Restore-Tree $uninstallKey $saved.trees.uninstall
         Restore-Tree $handlerKey $saved.trees.handler

@@ -49,7 +49,7 @@ async function agentFlow() {
     const dims=await page.locator('#canvas').evaluate(c=>({width:c.width,height:c.height}));
     const original='data:image/png;base64,'+fs.readFileSync(image).toString('base64');
     assert.equal(await page.evaluate(()=>EditHereWeb.project().document.image),original);assert.equal(await page.evaluate(()=>EditHereWeb.feedback().image.mode),'file');
-    assert.equal(await page.locator('#export').getAttribute('aria-label'),'Finalizar y volver a la AI');
+    assert.equal(await page.locator('#export').getAttribute('aria-label'),'Finalizar y volver a la IA');
     assert(!fs.existsSync(file));assert.equal((await command('poll','--session',session.sessionId)).state,'pending');
     results.push('original image automatically loads from the session; no feedback before explicit submit');
     assert.equal(await page.locator('#offline').count(),0);

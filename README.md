@@ -23,7 +23,7 @@
   <a href="#接入-ai">接入 AI</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
-<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a></p>
 <p align="center">代码托管：<a href="https://github.com/Inginnng/EditHere">GitHub</a> · <a href="https://gitee.com/InnGing/EditHere">Gitee</a> · <a href="https://atomgit.com/Inginnng/EditHere">AtomGit</a></p>
 
 <p align="center">
