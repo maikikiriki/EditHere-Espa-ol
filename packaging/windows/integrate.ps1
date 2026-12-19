@@ -184,7 +184,7 @@ function Notify-Shell {
     } catch {
         # Registry changes/restoration have already succeeded. Notification is
         # best effort; its failure must not abort installation or rollback.
-        Write-Warning ('La configuración del sistema se guarda, pero las notificaciones de Windows no están completas:'+$_.Exception.Message)
+        Write-Warning ('Ajustes guardados. Falló el aviso a Windows: '+$_.Exception.Message)
     }
 }
 try {
