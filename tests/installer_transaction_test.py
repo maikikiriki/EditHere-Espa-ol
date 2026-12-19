@@ -402,7 +402,7 @@ FunctionEnd
         self.assertEqual({str(file.relative_to(existing)): file.read_bytes()
                           for file in existing.rglob("*") if file.is_file()}, original)
         self.assertEqual([file.name for file in selected.iterdir()], ["user.txt"])
-        self.assertNotIn("暂存目录", self.last_result["failure_message"])
+        self.assertNotIn("carpeta temporal", self.last_result["failure_message"].lower())
 
     def test_older_setup_stops_before_staging_or_modifying_existing_install(self):
         directory = self.work / "newer-installed"
@@ -413,7 +413,7 @@ FunctionEnd
         self.assertNotEqual(self.run_installer(directory, []), 0)
         self.assertEqual(self.last_result["worker_exit"], "")
         self.assertIsNone(self.last_result["receipt"])
-        self.assertIn("已安装更新版本", self.last_result["failure_message"])
+        self.assertIn("Ya hay una versión más reciente de EditHere", self.last_result["failure_message"])
         self.assertEqual({str(file.relative_to(directory)): file.read_bytes()
                           for file in directory.rglob("*") if file.is_file()}, original)
 
