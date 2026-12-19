@@ -31,8 +31,8 @@ function Find-Python {
     foreach ($candidate in @('python.exe','python3.exe')) {
         $command = Get-Command $candidate -ErrorAction SilentlyContinue
         if ($command -and $command.Source -notlike '*\Microsoft\WindowsApps\*') {
-            $exe = & $command.Source -c 'import sys; print(sys.executable if (3,10) <= sys.version_info[:2] <= (3,13) and sys.maxsize > 2**32 else "")'
-            if ($exe) { return $exe }
+            try { $exe = & $command.Source -c 'import sys; print(sys.executable if (3,10) <= sys.version_info[:2] <= (3,13) and sys.maxsize > 2**32 else str())' } catch { continue }
+            if ($LASTEXITCODE -eq 0 -and $exe -and (Test-Path -LiteralPath $exe)) { return $exe }
         }
     }
     $installed = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312\python.exe'
