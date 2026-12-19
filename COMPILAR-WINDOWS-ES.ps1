@@ -59,7 +59,7 @@ try {
     if (!(Get-Command node.exe -ErrorAction SilentlyContinue)) {
         Install-BuildDependency 'OpenJS.NodeJS.22'
     }
-    if ((& node.exe -p 'process.versions.node.split(".")[0]') -ne '22') {
+    if ((& node.exe -p 'parseInt(process.versions.node,10)') -ne '22') {
         throw 'Activa Node.js 22 x64 antes de continuar. Se ha conservado la versión existente.'
     }
     $nsis = Find-Nsis
