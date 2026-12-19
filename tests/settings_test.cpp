@@ -809,6 +809,22 @@ class SettingsTests : public QObject {
         { QSettings malformed(path, QSettings::IniFormat); malformed.setValue("defaults/copyJsonTextWithImage", "invalid"); malformed.sync(); }
         QVERIFY(!loadSettings(path).copyJsonTextWithImage);
     }
+    void consoleReadsOnlyTheLanguagePreference() {
+        QTemporaryDir directory;
+        QVERIFY(directory.isValid());
+        const auto path = directory.filePath("settings.ini");
+        QCOMPARE(cliLanguage(path), LanguageMode::Spanish);
+        QSettings values(path, QSettings::IniFormat);
+        values.setValue("appearance/language", "en");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::English);
+        values.setValue("appearance/language", "system");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::System);
+        values.setValue("appearance/language", "es_ES");
+        values.sync();
+        QCOMPARE(cliLanguage(path), LanguageMode::Spanish);
+    }
     void consoleIdentityUsesTheDesktopRecognizedTextPreference() {
         const auto application = QCoreApplication::applicationName();
         const auto organization = QCoreApplication::organizationName();

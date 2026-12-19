@@ -272,11 +272,11 @@ QString validateSettings(const AppSettings &settings) {
         return tr("包含无法识别的快捷键配置。");
     return {};
 }
-static bool exportPreferenceEnabled(const QString &key, const QString &filePath) {
+static QString desktopSettingsPath(const QString &filePath) {
     // Safe in the CLI's QCoreApplication: loading all preferences also creates GUI shortcut keys.
     QString path = filePath;
     if (path.isEmpty()) {
-        // The console keeps its own identity for diagnostics/IPC, but this switch belongs
+        // The console keeps its own identity for diagnostics/IPC, but this setting belongs
         // to the desktop user's preferences. Resolve that namespace and restore immediately.
         const auto application = QCoreApplication::applicationName();
         const auto organization = QCoreApplication::organizationName();
@@ -286,7 +286,17 @@ static bool exportPreferenceEnabled(const QString &key, const QString &filePath)
         QCoreApplication::setApplicationName(application);
         QCoreApplication::setOrganizationName(organization);
     }
-    QSettings source(path, QSettings::IniFormat);
+    return path;
+}
+LanguageMode cliLanguage(const QString &filePath) {
+    QSettings source(desktopSettingsPath(filePath), QSettings::IniFormat);
+    LanguageMode mode = LanguageMode::Spanish;
+    if (source.value("version", 1).toInt() == 1 && source.status() == QSettings::NoError)
+        parseLanguage(source.value("appearance/language").toString(), &mode);
+    return mode;
+}
+static bool exportPreferenceEnabled(const QString &key, const QString &filePath) {
+    QSettings source(desktopSettingsPath(filePath), QSettings::IniFormat);
     bool valid = false;
     const int version = source.value("version", 1).toInt(&valid);
     if (!valid || version != 1 || source.status() != QSettings::NoError) return true;

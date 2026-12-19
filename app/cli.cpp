@@ -65,7 +65,7 @@ int main(int argc, char **argv) {
     auto args = app.arguments();
     args.removeFirst();
     if (args == QStringList{"--help"} || args == QStringList{"help"} || args.isEmpty()) {
-        const auto language = loadSettings().language;
+        const auto language = cliLanguage();
         const bool spanish = language == LanguageMode::Spanish ||
             (language == LanguageMode::System && QLocale::system().language() == QLocale::Spanish);
         std::printf("EditHere Agent CLI " EDITHERE_VERSION "\n"
@@ -78,8 +78,8 @@ int main(int argc, char **argv) {
                   "  edithere-cli capture --output <new.png> [--screen | --window <title> | --window-id <id>]\n"
                   "  edithere-cli capture\n"
                   "  edithere-cli export <project> --output <new.json> [--embed-image | --no-image] [--preview]\n"
-                  "  edithere-cli annotate <image-video-or-project> --output <new.json> [--embed-image | --no-image] [--preview] [--timeout <seconds>] [--page-context <page>]\n\n"
-                  , spanish ? "Uso:" : "Usage:");
+                  "  edithere-cli annotate <image-video-or-project> --output <new.json> [--embed-image | --no-image] [--preview] [--timeout <seconds>] [--page-context <page>]\n\n",
+                  spanish ? "Uso:" : "Usage:");
         if (spanish) {
             std::puts("capture --annotate abre el editor en la pantalla del puntero o en el destino indicado.\n"
                       "capture --annotate y annotate esperan a que pulses «Finalizar y volver a la IA» (1800 s por defecto, entre 1 y 86400 s).\n"
