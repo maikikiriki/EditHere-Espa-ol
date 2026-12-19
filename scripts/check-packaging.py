@@ -541,6 +541,8 @@ def check_qt_translations() -> list[Problem]:
     """REG-018/019/020  Qt's own catalogue must be deployed, under either name."""
     problems = []
     packager = read(ROOT / "scripts" / "package-windows.ps1")
+    if "qtbase_es.qm" not in packager:
+        problems.append("Missing Spanish Qt base catalog in Windows package")
     if "qtbase_zh_CN.qm" not in packager:
         problems.append(
             "scripts/package-windows.ps1: the Qt Chinese catalogue is no longer copied, so file "

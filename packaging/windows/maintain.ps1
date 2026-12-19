@@ -39,7 +39,7 @@ $script:shortcutPaths=@()
 $utf8=[Text.UTF8Encoding]::new($false)
 
 function FullPath([string]$path) {
-    if ([string]::IsNullOrWhiteSpace($path) -or ![IO.Path]::IsPathRooted($path)) { throw '需要完整的绝对目录路径。' }
+    if ([string]::IsNullOrWhiteSpace($path) -or ![IO.Path]::IsPathRooted($path)) { throw 'Se requiere una ruta de directorio absoluta completa.' }
     return [IO.Path]::GetFullPath($path).TrimEnd('\','/')
 }
 function IsInside([string]$path,[string]$root) {
@@ -70,7 +70,7 @@ namespace EditHere {
         private static extern bool GetFileInformationByHandleEx(SafeFileHandle file,
             int infoClass, out TagInfo info, uint size);
         public static uint ReadTag(string path) {
-            // 只读取重解析点自身，不跟随链接，也不请求文件内容。
+            // Lea solo el punto de re-resolución en sí, no siga el enlace y no solicite el contenido del archivo.
             using (SafeFileHandle file = CreateFileW(path, 0, 7, IntPtr.Zero, 3,
                     0x02200000, IntPtr.Zero)) {
                 if (file.IsInvalid) throw new Win32Exception(Marshal.GetLastWin32Error());
@@ -91,9 +91,9 @@ function Assert-NoReparse([string]$path,[bool]$recursive=$false,[bool]$allowClou
     while ($cursor) {
         if ([IO.File]::Exists($cursor) -or [IO.Directory]::Exists($cursor)) {
             if (([IO.File]::GetAttributes($cursor) -band [IO.FileAttributes]::ReparsePoint) -ne 0) {
-                # 仅快捷方式允许 CLOUD 到 CLOUD_F；符号链接、目录联接及未知标记仍拒绝。
-                # 0xFFFF0FFF 屏蔽 CLOUD_MASK，0x9000001A 是 IO_REPARSE_TAG_CLOUD。
-                if (!$allowCloud -or (((Get-ReparseTag $cursor) -band 4294905855L) -ne 2415919130L)) { throw "拒绝重解析目录或文件：$cursor" }
+                # Los accesos directos solo permiten a CLOUD_F; los enlaces simbólicos, los enlaces de directorio y las etiquetas desconocidas aún se rechazan.
+                # 0xFFFF0FFF Shielded CLOUD_MASK, 0x900001A es IO_REPARSE_TAG_CLOUD.
+                if (!$allowCloud -or (((Get-ReparseTag $cursor) -band 4294905855L) -ne 2415919130L)) { throw "Negarse a volver a escribir directorios o archivos:$cursor" }
             }
         }
         $parent=[IO.Path]::GetDirectoryName($cursor)
@@ -109,7 +109,7 @@ function Assert-NoReparse([string]$path,[bool]$recursive=$false,[bool]$allowClou
             $directory=$pending.Pop()
             foreach ($item in [IO.Directory]::EnumerateFileSystemEntries($directory)) {
                 $attributes=[IO.File]::GetAttributes($item)
-                if (($attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0) { throw "拒绝重解析目录或文件：$item" }
+                if (($attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0) { throw "Negarse a volver a escribir directorios o archivos:$item" }
                 if (($attributes -band [IO.FileAttributes]::Directory) -ne 0) { $pending.Push($item) }
             }
         }
@@ -140,7 +140,7 @@ function Read-Json([string]$path) { return ConvertFrom-Json ([IO.File]::ReadAllT
 function Log([string]$text) {
     if ($script:logPath) {
         try { [IO.File]::AppendAllText($script:logPath,([DateTime]::UtcNow.ToString('o')+' '+$text+"`r`n"),$utf8) }
-        catch { [Console]::Error.WriteLine('维护日志暂时无法写入：'+$_.Exception.Message) }
+        catch { [Console]::Error.WriteLine('El registro de mantenimiento no se puede escribir temporalmente:'+$_.Exception.Message) }
     }
 }
 function Save-Journal([string]$state) {
@@ -161,41 +161,41 @@ function Hash-File([string]$path) {
 }
 function Relative-File([string]$root,[string]$path) { return $path.Substring($root.Length+1).Replace('/','\') }
 function Manifest-Path([string]$root,[string]$relative) {
-    if ([string]::IsNullOrWhiteSpace($relative) -or $relative.Length -gt 1024 -or [IO.Path]::IsPathRooted($relative) -or $relative.Contains(':') -or $relative.IndexOfAny([char[]]'*?"<>|') -ge 0) { throw '文件清单含不安全的路径。' }
+    if ([string]::IsNullOrWhiteSpace($relative) -or $relative.Length -gt 1024 -or [IO.Path]::IsPathRooted($relative) -or $relative.Contains(':') -or $relative.IndexOfAny([char[]]'*?"<>|') -ge 0) { throw 'La lista de documentos contiene rutas inseguras.' }
     $relative=$relative.Replace('/','\')
     foreach ($part in $relative.Split('\')) {
-        if (!$part -or $part -eq '.' -or $part -eq '..' -or $part -ne $part.Trim() -or $part.EndsWith('.') -or $part -match '^(?i:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\.|$)') { throw "文件清单含不安全的路径：$relative" }
+        if (!$part -or $part -eq '.' -or $part -eq '..' -or $part -ne $part.Trim() -or $part.EndsWith('.') -or $part -match '^(?i:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\.|$)') { throw "La lista de documentos contiene rutas inseguras:$relative" }
     }
     $resolved=FullPath (Join-Path $root $relative)
-    if (!(IsInside $resolved $root) -or $resolved -eq $root) { throw '文件清单路径越过安装目录。' }
+    if (!(IsInside $resolved $root) -or $resolved -eq $root) { throw 'La ruta de la lista de archivos se cruza con el directorio de instalación.' }
     return $resolved
 }
 function Read-Manifest([string]$root,[bool]$verify) {
     Assert-NoReparse $root $verify
     $manifestFile=Join-Path $root 'manifest.json'
     Assert-NoReparse $manifestFile
-    if (![IO.File]::Exists($manifestFile)) { throw "安装目录缺少文件清单，不能安全维护：$root" }
+    if (![IO.File]::Exists($manifestFile)) { throw "El directorio de instalación carece de una lista de archivos y no se puede mantener de forma segura:$root" }
     $entries=Read-Json $manifestFile
-    if ($null -eq $entries -or @($entries).Count -eq 0 -or @($entries).Count -gt 100000) { throw '文件清单为空或超出限制。' }
+    if ($null -eq $entries -or @($entries).Count -eq 0 -or @($entries).Count -gt 100000) { throw 'La lista de documentos está vacía o más allá del límite.' }
     $owned=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)
     foreach ($entry in $entries) {
-        if (!$entry.PSObject.Properties['path'] -or !$entry.PSObject.Properties['sha256'] -or [string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$') { throw '文件清单格式无效。' }
+        if (!$entry.PSObject.Properties['path'] -or !$entry.PSObject.Properties['sha256'] -or [string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$') { throw 'El formato de lista de documentos no es válido.' }
         $path=Manifest-Path $root ([string]$entry.path)
         Assert-ManagedPath $root ([string]$entry.path)
         $relative=Relative-File $root $path
-        if ($relative -ieq 'manifest.json' -or $relative -ieq 'Uninstall.exe' -or $owned.ContainsKey($relative)) { throw "文件清单重复或包含保留文件：$relative" }
+        if ($relative -ieq 'manifest.json' -or $relative -ieq 'Uninstall.exe' -or $owned.ContainsKey($relative)) { throw "La lista de documentos duplica o contiene documentos reservados:$relative" }
         $owned.Add($relative,$entry)
         if ($verify) {
-            if (![IO.File]::Exists($path) -or (Hash-File $path) -ine [string]$entry.sha256) { throw "安装文件校验失败：$relative" }
+            if (![IO.File]::Exists($path) -or (Hash-File $path) -ine [string]$entry.sha256) { throw "La instalación de la verificación de archivos falló:$relative" }
         }
     }
-    if (!$owned.ContainsKey('EditHere.exe') -or !$owned.ContainsKey('edithere-cli.exe') -or !$owned.ContainsKey('version.txt')) { throw '文件清单缺少必要的程序文件。' }
+    if (!$owned.ContainsKey('EditHere.exe') -or !$owned.ContainsKey('edithere-cli.exe') -or !$owned.ContainsKey('version.txt')) { throw 'La lista de documentos carece de los documentos procesales necesarios.' }
     if ($verify) {
         foreach ($file in [IO.Directory]::EnumerateFiles($root,'*',[IO.SearchOption]::AllDirectories)) {
             $relative=Relative-File $root $file
-            if (!$owned.ContainsKey($relative) -and $relative -ine 'manifest.json' -and $relative -ine 'Uninstall.exe') { throw "新载荷含清单之外的文件：$relative" }
+            if (!$owned.ContainsKey($relative) -and $relative -ine 'manifest.json' -and $relative -ine 'Uninstall.exe') { throw "Documentos fuera de la lista de nuevas cargas:$relative" }
         }
-        if ([IO.File]::ReadAllText((Join-Path $root 'version.txt')).Trim() -ne $Version) { throw '安装载荷的版本与预期版本不一致。' }
+        if ([IO.File]::ReadAllText((Join-Path $root 'version.txt')).Trim() -ne $Version) { throw 'La versión de la carga de instalación es inconsistente con la versión esperada.' }
     }
     # manifest.json and the NSIS-generated uninstaller are installer-owned,
     # but cannot be included in the package's self-referential hash manifest.
@@ -206,15 +206,15 @@ function Read-Manifest([string]$root,[bool]$verify) {
 function Assert-ManagedPath([string]$root,[string]$relative) {
     $path=Manifest-Path $root $relative
     Assert-NoReparse $path
-    if ([IO.Directory]::Exists($path)) { throw "程序文件路径被目录占用：$relative" }
+    if ([IO.Directory]::Exists($path)) { throw "La ruta del archivo de programa está ocupada por el directorio:$relative" }
     $parent=[IO.Path]::GetDirectoryName($path)
     while ($parent -and $parent -ine $root) {
-        if ([IO.File]::Exists($parent)) { throw "程序目录路径被文件占用：$relative" }
+        if ([IO.File]::Exists($parent)) { throw "La ruta del directorio del programa está ocupada por el archivo:$relative" }
         $parent=[IO.Path]::GetDirectoryName($parent)
     }
 }
 function Assert-Stage([string]$stage) {
-    if (!$stage -or ![IO.Directory]::Exists($stage) -or [IO.Path]::GetDirectoryName($stage) -ine [IO.Path]::GetDirectoryName($script:target) -or $stage -ieq $script:target) { throw '暂存目录必须是安装目录旁的独立目录。' }
+    if (!$stage -or ![IO.Directory]::Exists($stage) -or [IO.Path]::GetDirectoryName($stage) -ine [IO.Path]::GetDirectoryName($script:target) -or $stage -ieq $script:target) { throw 'El directorio temporal debe ser un directorio separado junto al directorio de instalación.' }
     Assert-NoReparse $stage $true
 }
 function Assert-Writable([string]$directory) {
@@ -231,7 +231,7 @@ function Preflight-Space([string]$stage,$plan) {
     # files remain in place and do not add any copy-space requirement.
     $required=[Math]::Max([int64]16777216,[int64]($payloadBytes*0.05))+([int64]@($plan).Count*4096)
     $volume=[IO.DriveInfo]::new([IO.Path]::GetPathRoot($script:target))
-    if (!$volume.IsReady -or $volume.AvailableFreeSpace -lt $required) { throw "磁盘空间不足。还需要至少 $required 字节可用空间。" }
+    if (!$volume.IsReady -or $volume.AvailableFreeSpace -lt $required) { throw "Falta de espacio en disco. ¿Necesitan al menos  $required Byte espacio libre." }
     Log ("space payload=$payloadBytes remainingRequired=$required available="+$volume.AvailableFreeSpace)
     Assert-Writable ([IO.Path]::GetDirectoryName($script:target))
     Assert-Writable $script:transactionRoot
@@ -240,7 +240,7 @@ function Preflight-Space([string]$stage,$plan) {
 }
 function Integrate([string]$operation,[string]$snapshot='') {
     $scriptFile=Join-Path $PSScriptRoot 'integrate.ps1'
-    if (![IO.File]::Exists($scriptFile)) { throw '系统集成脚本缺失。' }
+    if (![IO.File]::Exists($scriptFile)) { throw 'Falta un script de integración de sistema.' }
     $arguments=@('-NoLogo','-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',$scriptFile,'-Mode',$operation,'-InstallDirectory',$script:target)
     if ($operation -eq 'Install') { $arguments+=@('-Startup',$Startup,'-AddToPath',$AddToPath,'-Version',$Version) }
     if ($operation -eq 'Close') { $arguments+=@('-TimeoutSeconds','60') }
@@ -249,7 +249,7 @@ function Integrate([string]$operation,[string]$snapshot='') {
     $output=& (Join-Path $PSHOME 'powershell.exe') @arguments 2>&1
     $code=$LASTEXITCODE
     if ($output) { Log (($output | Out-String).Trim()) }
-    if ($code -ne 0) { throw "系统集成阶段 $operation 失败（$code）：$($output | Out-String)" }
+    if ($code -ne 0) { throw "Fase de integración del sistema  $operation Falló ($code）：$($output | Out-String)" }
 }
 function Shortcut-Snapshot {
     $snapshots=@()
@@ -259,7 +259,7 @@ function Shortcut-Snapshot {
         if ($exists) {
             if ($script:isFixture) { $linked=[string](Read-Json $path).target }
             else { $shell=New-Object -ComObject WScript.Shell; $linked=$shell.CreateShortcut($path).TargetPath }
-            if ((FullPath $linked) -ine (Join-Path $script:target 'EditHere.exe') -and (FullPath $linked) -ine (Join-Path $script:target 'Uninstall.exe')) { throw "同名快捷方式属于另一个程序，未覆盖：$path" }
+            if ((FullPath $linked) -ine (Join-Path $script:target 'EditHere.exe') -and (FullPath $linked) -ine (Join-Path $script:target 'Uninstall.exe')) { throw "El mismo acceso directo de nombre pertenece a otro programa y no está cubierto:$path" }
         }
         $snapshots+= [pscustomobject]@{path=$path; existed=$exists; content=if($exists){[Convert]::ToBase64String([IO.File]::ReadAllBytes($path))}else{''}}
     }
@@ -267,7 +267,7 @@ function Shortcut-Snapshot {
 }
 function Shortcut-Restore($snapshots) {
     foreach ($item in $snapshots) {
-        if (@($script:shortcutPaths | Where-Object { $_ -ieq [string]$item.path }).Count -ne 1) { throw '快捷方式快照路径无效。' }
+        if (@($script:shortcutPaths | Where-Object { $_ -ieq [string]$item.path }).Count -ne 1) { throw 'La ruta de instantánea de acceso directo no es válida.' }
         Assert-NoReparse ([string]$item.path) $false $true
         if ($item.existed) { [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($item.path)); [IO.File]::WriteAllBytes($item.path,[Convert]::FromBase64String($item.content)) }
         elseif ([IO.File]::Exists($item.path)) { [IO.File]::Delete($item.path) }
@@ -282,7 +282,7 @@ function Set-Shortcut([string]$path,[string]$executable) {
     $shortcut=$shell.CreateShortcut($path)
     $shortcut.TargetPath=$executable; $shortcut.WorkingDirectory=$script:target
     $shortcut.Save()
-    if (![IO.File]::Exists($path)) { throw "无法创建快捷方式：$path" }
+    if (![IO.File]::Exists($path)) { throw "No se puede crear un atajo:$path" }
 }
 function Shortcut-Apply([bool]$uninstall) {
     if ($uninstall) { foreach ($path in $script:shortcutPaths) { Assert-NoReparse $path $false $true; if ([IO.File]::Exists($path)) { [IO.File]::Delete($path) } }; return }
@@ -293,11 +293,11 @@ function Shortcut-Apply([bool]$uninstall) {
 }
 function Read-Handoff {
     if (!$HandoffId) { return }
-    if ($HandoffId -notmatch '^EditHere-update-[A-Za-z0-9]{6,64}$') { throw '更新交接标识无效。' }
+    if ($HandoffId -notmatch '^EditHere-update-[A-Za-z0-9]{6,64}$') { throw 'La marca de transferencia de actualización no es válida.' }
     $directory=FullPath (Join-Path ([IO.Path]::GetTempPath()) $HandoffId)
     Assert-NoReparse $directory $true
     $request=Read-Json (Join-Path $directory 'request.json')
-    if (!$request.PSObject.Properties['target'] -or !$request.PSObject.Properties['version'] -or !$request.PSObject.Properties['token'] -or [string]$request.token -notmatch '^[A-Za-z0-9{}-]{16,80}$' -or (FullPath ([string]$request.target)) -ine $script:target -or [string]$request.version -ne $Version) { throw '更新请求的目录、版本或令牌不匹配。' }
+    if (!$request.PSObject.Properties['target'] -or !$request.PSObject.Properties['version'] -or !$request.PSObject.Properties['token'] -or [string]$request.token -notmatch '^[A-Za-z0-9{}-]{16,80}$' -or (FullPath ([string]$request.target)) -ine $script:target -or [string]$request.version -ne $Version) { throw 'El directorio, la versión o el token de la solicitud no coinciden.' }
     $script:handoff=[pscustomobject]@{directory=$directory; request=$request}
 }
 function Handoff-Status([string]$status,[string]$message) {
@@ -307,21 +307,21 @@ function Handoff-Status([string]$status,[string]$message) {
 function Wait-Handoff {
     if ($null -eq $script:handoff) { return }
     $ackPath=Join-Path $script:handoff.directory 'ack.json'
-    Handoff-Status 'ready' '安装预检完成，等待程序确认退出。'
+    Handoff-Status 'ready' 'La comprobación previa de la instalación está completa y el programa está a la espera de la confirmación de la salida.'
     $deadline=[DateTime]::UtcNow.AddSeconds(120)
     while ([DateTime]::UtcNow -lt $deadline) {
         if ([IO.File]::Exists($ackPath)) {
             Assert-NoReparse $ackPath
             $ack=Read-Json $ackPath
-            if ([string]$ack.token -ne [string]$script:handoff.request.token) { throw '更新确认令牌不匹配。' }
-            if ($ack.action -eq 'cancel') { Handoff-Status 'cancelled' '已取消更新，原安装未改变。'; throw [OperationCanceledException]::new('已取消更新，原安装未改变。') }
-            if ($ack.action -ne 'ack') { throw '更新确认内容无效。' }
+            if ([string]$ack.token -ne [string]$script:handoff.request.token) { throw 'La actualización confirma que el token no coincide.' }
+            if ($ack.action -eq 'cancel') { Handoff-Status 'cancelled' 'Al desabastecer la actualización, la instalación original no se ha cambiado.'; throw [OperationCanceledException]::new('Al desabastecer la actualización, la instalación original no se ha cambiado.') }
+            if ($ack.action -ne 'ack') { throw 'La confirmación de la actualización no es válida.' }
             $script:acknowledged=$true
             return
         }
         Start-Sleep -Milliseconds 250
     }
-    throw '更新确认超时，原安装未改变。'
+    throw 'La actualización confirma el tiempo de espera y la instalación original no ha cambiado.'
 }
 function Cleanup-Handoff {
     if ($null -eq $script:handoff) { return }
@@ -390,7 +390,7 @@ function File-Plan($oldOwned,$newOwned) {
         $setup=FullPath $InstallerPath
         if (IsInside $setup $script:target) {
             $relative=Relative-File $script:target $setup
-            if ($paths.Contains($relative)) { throw '正在运行的安装包与程序文件重名，请重新下载使用原文件名的安装包。' }
+            if ($paths.Contains($relative)) { throw 'Si está ejecutando un paquete de instalación y un cambio de nombre de archivo de programa, vuelva a descargar el paquete de instalación con el nombre de archivo original.' }
         }
     }
     # Publishing the ownership manifest last keeps partially applied files
@@ -402,7 +402,7 @@ function File-Plan($oldOwned,$newOwned) {
         $old=Manifest-Path $script:target $relative
         $oldExists=[IO.File]::Exists($old)
         $newExists=($null -ne $newOwned -and $newOwned.ContainsKey($relative))
-        if ($oldExists -and !$oldOwned.ContainsKey($relative)) { throw "新程序文件与现有文件重名，未覆盖：$relative" }
+        if ($oldExists -and !$oldOwned.ContainsKey($relative)) { throw "Nuevos archivos de programa renombrados con archivos existentes, no cubiertos:$relative" }
         $oldHash=if($oldExists){Hash-File $old}else{''}
         $packagedHash=if($oldOwned.ContainsKey($relative) -and $null -ne $oldOwned[$relative]){[string]$oldOwned[$relative].sha256}else{$oldHash}
         $newHash=if($newExists){Hash-File (Manifest-Path $StageDirectory $relative)}else{''}
@@ -414,8 +414,8 @@ function Ensure-TargetDirectory([string]$directory) {
     $missing=@()
     $cursor=$directory
     while (![IO.Directory]::Exists($cursor)) {
-        if ([IO.File]::Exists($cursor)) { throw "程序目录被文件占用：$cursor" }
-        if (!(IsInside $cursor $script:target)) { throw '创建程序目录越界。' }
+        if ([IO.File]::Exists($cursor)) { throw "El directorio del programa está ocupado por el archivo:$cursor" }
+        if (!(IsInside $cursor $script:target)) { throw 'Crear un directorio de programas a través de la frontera.' }
         $missing+= $cursor
         $cursor=[IO.Path]::GetDirectoryName($cursor)
     }
@@ -458,17 +458,17 @@ function Apply-Files {
         $old=Manifest-Path $script:target $relative
         $backup=Manifest-Path $script:journal.backup $relative
         if ($entry.oldExists) {
-            if (![IO.File]::Exists($old) -or (Hash-File $old) -ne $entry.actualOldHash) { throw "程序文件在安装准备后发生变化：$relative" }
+            if (![IO.File]::Exists($old) -or (Hash-File $old) -ne $entry.actualOldHash) { throw "El archivo de programa cambia después de que la instalación esté lista:$relative" }
             Save-Journal 'OldFileMoveIntent'
             Ensure-PrivateParent $backup
             Move-PayloadFile $old $backup
             Test-Point 'AfterOldFileMove'
             Test-Point 'AfterOldRename'
-        } elseif ([IO.File]::Exists($old) -or [IO.Directory]::Exists($old)) { throw "程序文件位置出现了新文件，未覆盖：$relative" }
+        } elseif ([IO.File]::Exists($old) -or [IO.Directory]::Exists($old)) { throw "Aparece un nuevo archivo en la ubicación del archivo del programa, no cubierto:$relative" }
         if ($entry.newExists) {
             $new=Manifest-Path $script:journal.stage $relative
             Assert-ManagedPath $script:journal.stage $relative
-            if (![IO.File]::Exists($new) -or (Hash-File $new) -ne $entry.newHash) { throw "新程序文件在安装准备后发生变化：$relative" }
+            if (![IO.File]::Exists($new) -or (Hash-File $new) -ne $entry.newHash) { throw "El nuevo archivo de programa cambia después de la instalación:$relative" }
             Save-Journal 'NewFileMoveIntent'
             Ensure-TargetDirectory ([IO.Path]::GetDirectoryName($old))
             Move-PayloadFile $new $old
@@ -519,19 +519,19 @@ function Rollback-Files {
         $displaced=Manifest-Path $j.displaced $relative
         $applied=($entry.newExists -and ![IO.File]::Exists($stage) -and ([int]$j.applyCursor -gt $index -or ([int]$j.applyCursor -eq $index -and $j.applyState -in @('NewFileMoveIntent','Applying','Integrating'))))
         if ([IO.File]::Exists($backup)) {
-            if ((Hash-File $backup) -ne $entry.actualOldHash) { throw "原程序备份发生变化，未覆盖：$relative" }
+            if ((Hash-File $backup) -ne $entry.actualOldHash) { throw "La copia de seguridad del programa original ha cambiado y no está cubierta:$relative" }
             if ([IO.File]::Exists($target)) {
-                if (!$applied) { throw "恢复位置出现了新文件，未覆盖：$relative" }
-                if ([IO.File]::Exists($displaced)) { throw "恢复保留文件已存在：$relative" }
+                if (!$applied) { throw "Nuevos archivos aparecen en la ubicación de recuperación, no cubiertos:$relative" }
+                if ([IO.File]::Exists($displaced)) { throw "El archivo de retención recuperado ya existe:$relative" }
                 Ensure-PrivateParent $displaced
                 [IO.File]::Move($target,$displaced)
             }
             Ensure-TargetDirectory ([IO.Path]::GetDirectoryName($target))
             [IO.File]::Move($backup,$target)
         } elseif ($entry.oldExists) {
-            if (![IO.File]::Exists($target) -or (Hash-File $target) -ne $entry.actualOldHash) { throw "原程序文件和备份均不可用：$relative" }
+            if (![IO.File]::Exists($target) -or (Hash-File $target) -ne $entry.actualOldHash) { throw "Los archivos de programa y las copias de seguridad originales no están disponibles:$relative" }
         } elseif ($applied -and [IO.File]::Exists($target)) {
-            if ([IO.File]::Exists($displaced)) { throw "恢复保留文件已存在：$relative" }
+            if ([IO.File]::Exists($displaced)) { throw "El archivo de retención recuperado ya existe:$relative" }
             Ensure-PrivateParent $displaced
             [IO.File]::Move($target,$displaced)
         }
@@ -567,39 +567,39 @@ function Cleanup-FileBackup {
     Save-Journal 'Committed'
 }
 function Validate-Journal($value) {
-    if ($value.schema -notin @(1,2) -or [string]$value.target -ine $script:target -or [string]$value.id -notmatch '^[a-f0-9]{32}$' -or [string]$value.operation -notin @('Install','Uninstall') -or [string]$value.state -notin @('Prepared','OldMoveIntent','NewMoveIntent','OldFileMoveIntent','NewFileMoveIntent','Applying','Integrating','Committed','RollingBack','RollbackFailed','RolledBack')) { throw '恢复记录身份无效，未修改安装文件。' }
+    if ($value.schema -notin @(1,2) -or [string]$value.target -ine $script:target -or [string]$value.id -notmatch '^[a-f0-9]{32}$' -or [string]$value.operation -notin @('Install','Uninstall') -or [string]$value.state -notin @('Prepared','OldMoveIntent','NewMoveIntent','OldFileMoveIntent','NewFileMoveIntent','Applying','Integrating','Committed','RollingBack','RollbackFailed','RolledBack')) { throw 'El registro de recuperación no es válido y el archivo de instalación no se modifica.' }
     $parent=[IO.Path]::GetDirectoryName($script:target)
     $locations=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
     foreach ($property in @('stage','backup','displaced')) {
         $path=FullPath ([string]$value.$property)
-        if ([IO.Path]::GetDirectoryName($path) -ine $parent -or $path -ieq $script:target -or !$locations.Add($path) -or [IO.File]::Exists($path)) { throw '恢复记录含不安全的目录。' }
-        if ($property -ne 'stage' -and [IO.Path]::GetFileName($path) -notmatch ('^\.EditHere-'+$script:targetHash.Substring(0,12)+'-'+$value.id+'\.(backup|recovery)$')) { throw '恢复备份目录身份无效。' }
+        if ([IO.Path]::GetDirectoryName($path) -ine $parent -or $path -ieq $script:target -or !$locations.Add($path) -or [IO.File]::Exists($path)) { throw 'Los registros de recuperación contienen directorios inseguros.' }
+        if ($property -ne 'stage' -and [IO.Path]::GetFileName($path) -notmatch ('^\.EditHere-'+$script:targetHash.Substring(0,12)+'-'+$value.id+'\.(backup|recovery)$')) { throw 'La identidad del directorio de copia de seguridad de restauración no es válida.' }
         if ($value.schema -eq 2 -and $property -ne 'stage') {
             $suffix=if($property -eq 'backup'){'backup'}else{'recovery'}
-            if ([IO.Path]::GetFileName($path) -ine ('.EditHere-'+$script:targetHash.Substring(0,12)+'-'+$value.id+'.'+$suffix)) { throw '逐文件恢复目录身份无效。' }
+            if ([IO.Path]::GetFileName($path) -ine ('.EditHere-'+$script:targetHash.Substring(0,12)+'-'+$value.id+'.'+$suffix)) { throw 'La identidad del directorio de recuperación archivo por archivo no es válida.' }
         }
         Assert-NoReparse $path ($value.schema -eq 1)
     }
-    if ([string]$value.integrationSnapshot -ine (Join-Path $script:transactionRoot 'integration.json')) { throw '系统快照路径无效。' }
-    if ([bool]$value.fixture -ne $script:isFixture -or [string]$value.registryRoot -ine $RegistryRoot) { throw '恢复记录的系统集成范围不匹配。' }
+    if ([string]$value.integrationSnapshot -ine (Join-Path $script:transactionRoot 'integration.json')) { throw 'La ruta de instantánea del sistema no es válida.' }
+    if ([bool]$value.fixture -ne $script:isFixture -or [string]$value.registryRoot -ine $RegistryRoot) { throw 'El rango de integración del sistema del registro de recuperación no coincide.' }
     if ($value.schema -eq 1 -and $value.PSObject.Properties['legacyFileRecovery']) {
         $seen=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
-        if (@($value.legacyFileRecovery).Count -gt 100002) { throw '旧版逐文件恢复记录超出限制。' }
+        if (@($value.legacyFileRecovery).Count -gt 100002) { throw 'La versión anterior de los registros de recuperación archivo por archivo superó el límite.' }
         foreach ($entry in @($value.legacyFileRecovery)) {
-            if (!$seen.Add([string]$entry.path)) { throw '旧版逐文件恢复记录含重复路径。' }
+            if (!$seen.Add([string]$entry.path)) { throw 'El registro de recuperación archivo por archivo antiguo contiene rutas duplicadas.' }
             foreach ($root in @($script:target,[string]$value.backup,[string]$value.displaced)) { Assert-ManagedPath $root ([string]$entry.path) }
-            foreach ($name in @('backupExists','targetExists','restored')) { if ($entry.$name -isnot [bool]) { throw '旧版逐文件恢复标记无效。' } }
-            if (($entry.backupExists -and [string]$entry.backupHash -notmatch '^[a-f0-9]{64}$') -or ($entry.targetExists -and [string]$entry.targetHash -notmatch '^[a-f0-9]{64}$')) { throw '旧版逐文件恢复摘要无效。' }
+            foreach ($name in @('backupExists','targetExists','restored')) { if ($entry.$name -isnot [bool]) { throw 'La versión anterior de la etiqueta de recuperación archivo por archivo no es válida.' } }
+            if (($entry.backupExists -and [string]$entry.backupHash -notmatch '^[a-f0-9]{64}$') -or ($entry.targetExists -and [string]$entry.targetHash -notmatch '^[a-f0-9]{64}$')) { throw 'La versión anterior del resumen de recuperación archivo por documento no es válida.' }
         }
     }
     if ($value.schema -eq 2) {
-        if ([string]$value.layout -ne 'files' -or !$value.PSObject.Properties['plan'] -or @($value.plan).Count -gt 100002 -or [int]$value.cursor -lt 0 -or [int]$value.cursor -gt @($value.plan).Count) { throw '逐文件恢复记录无效。' }
-        if ($value.PSObject.Properties['applyCursor'] -and ([int]$value.applyCursor -lt 0 -or [int]$value.applyCursor -gt @($value.plan).Count -or [string]$value.applyState -notin @('Prepared','OldFileMoveIntent','NewFileMoveIntent','Applying','Integrating'))) { throw '逐文件恢复记录的操作位置无效。' }
+        if ([string]$value.layout -ne 'files' -or !$value.PSObject.Properties['plan'] -or @($value.plan).Count -gt 100002 -or [int]$value.cursor -lt 0 -or [int]$value.cursor -gt @($value.plan).Count) { throw 'Los registros de recuperación de documento por documento no son válidos.' }
+        if ($value.PSObject.Properties['applyCursor'] -and ([int]$value.applyCursor -lt 0 -or [int]$value.applyCursor -gt @($value.plan).Count -or [string]$value.applyState -notin @('Prepared','OldFileMoveIntent','NewFileMoveIntent','Applying','Integrating'))) { throw 'La ubicación de operación del registro de recuperación de archivos no es válida.' }
         $seen=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
         $allowedDirectories=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
         foreach ($entry in @($value.plan)) {
             $relative=[string]$entry.path
-            if (!$seen.Add($relative)) { throw '逐文件恢复记录含重复路径。' }
+            if (!$seen.Add($relative)) { throw 'Los registros de recuperación de documentos por archivo contienen rutas duplicadas.' }
             foreach ($root in @($script:target,[string]$value.stage,[string]$value.backup,[string]$value.displaced)) { Assert-ManagedPath $root $relative }
             $directory=[IO.Path]::GetDirectoryName((Manifest-Path $script:target $relative))
             while ($directory -and (IsInside $directory $script:target)) {
@@ -607,21 +607,21 @@ function Validate-Journal($value) {
                 if ($directory -ieq $script:target) { break }
                 $directory=[IO.Path]::GetDirectoryName($directory)
             }
-            foreach ($name in @('oldExists','newExists','rolledBack')) { if ($entry.$name -isnot [bool]) { throw '逐文件恢复记录标记无效。' } }
+            foreach ($name in @('oldExists','newExists','rolledBack')) { if ($entry.$name -isnot [bool]) { throw 'La marca del registro de recuperación de documento por documento no es válida.' } }
             foreach ($name in @('actualOldHash','packagedOldHash','newHash')) {
                 $hash=[string]$entry.$name
-                if ($hash -and $hash -notmatch '^[a-f0-9]{64}$') { throw '逐文件恢复记录摘要无效。' }
+                if ($hash -and $hash -notmatch '^[a-f0-9]{64}$') { throw 'El resumen del registro de recuperación del documento no es válido.' }
             }
-            if (($entry.oldExists -and (!$entry.actualOldHash -or !$entry.packagedOldHash)) -or ($entry.newExists -and !$entry.newHash) -or (!$entry.oldExists -and $entry.actualOldHash) -or (!$entry.newExists -and $entry.newHash) -or ($value.operation -eq 'Uninstall' -and $entry.newExists)) { throw '逐文件恢复记录内容矛盾。' }
+            if (($entry.oldExists -and (!$entry.actualOldHash -or !$entry.packagedOldHash)) -or ($entry.newExists -and !$entry.newHash) -or (!$entry.oldExists -and $entry.actualOldHash) -or (!$entry.newExists -and $entry.newHash) -or ($value.operation -eq 'Uninstall' -and $entry.newExists)) { throw 'La recuperación documento por documento del contenido del registro es contradictoria.' }
         }
         $created=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
         foreach ($directory in @($value.createdDirectories)) {
             $path=FullPath ([string]$directory)
-            if (!$allowedDirectories.Contains($path) -or !$created.Add($path)) { throw '恢复记录的创建目录越界或重复。' }
+            if (!$allowedDirectories.Contains($path) -or !$created.Add($path)) { throw 'Restaura la creación de un registro para cruzar los límites o duplicados del directorio.' }
             Assert-NoReparse $path
-            if ([IO.File]::Exists($path)) { throw '恢复记录目录被文件占用。' }
+            if ([IO.File]::Exists($path)) { throw 'El directorio de registros de recuperación está ocupado por el archivo.' }
         }
-        if (@($value.plan).Count -gt 0 -and [string]$value.plan[-1].path -ine 'manifest.json') { throw '逐文件恢复记录未最后处理清单。' }
+        if (@($value.plan).Count -gt 0 -and [string]$value.plan[-1].path -ine 'manifest.json') { throw 'Los registros de recuperación de documentos por documento no se procesan definitivamente en la lista.' }
     }
 }
 function Rollback {
@@ -635,7 +635,7 @@ function Rollback {
         Restore-LegacyFiles
     } elseif ([IO.Directory]::Exists($j.backup)) {
         if ([IO.Directory]::Exists($script:target)) {
-            if ([IO.Directory]::Exists($j.displaced)) { throw "恢复保留目录已存在，请先人工检查：$($j.displaced)" }
+            if ([IO.Directory]::Exists($j.displaced)) { throw "El directorio reservado de recuperación ya existe, por favor compruebe manualmente:$($j.displaced)" }
             try { [IO.Directory]::Move($script:target,$j.displaced) }
             catch {
                 # A historical whole-directory transaction may now be retried
@@ -650,7 +650,7 @@ function Rollback {
         if (!$script:journal.PSObject.Properties['legacyFileRecovery']) { [IO.Directory]::Move($j.backup,$script:target) }
     } elseif (!$j.hadTarget -and $j.state -notin @('Prepared','OldMoveIntent')) {
         if ([IO.Directory]::Exists($script:target)) {
-            if ([IO.Directory]::Exists($j.displaced)) { throw '恢复保留目录已存在。' }
+            if ([IO.Directory]::Exists($j.displaced)) { throw 'El directorio reservado restaurado ya existe.' }
             try { [IO.Directory]::Move($script:target,$j.displaced) }
             catch {
                 if (![IO.Directory]::Exists($script:target) -or [IO.Directory]::Exists($j.displaced)) { throw }
@@ -658,7 +658,7 @@ function Rollback {
                 Restore-LegacyFiles
             }
         }
-    } elseif ($j.hadTarget -and ![IO.Directory]::Exists($script:target)) { throw "原安装和备份均不可用，请检查恢复记录：$script:journalPath" }
+    } elseif ($j.hadTarget -and ![IO.Directory]::Exists($script:target)) { throw "Instalación original y copia de seguridad no están disponibles, por favor verifique el registro de recuperación:$script:journalPath" }
     if (!$j.portable) {
         if ([IO.File]::Exists($j.integrationSnapshot)) { Integrate 'Restore' $j.integrationSnapshot }
         Shortcut-Restore @($j.shortcuts)
@@ -669,7 +669,7 @@ function Prepare-LegacyFileRecovery {
     $j=$script:journal
     $oldOwned=[Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
     foreach ($entry in @($j.oldManaged)) {
-        if ([string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$' -or !$oldOwned.Add([string]$entry.path)) { throw '旧版恢复所有权清单无效。' }
+        if ([string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$' -or !$oldOwned.Add([string]$entry.path)) { throw 'La antigua lista de propiedad de recuperación no es válida.' }
         Assert-ManagedPath $j.backup ([string]$entry.path)
     }
     $newOwned=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)
@@ -688,7 +688,7 @@ function Prepare-LegacyFileRecovery {
         $backup=Manifest-Path $j.backup $relative
         $oldExists=($oldOwned.Contains($relative) -and [IO.File]::Exists($backup))
         $targetExists=[IO.File]::Exists($target)
-        if ($targetExists -and !$newOwned.ContainsKey($relative)) { throw "旧版恢复位置出现了用户文件，未覆盖：$relative" }
+        if ($targetExists -and !$newOwned.ContainsKey($relative)) { throw "La ubicación de recuperación antigua aparece con archivos de usuario, no cubiertos:$relative" }
         $plan+=[pscustomobject]@{path=$relative; backupExists=$oldExists; backupHash=if($oldExists){Hash-File $backup}else{''}; targetExists=$targetExists; targetHash=if($targetExists){Hash-File $target}else{''}; restored=$false}
     }
     $j | Add-Member -NotePropertyName legacyFileRecovery -NotePropertyValue @($plan)
@@ -707,9 +707,9 @@ function Restore-LegacyFiles {
         # The persistent plan is also the intent record for these moves. On a
         # retry, backup absence + the original hash identifies a restored file.
         if ($entry.backupExists -and [IO.File]::Exists($backup)) {
-            if ((Hash-File $backup) -ne $entry.backupHash) { throw "旧版恢复备份发生变化：$relative" }
+            if ((Hash-File $backup) -ne $entry.backupHash) { throw "Los viejos cambios de copia de seguridad de recuperación:$relative" }
             if ([IO.File]::Exists($target)) {
-                if (!$entry.targetExists -or [IO.File]::Exists($displaced)) { throw "旧版恢复位置出现了新文件，未覆盖：$relative" }
+                if (!$entry.targetExists -or [IO.File]::Exists($displaced)) { throw "Aparece un nuevo archivo en la ubicación de recuperación anterior, no cubierto:$relative" }
                 Ensure-PrivateParent $displaced
                 [IO.File]::Move($target,$displaced)
             }
@@ -718,9 +718,9 @@ function Restore-LegacyFiles {
             [IO.File]::Move($backup,$target)
             Test-Point 'AfterOldFileMove'
         } elseif ($entry.backupExists) {
-            if (![IO.File]::Exists($target) -or (Hash-File $target) -ne $entry.backupHash) { throw "旧版原程序和备份均不可用：$relative" }
+            if (![IO.File]::Exists($target) -or (Hash-File $target) -ne $entry.backupHash) { throw "Los programas y copias de seguridad originales más antiguos no están disponibles:$relative" }
         } elseif ($entry.targetExists -and [IO.File]::Exists($target)) {
-            if ([IO.File]::Exists($displaced)) { throw "旧版恢复位置出现了新文件，未覆盖：$relative" }
+            if ([IO.File]::Exists($displaced)) { throw "Aparece un nuevo archivo en la ubicación de recuperación anterior, no cubierto:$relative" }
             Ensure-PrivateParent $displaced
             [IO.File]::Move($target,$displaced)
         }
@@ -746,7 +746,7 @@ function Cleanup-Backup {
     $oldOwned=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)
     foreach ($entry in @($j.oldManaged)) {
         [void](Manifest-Path $j.backup ([string]$entry.path))
-        if ([string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$' -or $oldOwned.ContainsKey([string]$entry.path)) { throw '旧程序文件回收清单无效。' }
+        if ([string]$entry.sha256 -notmatch '^[a-fA-F0-9]{64}$' -or $oldOwned.ContainsKey([string]$entry.path)) { throw 'La lista de recuperación de archivos de programa antigua no es válida.' }
         $oldOwned.Add([string]$entry.path,$entry)
     }
     $preserved=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)
@@ -780,44 +780,44 @@ function Validate-Launch {
     $info.RedirectStandardOutput=$true; $info.RedirectStandardError=$true
     $process=[Diagnostics.Process]::new(); $process.StartInfo=$info
     try {
-        if (!$process.Start()) { throw '安装后的命令行程序无法启动。' }
+        if (!$process.Start()) { throw 'No se puede iniciar el programa de línea de comandos instalado.' }
         $stdout=$process.StandardOutput.ReadToEndAsync()
         $stderr=$process.StandardError.ReadToEndAsync()
-        if (!$process.WaitForExit(15000)) { try { $process.Kill() } catch { }; throw '安装后的程序验证超时。' }
+        if (!$process.WaitForExit(15000)) { try { $process.Kill() } catch { }; throw 'El tiempo de espera de validación del programa de post-instalación.' }
         $out=$stdout.GetAwaiter().GetResult().Trim()
         $err=$stderr.GetAwaiter().GetResult().Trim()
-        if ($process.ExitCode -ne 0 -or $out -ne ('EditHere '+$Version)) { throw "安装后的程序验证失败（$($process.ExitCode)）：$out $err" }
+        if ($process.ExitCode -ne 0 -or $out -ne ('EditHere '+$Version)) { throw "Después de la instalación, la validación del programa falló ($($process.ExitCode)）：$out $err" }
         Log ('runtime verified: '+$out)
     } finally { $process.Dispose() }
 }
 
 try {
     $script:target=FullPath $InstallDirectory
-    if ($script:target -eq [IO.Path]::GetPathRoot($script:target).TrimEnd('\') -or $script:target.Contains(';') -or $script:target.StartsWith('\\')) { throw '安装目录不能是磁盘根目录、网络目录或包含分号。' }
+    if ($script:target -eq [IO.Path]::GetPathRoot($script:target).TrimEnd('\') -or $script:target.Contains(';') -or $script:target.StartsWith('\\')) { throw 'El directorio de instalación no puede ser un directorio raíz de disco, un directorio de red o un signo semático.' }
     Assert-NoReparse $script:target
-    if ([IO.File]::Exists($script:target)) { throw '安装目标是文件，不能用作目录。' }
+    if ([IO.File]::Exists($script:target)) { throw 'El destino de la instalación es el archivo y no se puede utilizar como directorio.' }
     if ($ScopeRoot -or $RegistryRoot -or $TestFailure -or $TestPauseSeconds -or $SkipLaunchValidation) {
         $ScopeRoot=FullPath $ScopeRoot
-        if (![IO.File]::Exists((Join-Path $ScopeRoot '.edithere-maintenance-fixture')) -or !(IsInside $script:target $ScopeRoot) -or $script:target -ieq $ScopeRoot -or $RegistryRoot -notmatch '^Software\\EditHere\\InstallerTests\\[A-Za-z0-9_-]{6,80}$') { throw '测试维护范围无效，未执行系统集成。' }
+        if (![IO.File]::Exists((Join-Path $ScopeRoot '.edithere-maintenance-fixture')) -or !(IsInside $script:target $ScopeRoot) -or $script:target -ieq $ScopeRoot -or $RegistryRoot -notmatch '^Software\\EditHere\\InstallerTests\\[A-Za-z0-9_-]{6,80}$') { throw 'El rango de mantenimiento de la prueba no es válido y no se realiza la integración del sistema.' }
         Assert-NoReparse $ScopeRoot
         $script:isFixture=$true
     }
     if (!$DataRoot) { $DataRoot=Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'EditHere\Installer' }
     $DataRoot=FullPath $DataRoot
-    if (IsInside $DataRoot $script:target) { throw '维护记录必须保存在安装目录之外。' }
-    if ($script:isFixture -and !(IsInside $DataRoot $ScopeRoot)) { throw '测试维护记录越过隔离目录。' }
+    if (IsInside $DataRoot $script:target) { throw 'Los registros de mantenimiento deben guardarse fuera del directorio de instalación.' }
+    if ($script:isFixture -and !(IsInside $DataRoot $ScopeRoot)) { throw 'El registro de mantenimiento de la prueba pasa por el directorio aislado.' }
     Assert-NoReparse $DataRoot $true
     $script:contextValidated=$true
     if ($Mode -eq 'FailHandoff') {
         Read-Handoff
-        if ($null -eq $script:handoff) { throw '缺少更新请求。' }
-        if (!$Message) { $Message='安装器准备失败，原安装未改变。' }
+        if ($null -eq $script:handoff) { throw 'Falta de solicitudes de actualización.' }
+        if (!$Message) { $Message='La preparación del instalador falló y la instalación original no cambió.' }
         Write-Result 'failed' $Message
         Cleanup-Handoff
         exit 1
     }
     $parent=[IO.Path]::GetDirectoryName($script:target)
-    if (![IO.Directory]::Exists($parent)) { throw '安装目录的父目录不存在。' }
+    if (![IO.Directory]::Exists($parent)) { throw 'El directorio principal del directorio de instalación no existe.' }
     $sha=[Security.Cryptography.SHA256]::Create()
     try { $script:targetHash=([BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes($script:target.ToUpperInvariant())))).Replace('-','').ToLowerInvariant() } finally { $sha.Dispose() }
     $script:transactionRoot=Join-Path $DataRoot ('Transactions\'+$script:targetHash)
@@ -828,8 +828,8 @@ try {
     Read-Handoff
     try { $script:lock=[IO.File]::Open((Join-Path $script:transactionRoot 'lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None) }
     catch [IO.IOException] {
-        Handoff-Status 'failed' '另一个安装或卸载正在处理这个目录，请等待它完成。'
-        [Console]::Error.WriteLine('另一个安装或卸载正在处理这个目录，请等待它完成。')
+        Handoff-Status 'failed' 'Otra instalación o desinstalación está trabajando en este directorio, por favor espere a que se complete.'
+        [Console]::Error.WriteLine('Otra instalación o desinstalación está trabajando en este directorio, por favor espere a que se complete.')
         Cleanup-Handoff
         exit 2
     }
@@ -839,8 +839,8 @@ try {
     if ($Portable -eq '0') {
         try { $script:integrationLock=[IO.File]::Open((Join-Path $DataRoot 'integration.lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None) }
         catch [IO.IOException] {
-            Handoff-Status 'failed' '另一个 EditHere 安装或卸载正在修改当前用户的系统设置。'
-            [Console]::Error.WriteLine('另一个 EditHere 安装或卸载正在修改当前用户的系统设置。')
+            Handoff-Status 'failed' 'Otro EditHere instala o desinstala la configuración del sistema que está modificando al usuario actual.'
+            [Console]::Error.WriteLine('Otro EditHere instala o desinstala la configuración del sistema que está modificando al usuario actual.')
             Cleanup-Handoff
             exit 2
         }
@@ -855,20 +855,20 @@ try {
                 if (![IO.File]::Exists($otherPath)) { continue }
                 Assert-NoReparse $otherPath
                 $other=Read-Json $otherPath
-                if ($other.schema -notin @(1,2) -or [bool]$other.fixture -ne $script:isFixture) { throw "其他维护记录身份无效，请先检查：$otherPath" }
+                if ($other.schema -notin @(1,2) -or [bool]$other.fixture -ne $script:isFixture) { throw "Otros registros de mantenimiento no son válidos, por favor verifique primero:$otherPath" }
                 if (!$other.portable -and $other.state -notin @('Committed','RolledBack') -and [string]$other.registryRoot -ieq $RegistryRoot) {
-                    throw "另一个安装目录有尚未恢复的维护事务，请先在该目录重试或恢复：$($other.target)（记录：$otherPath）"
+                    throw "Otro directorio de instalación tiene transacciones de mantenimiento que aún no se han restaurado, por favor intente o restablezca en ese directorio primero:$($other.target)（Grabado:$otherPath）"
                 }
             }
         }
     }
     if ($script:isFixture) {
         $shellRoot=Join-Path $ScopeRoot 'Shell'
-        $script:shortcutPaths=@((Join-Path $shellRoot 'Programs\EditHere\EditHere.lnk'),(Join-Path $shellRoot 'Programs\EditHere\卸载 EditHere.lnk'),(Join-Path $shellRoot 'Desktop\EditHere.lnk'))
+        $script:shortcutPaths=@((Join-Path $shellRoot 'Programs\EditHere\EditHere.lnk'),(Join-Path $shellRoot 'Programs\EditHere\Desinstalar EditHere.lnc'),(Join-Path $shellRoot 'Desktop\EditHere.lnk'))
     } else {
         $programs=[Environment]::GetFolderPath('Programs')
         $desktopPath=[Environment]::GetFolderPath('DesktopDirectory')
-        $script:shortcutPaths=@((Join-Path $programs 'EditHere\EditHere.lnk'),(Join-Path $programs 'EditHere\卸载 EditHere.lnk'),(Join-Path $desktopPath 'EditHere.lnk'))
+        $script:shortcutPaths=@((Join-Path $programs 'EditHere\EditHere.lnk'),(Join-Path $programs 'EditHere\Desinstalar EditHere.lnc'),(Join-Path $desktopPath 'EditHere.lnk'))
     }
     if ([IO.File]::Exists($script:journalPath)) {
         $script:journal=Read-Json $script:journalPath
@@ -883,13 +883,13 @@ try {
         }
         elseif ($script:journal.state -ne 'RolledBack') {
             $script:recoveryIncomplete=$true
-            if ($HandoffId) { throw "上次维护需要独立恢复；本次更新尚未确认，未改变安装目录。请重新运行安装包处理该目录：$script:target" }
+            if ($HandoffId) { throw "El último mantenimiento requirió recuperación independiente; esta actualización no ha sido confirmada y el directorio de instalación no ha sido cambiado. Por favor, vuelva a ejecutar el paquete de instalación para procesar el directorio:$script:target" }
             Integrate 'Close'
             Rollback
             $script:recoveryIncomplete=$false
         }
         if ($Mode -eq 'Recover') {
-            Write-Result 'recovered' '维护恢复完成。' ([IO.File]::Exists((Join-Path $script:target 'EditHere.exe')))
+            Write-Result 'recovered' 'El mantenimiento se ha completado.' ([IO.File]::Exists((Join-Path $script:target 'EditHere.exe')))
             exit 0
         }
         if ($script:journal.cleanupPending) { Log ('preceding backup retained without blocking maintenance: '+$script:journal.backup) }
@@ -897,22 +897,22 @@ try {
         # the only record needed to identify a retained recovery directory.
         Atomic-Json (Join-Path $script:transactionRoot ('history-'+$script:journal.id+'.json')) $script:journal
         $script:journal=$null
-    } elseif ($Mode -eq 'Recover') { Write-Result 'recovered' '没有需要恢复的维护事务。'; exit 0 }
+    } elseif ($Mode -eq 'Recover') { Write-Result 'recovered' 'No hay mantenimiento que necesite ser restaurado.'; exit 0 }
     $hadTarget=[IO.Directory]::Exists($script:target)
     $oldOwned=[Collections.Generic.Dictionary[string,object]]::new([StringComparer]::OrdinalIgnoreCase)
     if ($hadTarget -and [IO.File]::Exists((Join-Path $script:target 'manifest.json'))) { $oldOwned=Read-Manifest $script:target $false }
-    elseif ($hadTarget -and [IO.File]::Exists((Join-Path $script:target 'EditHere.exe'))) { throw '现有程序缺少有效文件清单，不能安全更新或卸载。' }
-    if ($Mode -eq 'Install' -and $Portable -eq '1' -and (!$hadTarget -or !$oldOwned.Count -or ![IO.File]::Exists((Join-Path $script:target 'EditHere.exe')))) { throw '便携更新必须使用现有程序及有效文件清单所在的目录。' }
-    if ($Mode -eq 'Uninstall' -and (!$hadTarget -or !$oldOwned.Count)) { throw '未找到可安全卸载的程序清单。' }
+    elseif ($hadTarget -and [IO.File]::Exists((Join-Path $script:target 'EditHere.exe'))) { throw 'Los programas existentes carecen de una lista de archivos válidos y no se pueden actualizar o desinstalar de forma segura.' }
+    if ($Mode -eq 'Install' -and $Portable -eq '1' -and (!$hadTarget -or !$oldOwned.Count -or ![IO.File]::Exists((Join-Path $script:target 'EditHere.exe')))) { throw 'Las actualizaciones portátiles deben utilizar el directorio donde se encuentran el programa existente y la lista de archivos válidos.' }
+    if ($Mode -eq 'Uninstall' -and (!$hadTarget -or !$oldOwned.Count)) { throw 'No se encontró una lista de procedimientos para la desinstalación segura.' }
     $newOwned=$null
     $id=[guid]::NewGuid().ToString('N')
     if ($Mode -eq 'Install') {
-        if ($Version -notmatch '^\d+\.\d+\.\d+$') { throw '安装版本无效。' }
+        if ($Version -notmatch '^\d+\.\d+\.\d+$') { throw 'La versión de instalación no es válida.' }
         $StageDirectory=FullPath $StageDirectory
-        if ($script:isFixture -and !(IsInside $StageDirectory $ScopeRoot)) { throw '测试载荷越过隔离目录。' }
+        if ($script:isFixture -and !(IsInside $StageDirectory $ScopeRoot)) { throw 'La carga de prueba pasa por el directorio de aislamiento.' }
         Assert-Stage $StageDirectory
         $newOwned=Read-Manifest $StageDirectory $true
-        if ($Portable -eq '0' -and ![IO.File]::Exists((Join-Path $StageDirectory 'Uninstall.exe'))) { throw '普通安装缺少卸载程序。' }
+        if ($Portable -eq '0' -and ![IO.File]::Exists((Join-Path $StageDirectory 'Uninstall.exe'))) { throw 'La instalación normal carece de un desinstalador.' }
     } else {
         $StageDirectory=Join-Path $parent ('.EditHere-'+$script:targetHash.Substring(0,12)+'-'+$id+'.remaining')
     }
@@ -948,19 +948,19 @@ try {
         foreach ($entry in @($script:journal.plan)) {
             if ($entry.newExists) {
                 $file=Manifest-Path $script:target ([string]$entry.path)
-                if (![IO.File]::Exists($file) -or (Hash-File $file) -ine [string]$entry.newHash) { throw '最终安装文件校验失败。' }
+                if (![IO.File]::Exists($file) -or (Hash-File $file) -ine [string]$entry.newHash) { throw 'La instalación final de la verificación del archivo falló.' }
             }
         }
     }
     if ($Mode -eq 'Install') { Validate-Launch }
     Save-Journal 'Committed'
     $script:currentCommitted=$true
-    Write-Result 'committed' $(if($Mode -eq 'Uninstall'){'卸载已提交，正在清理旧程序备份。'}else{'安装已提交，正在清理旧程序备份。'})
+    Write-Result 'committed' $(if($Mode -eq 'Uninstall'){'Desinstalación confirmada. Eliminando la copia de seguridad anterior.'}else{'Instalación confirmada. Eliminando la copia de seguridad anterior.'})
     Test-Point 'AfterCommit'
     Cleanup-Backup
     if ($Mode -eq 'Uninstall') { Delete-CreatedTargetDirectories }
-    $message=if($Mode -eq 'Uninstall'){'卸载完成，用户文件已保留。'}else{'安装完成。'}
-    if ($script:journal.cleanupPending) { $message+=' 旧程序备份尚有文件待清理，可解除占用后重试恢复清理。' }
+    $message=if($Mode -eq 'Uninstall'){'Desinstalación completada. Se han conservado los archivos del usuario.'}else{'Instalación completada.'}
+    if ($script:journal.cleanupPending) { $message+=' Las copias de seguridad de los programas antiguos siguen siendo archivos que deben limpiarse y se pueden volver a tratar para restaurar la limpieza después de levantar la ocupación.' }
     Write-Result 'committed' $message
     Cleanup-Handoff
     exit 0
@@ -975,18 +975,18 @@ try {
         $script:journal.cleanupPending=$true
         try {
             Save-Journal 'Committed'
-            Write-Result 'committed' ('维护已完成，收尾待重试：'+$reason)
-        } catch { [Console]::Error.WriteLine('维护已经提交，但记录收尾失败：'+$_.Exception.Message) }
+            Write-Result 'committed' ('El mantenimiento se ha completado y la prueba final está pendiente:'+$reason)
+        } catch { [Console]::Error.WriteLine('El mantenimiento ha sido presentado, pero el registro ha fallado:'+$_.Exception.Message) }
         Cleanup-Handoff
         exit 0
     }
     try {
         if ($script:rollbackAllowed -and $null -ne $script:journal -and $script:journal.state -notin @('Committed','RolledBack')) {
             try { Rollback; $restored=[IO.File]::Exists((Join-Path $script:target 'EditHere.exe')) }
-            catch { $script:recoveryIncomplete=$true; $reason+=' 恢复未完成：'+$_.Exception.Message; Save-Journal 'RollbackFailed' }
+            catch { $script:recoveryIncomplete=$true; $reason+=' La recuperación no es completa:'+$_.Exception.Message; Save-Journal 'RollbackFailed' }
         } elseif (!$script:recoveryIncomplete -and $script:target) { $restored=[IO.File]::Exists((Join-Path $script:target 'EditHere.exe')) }
         if ($script:contextValidated) { Write-Result $(if($cancelled){'cancelled'}else{'failed'}) $reason $restored }
-    } catch { [Console]::Error.WriteLine('无法写入安装结果：'+$_.Exception.Message) }
+    } catch { [Console]::Error.WriteLine('No se puede escribir el resultado de la instalación:'+$_.Exception.Message) }
     [Console]::Error.WriteLine($reason)
     Cleanup-Handoff
     if ($script:recoveryIncomplete -and !$HandoffId) { exit 4 }
