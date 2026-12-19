@@ -232,7 +232,7 @@ export const defaultTrayActions = (t: Translate): TrayActionDefinitionItem[] => 
 ];
 
 export const initialPreferences = (t: Translate): GeneralPreferences => ({
-  language: 'system',
+  language: 'es_ES',
   ocrLanguage: 'system',
   captureOnStartup: true,
   launchAtLogin: false,

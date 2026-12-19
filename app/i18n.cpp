@@ -21,11 +21,11 @@ QString systemLocale() {
             // other Chinese locale is written in simplified characters.
             return locale.script() == QLocale::TraditionalHanScript ? "zh_TW" : "zh_CN";
         }
+        if (locale.language() == QLocale::Spanish)
+            return "es_ES";
         if (id.startsWith("en"))
             return "en";
     }
-    // English is the only fully translated alternative, so it is the safer guess
-    // for a system language the interface does not speak.
     return "en";
 }
 
@@ -50,6 +50,8 @@ QString languageDisplayName(LanguageMode mode) {
         return QString::fromUtf8("繁體中文");
     case LanguageMode::English:
         return QString::fromUtf8("English");
+    case LanguageMode::Spanish:
+        return QString::fromUtf8("Español (España)");
     case LanguageMode::System:
         break;
     }
@@ -63,6 +65,8 @@ QString resolveLanguage(LanguageMode mode) {
         return "zh_TW";
     case LanguageMode::English:
         return "en";
+    case LanguageMode::Spanish:
+        return "es_ES";
     case LanguageMode::System:
         break;
     }
@@ -106,7 +110,9 @@ bool installLanguage(LanguageMode mode) {
     if (qt->load("qtbase_" + installedLocale + ".qm", qtTranslations) ||
         qt->load("qtbase_" + installedLocale, qtTranslations) ||
         qt->load("qt_" + installedLocale + ".qm", qtTranslations) ||
-        qt->load("qt_" + installedLocale, qtTranslations)) {
+        qt->load("qt_" + installedLocale, qtTranslations) ||
+        (installedLocale == "es_ES" && (qt->load("qtbase_es.qm", qtTranslations) ||
+                                        qt->load("qt_es.qm", qtTranslations)))) {
         QCoreApplication::installTranslator(qt);
         qtTranslator = qt;
     } else {

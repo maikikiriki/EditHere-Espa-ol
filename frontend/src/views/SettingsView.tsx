@@ -365,7 +365,7 @@ export default function SettingsView({
                   </DropdownMenu.Trigger>
                   <DropdownMenu.Portal>
                     <DropdownMenu.Content className="dropdown-menu" align="end" sideOffset={6}>
-                      {(['system', 'zh_CN', 'zh_TW', 'en'] as LanguageCode[]).map((code) => (
+                      {(['system', 'zh_CN', 'zh_TW', 'en', 'es_ES'] as LanguageCode[]).map((code) => (
                         <DropdownMenu.Item
                           key={code}
                           className="dropdown-item"

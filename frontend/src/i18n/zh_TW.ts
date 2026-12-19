@@ -294,6 +294,7 @@ const messages = {
   "settings.downloadingInstallerTooltip": "正在下載安裝程式… {percent}%",
   "settings.embedImage": "內嵌原始圖片",
   "settings.embedTheOriginalImageWhenCopyingJson": "複製 JSON 文字時內嵌原始圖片",
+  "settings.spanish": "Español (España)",
   "settings.english": "English",
   "settings.exportDiagnosticLogs": "匯出診斷記錄檔…",
   "settings.exportDiagnosticLogsInTheDesktopApp": "請在桌面版匯出診斷記錄",

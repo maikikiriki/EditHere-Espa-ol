@@ -1240,6 +1240,11 @@
         <translation>Could not find the running EditHere program</translation>
     </message>
     <message>
+        <location filename="../projectfiles.cpp" line="31"/>
+        <source>EditHere 项目</source>
+        <translation>EditHere project</translation>
+    </message>
+    <message>
         <location filename="../projectfiles.cpp" line="38"/>
         <source>无法为当前用户注册项目打开方式</source>
         <translation>Could not register the project file association for the current user</translation>

@@ -175,6 +175,7 @@ find_package(Qt6 QUIET COMPONENTS LinguistTools)
 if(Qt6LinguistTools_FOUND)
   qt_add_translations(EditHere TS_FILES
     app/translations/edithere_en.ts
+    app/translations/edithere_es_ES.ts
     app/translations/edithere_zh_TW.ts)
 else()
   message(STATUS "Qt Linguist tools not found; embedding the prebuilt translations.")
@@ -183,6 +184,7 @@ else()
     BASE "${CMAKE_CURRENT_SOURCE_DIR}/app/translations/built"
     FILES
       app/translations/built/edithere_en.qm
+      app/translations/built/edithere_es_ES.qm
       app/translations/built/edithere_zh_TW.qm)
 endif()
 if(WIN32)
@@ -271,7 +273,8 @@ set_target_properties(video_ui_tests PROPERTIES WIN32_EXECUTABLE FALSE MACOSX_BU
 qt_add_resources(video_ui_tests video_ui_test_translations
   PREFIX "/i18n"
   BASE "${CMAKE_CURRENT_SOURCE_DIR}/app/translations/built"
-  FILES app/translations/built/edithere_en.qm)
+  FILES app/translations/built/edithere_en.qm
+        app/translations/built/edithere_es_ES.qm)
 add_test(NAME video-ui COMMAND video_ui_tests -platform offscreen)
 set_tests_properties(video-ui PROPERTIES TIMEOUT 120)
 find_program(Node_EXECUTABLE NAMES node)
@@ -387,6 +390,7 @@ qt_add_resources(settings_tests settings_test_translations
   BASE "${CMAKE_CURRENT_SOURCE_DIR}/app/translations/built"
   FILES
     app/translations/built/edithere_en.qm
+    app/translations/built/edithere_es_ES.qm
     app/translations/built/edithere_zh_TW.qm)
 add_test(NAME settings COMMAND settings_tests -platform offscreen)
 qt_add_executable(diagnostics_tests tests/diagnostics_test.cpp)
@@ -402,6 +406,7 @@ qt_add_resources(i18n_tests i18n_test_translations
   BASE "${CMAKE_CURRENT_SOURCE_DIR}/app/translations/built"
   FILES
     app/translations/built/edithere_en.qm
+    app/translations/built/edithere_es_ES.qm
     app/translations/built/edithere_zh_TW.qm)
 add_test(NAME i18n COMMAND i18n_tests -platform offscreen)
 qt_add_executable(guide_tests tests/guide_test.cpp)
@@ -473,7 +478,8 @@ if(EDITHERE_README_RECORDER)
   qt_add_resources(readme_recorder readme_recorder_translations
     PREFIX "/i18n"
     BASE "${CMAKE_CURRENT_SOURCE_DIR}/app/translations/built"
-    FILES app/translations/built/edithere_en.qm)
+    FILES app/translations/built/edithere_en.qm
+          app/translations/built/edithere_es_ES.qm)
 endif()
 qt_add_executable(icon_gallery tests/icon_gallery.cpp)
 target_link_libraries(icon_gallery PRIVATE h2d_ui)

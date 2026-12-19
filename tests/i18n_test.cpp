@@ -53,7 +53,7 @@ class I18nTests : public QObject {
         // System follows the UI language: traditional-script locales use Traditional
         // Chinese, other Chinese locales Simplified Chinese, and the rest English.
         const auto system = resolveLanguage(LanguageMode::System);
-        QVERIFY2(system == "zh_CN" || system == "zh_TW" || system == "en", qPrintable(system));
+        QVERIFY2(system == "zh_CN" || system == "zh_TW" || system == "en" || system == "es_ES", qPrintable(system));
         QCOMPARE(languageDisplayName(LanguageMode::SimplifiedChinese), QString::fromUtf8("简体中文"));
         QCOMPARE(languageDisplayName(LanguageMode::TraditionalChinese), QString::fromUtf8("繁體中文"));
         QCOMPARE(languageDisplayName(LanguageMode::English), QString("English"));
@@ -131,6 +131,12 @@ class I18nTests : public QObject {
         QVERIFY(installLanguage(LanguageMode::SimplifiedChinese));
         QTest::qWait(1);
         QCOMPARE(dialog.windowTitle(), QString::fromUtf8("EditHere 设置"));
+    }
+    void spanishSwitch() {
+        QVERIFY(installLanguage(LanguageMode::Spanish));
+        QCOMPARE(currentLanguage(), QString("es_ES"));
+        QCOMPARE(languageDisplayName(LanguageMode::System), QString::fromUtf8("Seguir al sistema"));
+        QVERIFY(installLanguage(LanguageMode::SimplifiedChinese));
     }
     void traditionalChinesePreferencePersists() {
         QTemporaryDir directory;

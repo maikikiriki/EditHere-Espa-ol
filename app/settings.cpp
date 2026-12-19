@@ -40,6 +40,8 @@ QString languageName(LanguageMode mode) {
         return "zh_CN";
     case LanguageMode::TraditionalChinese:
         return "zh_TW";
+    case LanguageMode::Spanish:
+        return "es_ES";
     case LanguageMode::English:
         return "en";
     case LanguageMode::System:
@@ -54,6 +56,8 @@ bool parseLanguage(const QString &name, LanguageMode *mode) {
         *mode = LanguageMode::SimplifiedChinese;
     else if (name == "zh_TW")
         *mode = LanguageMode::TraditionalChinese;
+    else if (name == "es_ES")
+        *mode = LanguageMode::Spanish;
     else if (name == "en")
         *mode = LanguageMode::English;
     else

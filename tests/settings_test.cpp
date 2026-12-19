@@ -84,6 +84,20 @@ class SettingsTests : public QObject {
         widget.grab().save(QDir(folder).filePath(name));
     }
   private slots:
+    void spanishDefaultAndPersistence() {
+        QTemporaryDir directory;
+        QVERIFY(directory.isValid());
+        const auto path = directory.filePath("settings.ini");
+        auto settings = loadSettings(path);
+        QCOMPARE(settings.language, LanguageMode::Spanish);
+        QString error;
+        for (auto mode : {LanguageMode::System, LanguageMode::English, LanguageMode::Spanish}) {
+            settings.language = mode;
+            QVERIFY2(saveSettings(settings, &error, path), qPrintable(error));
+            QCOMPARE(loadSettings(path).language, mode);
+            QCOMPARE(loadSettings(path).ocrLanguage, OcrLanguageMode::System);
+        }
+    }
     void skillFilterPreferencePersists() {
         QTemporaryDir directory;
         QVERIFY(directory.isValid());

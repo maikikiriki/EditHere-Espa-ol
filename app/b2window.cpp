@@ -79,6 +79,7 @@ ThemeMode stringToThemeMode(const QString &value) {
 
 QString languageModeToString(LanguageMode lang) {
     switch (lang) {
+    case LanguageMode::Spanish: return "es_ES";
     case LanguageMode::English: return "en";
     case LanguageMode::TraditionalChinese: return "zh_TW";
     case LanguageMode::SimplifiedChinese: return "zh_CN";
@@ -88,6 +89,7 @@ QString languageModeToString(LanguageMode lang) {
 }
 
 LanguageMode stringToLanguageMode(const QString &value, LanguageMode fallback) {
+    if (value == "es_ES") return LanguageMode::Spanish;
     if (value == "en" || value == "English") return LanguageMode::English;
     if (value == "zh_TW" || value == QString::fromUtf8("繁體中文")) return LanguageMode::TraditionalChinese;
     if (value == "zh_CN" || value == QString::fromUtf8("简体中文")) return LanguageMode::SimplifiedChinese;
