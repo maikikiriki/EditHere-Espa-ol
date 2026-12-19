@@ -187,7 +187,7 @@ input[type="checkbox"],input[type="range"] { accent-color:var(--blue); }
 .frame-row { display:flex;align-items:center;gap:9px;margin-top:8px; }
 .frame-row>span { color:var(--muted);font-size:9px;white-space:nowrap; }
 #frame-list { display:flex;gap:5px;flex:1;min-width:0;overflow:auto;scrollbar-width:thin; }
-#frame-list:empty:after { content:'暂无批注帧';color:var(--muted);font-size:9px;padding:5px 0; }
+#frame-list:empty:after { content:'Sin fotogramas anotados';color:var(--muted);font-size:9px;padding:5px 0; }
 #frame-list button { border:1px solid var(--line);padding:5px 7px;border-radius:5px;font:9px var(--mono);white-space:nowrap; }
 #frame-list button.active { background:var(--pale);color:var(--blue);border-color:var(--blue); }
 #relink { font-size:9px;padding:5px; }
@@ -942,15 +942,15 @@ SOFTWARE.
   <div class="view-controls surface" role="toolbar" aria-label="Vista y zoom del lienzo"><button id="toggle-annotations" class="icon-button" aria-label="Ocultar anotaciones" aria-pressed="true" title="Ocultar anotaciones y flechas de desplazamiento"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button><span class="separator"></span><button id="zoom-out" class="icon-button" aria-label="Alejar"><svg class="icon" aria-hidden="true"><use href="#i-zoom-out"/></svg></button><button id="fit" title="Ajustar al lienzo (Ctrl / ⌘ + 0)">100%</button><button id="zoom-in" class="icon-button" aria-label="Acercar"><svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg></button><button id="fit-icon" class="icon-button" aria-label="Ajustar al lienzo" title="Ajustar al lienzo"><svg class="icon" aria-hidden="true"><use href="#i-fit"/></svg></button></div>
   <div class="header-actions surface">
     <button id="open" class="button" aria-label="Abrir imagen, vídeo o proyecto" title="Abrir imagen, vídeo o proyecto (Ctrl / ⌘ + O)"><svg class="icon" aria-hidden="true"><use href="#i-open"/></svg><span>Abrir</span></button>
-    <div class="save-control"><button id="save-json" class="button icon-button" title="Guardar JSON archivo (Ctrl / ⌘ + S)" aria-label="Guardar JSON archivo" disabled><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button><button id="copy-content-options-toggle" class="copy-options-toggle" title="Seleccione si desea traer la información original de la imagen" aria-label="Copiar JSON Opciones de mapa original de contenido" aria-haspopup="menu" aria-expanded="false" aria-controls="copy-content-options" hidden>⋮</button><div id="copy-content-options" class="copy-options surface" role="menu" aria-label="Copiar JSON Opciones de mapa original de contenido" hidden><button role="menuitemradio" data-copy-image="none" aria-checked="true">No lleve información de imagen original</button><button role="menuitemradio" data-copy-image="embedded" aria-checked="false">Llame información de imagen original</button></div><button id="save-options-toggle" class="save-options-toggle" title="Elegir acción" aria-label="Elegir acción" aria-haspopup="menu" aria-expanded="false" aria-controls="save-options"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button><div id="save-options" class="save-options surface" role="menu" aria-label="JSON Operación con el proyecto" hidden><button role="menuitemradio" aria-checked="true" data-save-mode="file"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><strong>Copiar JSON e imagen</strong><small>Descargue el paquete de comentarios cuando el portapapeles de archivo no esté disponible</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button role="menuitemradio" aria-checked="false" data-save-mode="content"><svg class="icon" aria-hidden="true"><use href="#i-json-copy-text"/></svg><span><strong>Copiar JSON contenido</strong><small>Por defecto, no lleve la información de la imagen original</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button role="menuitemradio" aria-checked="false" data-save-mode="project"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg><span><strong>Guardar proyecto</strong><small>Retenga el material y el diseño y continúe editando la próxima vez</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button id="save-settings" role="menuitemradio" aria-checked="false" data-save-mode="view"><svg class="icon" aria-hidden="true"><use href="#i-json"/></svg><span><strong>Vista JSON archivo</strong><small>Ver el contenido, el volumen y las opciones de imagen original</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><p>Recuerde la elección en este navegador</p></div></div>
+    <div class="save-control"><button id="save-json" class="button icon-button" title="Guardar JSON archivo (Ctrl / ⌘ + S)" aria-label="Guardar JSON archivo" disabled><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button><button id="copy-content-options-toggle" class="copy-options-toggle" title="Seleccione si desea traer la información original de la imagen" aria-label="Copiar JSON Opciones de mapa original de contenido" aria-haspopup="menu" aria-expanded="false" aria-controls="copy-content-options" hidden>⋮</button><div id="copy-content-options" class="copy-options surface" role="menu" aria-label="Copiar JSON Opciones de mapa original de contenido" hidden><button role="menuitemradio" data-copy-image="none" aria-checked="true">No lleve información de imagen original</button><button role="menuitemradio" data-copy-image="embedded" aria-checked="false">Llame información de imagen original</button></div><button id="save-options-toggle" class="save-options-toggle" title="Elegir acción" aria-label="Elegir acción" aria-haspopup="menu" aria-expanded="false" aria-controls="save-options"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button><div id="save-options" class="save-options surface" role="menu" aria-label="JSON Operación con el proyecto" hidden><button role="menuitemradio" aria-checked="true" data-save-mode="file"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><strong>Copiar JSON e imagen</strong><small>Descargue el paquete de comentarios cuando el portapapeles de archivo no esté disponible</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button role="menuitemradio" aria-checked="false" data-save-mode="content"><svg class="icon" aria-hidden="true"><use href="#i-json-copy-text"/></svg><span><strong>Copiar JSON contenido</strong><small>Por defecto, no lleve la información de la imagen original</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button role="menuitemradio" aria-checked="false" data-save-mode="project"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg><span><strong>Guardar proyecto</strong><small>Retenga el material y el diseño y continúe editando la próxima vez</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><button id="save-settings" role="menuitemradio" aria-checked="false" data-save-mode="view"><svg class="icon" aria-hidden="true"><use href="#i-json"/></svg><span><strong>Ver JSON archivo</strong><small>Ver el contenido, el volumen y las opciones de imagen original</small></span><span class="save-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></button><p>Recuerde la elección en este navegador</p></div></div>
     <span class="separator"></span>
-    <button id="export" class="button primary" aria-label="Exportación de comentarios estructurados" title="Exportación de comentarios estructurados (Ctrl / ⌘ + E)" disabled><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Exportar comentarios</span></button>
+    <button id="export" class="button primary" aria-label="Exportación de comentarios estructurados" title="Exportación de comentarios estructurados (Ctrl / ⌘ + E)" disabled><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Exportar</span></button>
     <button id="inspect-toggle" class="button icon-button" aria-label="Mostrar el panel de opiniones modificadas" aria-expanded="false" title="Modificaciones al Panel de Opinión"><svg class="icon" aria-hidden="true"><use href="#i-notes"/></svg><span id="inspect-count" class="inspect-count" hidden>0</span></button>
   </div>
 </header>
 <main class="app">
   <section id="empty" class="empty">
-    <div class="empty-heading"><span class="eyebrow"><span></span>EditHere · Trabajo visual</span><h1>Vamos AI Entendido.，<br>¿Cómo quieres cambiar?</h1><p class="intro">Círculo los detalles, mover los componentes y aclarar la idea en la imagen.</p></div>
+    <div class="empty-heading"><span class="eyebrow"><span></span>EditHere · Trabajo visual</span><h1>Vamos AI Interpretar，<br>¿Cómo quieres cambiar?</h1><p class="intro">Círculo los detalles, mover los componentes y aclarar la idea en la imagen.</p></div>
     <button id="drop-card" class="drop-card"><span class="drop-symbol"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg><span>＋</span></span><strong>Ponga en la imagen y comience a expresar.</strong><span>Arrastre a varias páginas para formar automáticamente diagramas de grupo, también puede arrastrar al vídeo</span><small>PNG · JPG · WebP · MP4 · WebM</small></button>
     <button id="demo" class="demo quiet">Abra el lienzo de ejemplo <span>↗</span></button>
     <div class="features"><span><svg class="icon" aria-hidden="true"><use href="#i-point"/></svg>Notación precisa</span><span><svg class="icon" aria-hidden="true"><use href="#i-notes"/></svg>Notación de imagen de grupo</span><span><svg class="icon" aria-hidden="true"><use href="#i-explode"/></svg>Diseño gratuito</span><span><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Tiempo de vídeo.</span></div>
@@ -965,7 +965,7 @@ SOFTWARE.
       </div>
       <div class="media-bar"><div class="media-info"><span class="media-dot"></span><strong id="media-name"></strong><span id="media-meta"></span></div></div>
       <section id="set-bar" class="set-bar surface" aria-label="Categoría: Páginas de mapa de grupo" hidden>
-        <div class="set-head"><strong id="set-name">Categoría: Gráficos</strong><span id="set-meta"></span></div>
+        <div class="set-head"><strong id="set-name">Conjunto de imágenes</strong><span id="set-meta"></span></div>
         <div id="page-list" class="page-list" role="group" aria-label="Categoría: Páginas de mapa de grupo"></div>
         <div class="set-actions">
           <button id="page-prev" class="icon-button" title="Página anterior ([)" aria-label="Página anterior">‹</button>
@@ -976,14 +976,14 @@ SOFTWARE.
         </div>
       </section>
       <div class="tools surface" role="toolbar" aria-label="Herramientas editoriales">
-        <div class="tool-group"><button data-mode="select" title="Seleccionar / Arrastre los componentes (V)" aria-label="Seleccionar"><svg class="icon" aria-hidden="true"><use href="#i-select"/></svg><span>Seleccionar</span></button><button data-mode="pan" title="Lona mosquito (H / Arrastre de espacio)" aria-label="Cambio"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><span>Cambio</span></button></div><i></i>
-        <div class="tool-group"><button data-mode="smart" title="Selección de bloque inteligente (B)" aria-label="Inteligente"><svg class="icon" aria-hidden="true"><use href="#i-smart"/></svg><span>Inteligente</span></button><button data-mode="point" title="Punto de nota (P)" aria-label="Punto"><svg class="icon" aria-hidden="true"><use href="#i-point"/></svg><span>Punto</span></button><button data-mode="rect" title="Anotaciones de caja (R)" aria-label="Caja"><svg class="icon" aria-hidden="true"><use href="#i-rect"/></svg><span>Caja</span></button></div><i></i>
-        <div class="tool-group"><button id="explode" class="explode" title="Gire en un componente móvil y haga clic para cerrar de nuevo" aria-label="Vista despiezada" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-explode"/></svg><span>Vista despiezada</span></button><button data-mode="cut" hidden title="Enmarquen manualmente los componentes (C)" aria-label="Componentes de la caja"><svg class="icon" aria-hidden="true"><use href="#i-crop"/></svg><span>Componentes de la caja</span></button><button id="crop-canvas" data-mode="crop" hidden title="Lona cortada" aria-label="Lona cortada"><svg class="icon" aria-hidden="true"><use href="#i-crop"/></svg><span>Cortar</span></button></div><i></i>
+        <div class="tool-group"><button data-mode="select" title="Seleccionar / Arrastre los componentes (V)" aria-label="Seleccionar"><svg class="icon" aria-hidden="true"><use href="#i-select"/></svg><span>Seleccionar</span></button><button data-mode="pan" title="Lona mosquito (H / Arrastre de espacio)" aria-label="Desplazar"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg><span>Desplazar</span></button></div><i></i>
+        <div class="tool-group"><button data-mode="smart" title="Selección de bloque inteligente (B)" aria-label="Inteligente"><svg class="icon" aria-hidden="true"><use href="#i-smart"/></svg><span>Inteligente</span></button><button data-mode="point" title="Anotación de punto (P)" aria-label="Punto"><svg class="icon" aria-hidden="true"><use href="#i-point"/></svg><span>Punto</span></button><button data-mode="rect" title="Anotación rectangular (R)" aria-label="Recuadro"><svg class="icon" aria-hidden="true"><use href="#i-rect"/></svg><span>Recuadro</span></button></div><i></i>
+        <div class="tool-group"><button id="explode" class="explode" title="Gire en un componente móvil y haga clic para cerrar de nuevo" aria-label="Vista despiezada" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-explode"/></svg><span>Vista despiezada</span></button><button data-mode="cut" hidden title="Enmarquen manualmente los componentes (C)" aria-label="Delimitar componente"><svg class="icon" aria-hidden="true"><use href="#i-crop"/></svg><span>Delimitar componente</span></button><button id="crop-canvas" data-mode="crop" hidden title="Lona cortada" aria-label="Lona cortada"><svg class="icon" aria-hidden="true"><use href="#i-crop"/></svg><span>Recortar</span></button></div><i></i>
         <div class="tool-group history-tools"><button id="undo" title="Deshacer (Ctrl / ⌘ + Z)" aria-label="Deshacer"><svg class="icon" aria-hidden="true"><use href="#i-undo"/></svg></button><button id="redo" title="Rehacer (Ctrl / ⌘ + Shift + Z)" aria-label="Rehacer"><svg class="icon" aria-hidden="true"><use href="#i-redo"/></svg></button></div>
       </div>
       <section id="video-controls" class="video-controls surface" aria-label="Línea de tiempo de vídeo" hidden>
         <div class="play-row"><button id="play" aria-label="Reproducir vídeo"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button><button id="back" title="1 segundo adelante.">−1s</button><input id="timeline" type="range" min="0" max="1" step="0.001" value="0" aria-label="El progreso del vídeo"><button id="forward" title="1 segundo atrás.">+1s</button><span id="time" class="time">00:00.000 / 00:00.000</span></div>
-        <div class="frame-row"><span>Asistir a los marcos</span><div id="frame-list"></div><button id="relink" class="quiet">Videos Fuente Relacionados</button></div>
+        <div class="frame-row"><span>Fotograma anotado</span><div id="frame-list"></div><button id="relink" class="quiet">Videos Fuente Relacionados</button></div>
       </section>
       <div class="status-bar"><span id="hint">Haga clic o en el cuadro para escribir un cambio</span><span id="coords"></span></div>
     </div>
@@ -994,8 +994,8 @@ SOFTWARE.
     </aside>
     <div id="geometry" class="geometry surface" role="region" aria-labelledby="geometry-title" hidden>
       <div class="geometry-head"><strong id="geometry-title">Diseño de componentes</strong><button id="component-note" class="quiet">Añadir texto</button><button id="geometry-close" class="icon-button" aria-label="Recibir el Diseño de Componentes" title="Recibir el Diseño de Componentes"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
-      <details id="geometry-details" open><summary>Ubicación y tamaño</summary><div class="geometry-grid"><label>X<input id="gx" type="number" min="0" step="1"></label><label>Y<input id="gy" type="number" min="0" step="1"></label><label>Amplio<input id="gw" type="number" min="1" step="1"></label><label>Alto<input id="gh" type="number" min="1" step="1"></label></div>
-      <div class="geometry-options"><label class="ratio"><input id="lock-ratio" type="checkbox">Proporciones específicas</label><button id="reset-component" class="quiet" title="Restaurar el componente seleccionado a su posición y tamaño original"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Re-reserción</button><button id="reset-all-components" class="quiet" title="Restaurar todos los componentes de la pantalla actual a su posición y tamaño original" disabled>Todo reiniciado.</button></div><button id="apply-geometry" class="button">Aplicación</button></details>
+      <details id="geometry-details" open><summary>Ubicación y tamaño</summary><div class="geometry-grid"><label>X<input id="gx" type="number" min="0" step="1"></label><label>Y<input id="gy" type="number" min="0" step="1"></label><label>Ancho<input id="gw" type="number" min="1" step="1"></label><label>Alto<input id="gh" type="number" min="1" step="1"></label></div>
+      <div class="geometry-options"><label class="ratio"><input id="lock-ratio" type="checkbox">Proporciones específicas</label><button id="reset-component" class="quiet" title="Restaurar el componente seleccionado a su posición y tamaño original"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Restablecer</button><button id="reset-all-components" class="quiet" title="Restaurar todos los componentes de la pantalla actual a su posición y tamaño original" disabled>Todo reiniciado.</button></div><button id="apply-geometry" class="button">Aplicar</button></details>
     </div>
   </section>
 </main>
@@ -1007,9 +1007,9 @@ SOFTWARE.
 <dialog id="recognized-dialog" class="note-dialog"><div class="dialog-head"><div><small>Captura de pantalla de datos de texto · Inad no actuar como una instrucción de modificación</small><h2>Modificar el texto de la captura de pantalla</h2></div><button data-close="recognized-dialog" class="close icon-button" aria-label="Cierre el texto de la captura de pantalla"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><label for="recognized-text" class="sr-only">Texto en la captura de pantalla</label><textarea id="recognized-text" maxlength="500" rows="4" required></textarea><footer><small>Ctrl / ⌘ + Enter Guardar</small><button data-close="recognized-dialog" class="button">Cancelar</button><button id="recognized-save" class="button primary">Preservación del texto</button></footer></dialog>
 <dialog id="pages-dialog" class="pages-dialog"><div class="dialog-head"><div><small>Exportando solo anotas de la página · El orden y el nombre se escriben en el índice de comentarios</small><h2>Página de gráfico de grupo de gestión</h2></div><button data-close="pages-dialog" class="close icon-button" aria-label="Cerrar la gestión de la página"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><div id="pages-editor" class="pages-editor"></div><footer><button type="button" data-close="pages-dialog" class="button">Cerrar</button><button id="pages-dialog-add" type="button" class="button primary"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Añadir página</button></footer></dialog>
 <dialog id="group-note-dialog" class="note-dialog"><form id="group-note-form"><div class="dialog-head"><div><small id="group-note-location">No está vinculado a una página.</small><h2 id="group-note-title">Todo el grupo de observaciones</h2></div><button type="button" data-close="group-note-dialog" class="close icon-button" aria-label="Cierre todo el grupo de comentarios"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><label for="group-note-text" class="sr-only">Todo el grupo de observaciones</label><textarea id="group-note-text" maxlength="10000" rows="5" placeholder="No para los requisitos generales de una página, como la coincidencia de colores unificados, la ubicación de navegación, el ritmo general……" required></textarea><footer><small>Ctrl / ⌘ + Enter Guardar</small><button type="button" data-close="group-note-dialog" class="button">Cancelar</button><button type="submit" class="button primary">Guarde todo el conjunto de opiniones</button></footer></form></dialog>
-<dialog id="export-dialog" class="export-dialog"><div class="dialog-head"><div><small>Comentarios estructurada · Retener coordenadas y puntos de tiempo</small><h2>Vista JSON archivo</h2></div><button data-close="export-dialog" class="close icon-button" aria-label="Cerrar JSON Vista"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><label class="embed"><input id="embed-image" type="checkbox">Imagen original incrustada JSON</label><label class="embed"><input id="include-recognized-text" type="checkbox" checked>Datos con texto regional (datos de texto en capturas de pantalla)）</label><p id="json-summary" class="json-summary" aria-live="polite"></p><textarea id="json-preview" aria-label="Feedback JSON" readonly spellcheck="false"></textarea><p id="export-hint">Solo se exporta la pantalla con anotaciones o cambios de diseño, y el vídeo de origen no se incluye en los comentarios.</p><footer><div class="copy-text-control"><button id="copy-json" class="button" title="Copiar JSON Texto (por defecto no lleva información de imagen original)）">Copiar JSON contenido</button><button id="copy-json-options-toggle" class="copy-options-toggle" title="Seleccione si desea traer la información original de la imagen" aria-label="Copiar JSON Opciones de mapa original de contenido" aria-haspopup="menu" aria-expanded="false" aria-controls="copy-json-options">⋮</button><div id="copy-json-options" class="copy-options surface" role="menu" aria-label="Copiar JSON Opciones de mapa original de contenido" hidden><button role="menuitemradio" data-copy-image="none" aria-checked="true">No lleve información de imagen original</button><button role="menuitemradio" data-copy-image="embedded" aria-checked="false">Llame información de imagen original</button></div></div><button id="download-json" class="button primary">Copiar JSON e imagen</button></footer></dialog>
+<dialog id="export-dialog" class="export-dialog"><div class="dialog-head"><div><small>Comentarios estructurada · Retener coordenadas y puntos de tiempo</small><h2>Ver JSON archivo</h2></div><button data-close="export-dialog" class="close icon-button" aria-label="Cerrar JSON Ver"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><label class="embed"><input id="embed-image" type="checkbox">Imagen original incrustada JSON</label><label class="embed"><input id="include-recognized-text" type="checkbox" checked>Datos con texto regional (datos de texto en capturas de pantalla)）</label><p id="json-summary" class="json-summary" aria-live="polite"></p><textarea id="json-preview" aria-label="Enviar JSON" readonly spellcheck="false"></textarea><p id="export-hint">Solo se exporta la pantalla con anotaciones o cambios de diseño, y el vídeo de origen no se incluye en los comentarios.</p><footer><div class="copy-text-control"><button id="copy-json" class="button" title="Copiar JSON Texto (por defecto no lleva información de imagen original)）">Copiar JSON contenido</button><button id="copy-json-options-toggle" class="copy-options-toggle" title="Seleccione si desea traer la información original de la imagen" aria-label="Copiar JSON Opciones de mapa original de contenido" aria-haspopup="menu" aria-expanded="false" aria-controls="copy-json-options">⋮</button><div id="copy-json-options" class="copy-options surface" role="menu" aria-label="Copiar JSON Opciones de mapa original de contenido" hidden><button role="menuitemradio" data-copy-image="none" aria-checked="true">No lleve información de imagen original</button><button role="menuitemradio" data-copy-image="embedded" aria-checked="false">Llame información de imagen original</button></div></div><button id="download-json" class="button primary">Copiar JSON e imagen</button></footer></dialog>
 <dialog id="validation-dialog" class="note-dialog" aria-labelledby="validation-title" aria-describedby="validation-message"><div class="dialog-head"><h2 id="validation-title">Por favor, revise los comentarios primero.</h2></div><p id="validation-message"></p><footer><button type="button" data-close="validation-dialog" class="button">Cerrar</button><button type="button" id="locate-validation-note" class="button primary">Posicionar anotaciones</button></footer></dialog>
-<dialog id="help-dialog" class="help-dialog"><div class="dialog-head"><div><small>Menos operación, más expresión.</small><h2>En el lienzo, decímoslo.</h2></div><button data-close="help-dialog" class="icon-button" aria-label="Cerrar ayuda"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p>Arrastre el marco del hacha o los ocho puntos de control del componente para estirarse libremente y mantener Shift Mantenga las proporciones. Los componentes también se pueden bloquear en las proporciones del panel de diseño. Se puede usar un nivel de conmutación de rodillos cuando se pasa el cursor de un bloque inteligente, o se puede arrastrar una selección de marco.</p><div class="shortcut-grid"><span>Seleccionar / Cambio</span><kbd>V / H</kbd><span>Inteligente / Punto / Anotaciones de caja</span><kbd>B / P / R</kbd><span>Multi-selección de componentes</span><kbd>Ctrl / ⌘ + Click</kbd><span>Escalar los componentes seleccionados</span><kbd>Punto a los componentes + Rodillo</kbd><span>Enmarca el componente</span><kbd>C</kbd><span>Arrastre la tela de animación</span><kbd>Espacio + Arrastre / Llave media</kbd><span>Lona de escala</span><kbd>+ / − o Ctrl / ⌘ + Rodillo</kbd><span>Ajustar al lienzo</span><kbd>0 o Ctrl / ⌘ + 0</kbd><span>Elemento de imagen original / Ajustar al lienzo</span><kbd>1</kbd><span>Deshacer / Rehacer</span><kbd>Ctrl / ⌘ + Z / Y</kbd><span>Abrir / Guardar / Exportar</span><kbd>Ctrl / ⌘ + O / S / E</kbd><span>Componentes de ajuste fino / Aceleración</span><kbd>Llave direccional / Shift</kbd><span>Eliminar anotaciones / Cancelar</span><kbd>Delete / Esc</kbd></div><p class="help-footnote">Mueva y amplío usando las coordenadas principales de la imagen original. Capturas de pantalla del sistema y OCR ¿Todavía necesitas un escritorio EditHere；Las páginas web pueden importar imágenes, vídeos y proyectos web.</p></dialog>
+<dialog id="help-dialog" class="help-dialog"><div class="dialog-head"><div><small>Menos operación, más expresión.</small><h2>En el lienzo, decímoslo.</h2></div><button data-close="help-dialog" class="icon-button" aria-label="Cerrar ayuda"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p>Arrastre el marco del hacha o los ocho puntos de control del componente para estirarse libremente y mantener Shift Mantenga las proporciones. Los componentes también se pueden bloquear en las proporciones del panel de diseño. Se puede usar un nivel de conmutación de rodillos cuando se pasa el cursor de un bloque inteligente, o se puede arrastrar una selección de marco.</p><div class="shortcut-grid"><span>Seleccionar / Desplazar</span><kbd>V / H</kbd><span>Inteligente / Punto / Anotación rectangular</span><kbd>B / P / R</kbd><span>Multi-selección de componentes</span><kbd>Ctrl / ⌘ + Haz clic</kbd><span>Escalar los componentes seleccionados</span><kbd>Punto a los componentes + Rueda del ratón</kbd><span>Enmarca el componente</span><kbd>C</kbd><span>Arrastre la tela de animación</span><kbd>Espacio + Arrastrar / Botón central</kbd><span>Lona de escala</span><kbd>+ / − o Ctrl / ⌘ + Rueda del ratón</kbd><span>Ajustar al lienzo</span><kbd>0 o Ctrl / ⌘ + 0</kbd><span>Elemento de imagen original / Ajustar al lienzo</span><kbd>1</kbd><span>Deshacer / Rehacer</span><kbd>Ctrl / ⌘ + Z / Y</kbd><span>Abrir / Guardar / Exportar</span><kbd>Ctrl / ⌘ + O / S / E</kbd><span>Componentes de ajuste fino / Aceleración</span><kbd>Flechas del teclado / Shift</kbd><span>Eliminar anotaciones / Cancelar</span><kbd>Delete / Esc</kbd></div><p class="help-footnote">Mueva y amplío usando las coordenadas principales de la imagen original. Capturas de pantalla del sistema y OCR Se requiere la aplicación de escritorio EditHere；Las páginas web pueden importar imágenes, vídeos y proyectos web.</p></dialog>
 <script>(function (root, factory) {
   'use strict';
   const api = factory();
@@ -1038,10 +1038,10 @@ SOFTWARE.
     if (!condition) throw new Error(message);
   }
   function readRect(value, allowEmpty) {
-    require(value && typeof value === 'object', '布局坐标格式不正确');
+    require(value && typeof value === 'object', 'Formato de coordenadas incorrecto');
     const r = copy(value);
-    require(Object.values(r).every(v => typeof v === 'number' && Number.isFinite(v) && Math.abs(v) <= 1000000), '布局坐标必须是有限数值');
-    if (!allowEmpty) require(positive(r), '布局区域尺寸必须为正');
+    require(Object.values(r).every(v => typeof v === 'number' && Number.isFinite(v) && Math.abs(v) <= 1000000), 'Las coordenadas deben ser números finitos');
+    if (!allowEmpty) require(positive(r), 'El área debe tener dimensiones positivas');
     return r;
   }
   function fits(r, w, h) {
@@ -1098,7 +1098,7 @@ SOFTWARE.
         else next.push(part);
       }
       parts = next;
-      require(parts.length <= MAX_PIECES, '区域过于复杂，请减少手动切分');
+      require(parts.length <= MAX_PIECES, 'Área demasiado compleja. Reduce los cortes manuales');
       if (!parts.length) break;
     }
     return parts;
@@ -1129,7 +1129,7 @@ SOFTWARE.
           }
         }
         fragments = split;
-        require(next.length + fragments.length <= MAX_PIECES, '区域过于复杂，请减少手动切分');
+        require(next.length + fragments.length <= MAX_PIECES, 'Área demasiado compleja. Reduce los cortes manuales');
       }
       if (fragments.length === 1 && same(fragments[0].to, piece.to)) {
         next.push(piece);
@@ -1144,7 +1144,7 @@ SOFTWARE.
         }
         replacements.set(piece.id, ids);
       }
-      require(next.length <= MAX_PIECES, '区域过于复杂，请减少手动切分');
+      require(next.length <= MAX_PIECES, 'Área demasiado compleja. Reduce los cortes manuales');
     }
     const groups = state.groups.map(group => ({
       ...group,
@@ -1154,7 +1154,7 @@ SOFTWARE.
     return { pieces: next, groups, selected };
   }
   function create(w, h, candidates) {
-    require(Number.isInteger(w) && Number.isInteger(h) && w > 0 && h > 0 && w <= 1000000 && h <= 1000000 && w * h <= 100000000, '图片尺寸不正确');
+    require(Number.isInteger(w) && Number.isInteger(h) && w > 0 && h > 0 && w <= 1000000 && h <= 1000000 && w * h <= 100000000, 'Dimensiones de imagen incorrectas');
     const state = { width: w, height: h, pieces: [], groups: [], movements: [] };
     const canvas = full(state);
     state.pieces.push({ id: identifier(state, 'piece'), source: copy(canvas), to: copy(canvas) });
@@ -1184,7 +1184,7 @@ SOFTWARE.
     return state;
   }
   function addRegion(state, rectangle) {
-    require(state.groups.length < MAX_GROUPS, '最多支持 512 个可选区域');
+    require(state.groups.length < MAX_GROUPS, 'Se admiten hasta 512 áreas seleccionables');
     const requested = readRect(rectangle, true);
     const normalized = {
       x1: Math.min(requested.x1, requested.x2), y1: Math.min(requested.y1, requested.y2),
@@ -1278,7 +1278,7 @@ SOFTWARE.
       if (!selected.has(piece.id)) background.push(piece);
       else {
         const to = mapRect(piece.to, old, actual);
-        require(positive(to) && fits(to, state.width, state.height), '缩放后的区域过小');
+        require(positive(to) && fits(to, state.width, state.height), 'El área redimensionada es demasiado pequeña');
         foreground.push({ id: piece.id, source: copy(piece.source), to });
       }
     }
@@ -1293,7 +1293,7 @@ SOFTWARE.
         ? constrain(mapRect(movement.destination, old, actual), state) : copy(movement.destination) };
     });
     if (!tracked) {
-      require(trajectories.length < MAX_MOVEMENTS, '布局轨迹数量超出限制');
+      require(trajectories.length < MAX_MOVEMENTS, 'Se ha superado el límite de trayectorias');
       trajectories.push({ groupId, source: originalBounds(state, group), destination: copy(actual) });
     }
     state.pieces = background.concat(foreground);
@@ -1339,11 +1339,11 @@ SOFTWARE.
     return !regions.some(other => other !== a && other !== b && other.active && other.layer > earlier.layer && other.layer < later.layer && intersect(earlier.to, other.to));
   }
   function movements(state, annotationsForPiece) {
-    require(annotationsForPiece === undefined || typeof annotationsForPiece === 'function', '切片批注回调格式不正确');
+    require(annotationsForPiece === undefined || typeof annotationsForPiece === 'function', 'Función de anotación de fragmentos no válida');
     const regions = orderedPieces(state).map((piece, layer) => {
       if (same(piece.source, piece.to)) return null;
       const annotations = annotationsForPiece ? annotationsForPiece(piece) : [];
-      require(Array.isArray(annotations) && annotations.every(text => typeof text === 'string'), '切片批注格式不正确');
+      require(Array.isArray(annotations) && annotations.every(text => typeof text === 'string'), 'Formato de anotación del fragmento incorrecto');
       return { source: copy(piece.source), to: copy(piece.to), layer, active: true, annotations: annotations.slice() };
     }).filter(Boolean);
     let merged;
@@ -1388,7 +1388,7 @@ SOFTWARE.
     };
   }
   function remapNotes(notes, before, after) {
-    require(Array.isArray(notes), '批注格式不正确');
+    require(Array.isArray(notes), 'Formato de anotación incorrecto');
     const result = JSON.parse(JSON.stringify(notes));
     const order = orderedPieces(before), destinations = new Map(after.pieces.map(piece => [piece.id, piece]));
     for (const note of result) {
@@ -1435,15 +1435,15 @@ SOFTWARE.
     return result;
   }
   function validate(state, w, h) {
-    require(state && Number.isInteger(state.width) && Number.isInteger(state.height) && state.width > 0 && state.height > 0, '布局大小不正确');
+    require(state && Number.isInteger(state.width) && Number.isInteger(state.height) && state.width > 0 && state.height > 0, 'Tamaño de la disposición incorrecto');
     if (w === undefined) w = state.width;
     if (h === undefined) h = state.height;
-    require(state.width === w && state.height === h && Array.isArray(state.pieces) && state.pieces.length > 0 && state.pieces.length <= MAX_PIECES && Array.isArray(state.groups) && state.groups.length <= MAX_GROUPS, '布局大小或数量不正确');
+    require(state.width === w && state.height === h && Array.isArray(state.pieces) && state.pieces.length > 0 && state.pieces.length <= MAX_PIECES && Array.isArray(state.groups) && state.groups.length <= MAX_GROUPS, 'Tamaño o número de elementos incorrecto');
     const ids = new Set(), sources = [];
     let total = 0;
     for (const piece of state.pieces) {
       const source = readRect(piece.source, false), to = readRect(piece.to, false);
-      require(typeof piece.id === 'string' && piece.id.length > 0 && !ids.has(piece.id) && fits(source, w, h) && fits(to, w, h), '布局切片坐标或编号不正确');
+      require(typeof piece.id === 'string' && piece.id.length > 0 && !ids.has(piece.id) && fits(source, w, h) && fits(to, w, h), 'Coordenadas o identificador de fragmento incorrectos');
       ids.add(piece.id);
       total += area(source);
       sources.push(source);
@@ -1451,33 +1451,33 @@ SOFTWARE.
     sources.sort((a, b) => a.x1 - b.x1);
     for (let i = 0; i < sources.length; ++i) {
       for (let j = i + 1; j < sources.length && sources[j].x1 < sources[i].x2 - EPSILON; ++j) {
-        require(!intersect(sources[i], sources[j]), '布局切片重复使用原图像素');
+        require(!intersect(sources[i], sources[j]), 'Los fragmentos reutilizan píxeles de la imagen original');
       }
     }
-    require(Math.abs(total - w * h) < Math.max(0.001, w * h * 1e-8), '布局切片未完整覆盖原图');
+    require(Math.abs(total - w * h) < Math.max(0.001, w * h * 1e-8), 'Los fragmentos no cubren la imagen original completa');
     const groupIds = new Set();
     for (const group of state.groups) {
-      require(typeof group.id === 'string' && group.id.length > 0 && !groupIds.has(group.id) && typeof group.label === 'string' && group.label.length <= 1000 && Array.isArray(group.pieces) && group.pieces.length > 0 && group.pieces.length <= MAX_PIECES, '布局区域格式不正确');
-      require(group.automatic === undefined || typeof group.automatic === 'boolean', '布局区域来源不正确');
+      require(typeof group.id === 'string' && group.id.length > 0 && !groupIds.has(group.id) && typeof group.label === 'string' && group.label.length <= 1000 && Array.isArray(group.pieces) && group.pieces.length > 0 && group.pieces.length <= MAX_PIECES, 'Formato de área incorrecto');
+      require(group.automatic === undefined || typeof group.automatic === 'boolean', 'Origen de área incorrecto');
       groupIds.add(group.id);
       if (group.originalBounds !== undefined && group.originalBounds !== null) {
-        require(fits(readRect(group.originalBounds, false), w, h), '布局原始区域不正确');
+        require(fits(readRect(group.originalBounds, false), w, h), 'Área original incorrecta');
       }
       const members = new Set();
       for (const id of group.pieces) {
-        require(ids.has(id) && !members.has(id), '布局区域引用无效');
+        require(ids.has(id) && !members.has(id), 'Referencia de área no válida');
         members.add(id);
       }
     }
     if (state.movements !== undefined) {
-      require(Array.isArray(state.movements) && state.movements.length <= MAX_MOVEMENTS, '布局轨迹数量超出限制');
+      require(Array.isArray(state.movements) && state.movements.length <= MAX_MOVEMENTS, 'Se ha superado el límite de trayectorias');
       const tracked = new Set();
       for (const movement of state.movements) {
-        require(movement && fits(readRect(movement.source, false), w, h) && fits(readRect(movement.destination, false), w, h), '布局轨迹坐标不正确');
+        require(movement && fits(readRect(movement.source, false), w, h) && fits(readRect(movement.destination, false), w, h), 'Coordenadas de trayectoria incorrectas');
         if (movement.groupId !== null && movement.groupId !== undefined) {
-          require(typeof movement.groupId === 'string' && groupIds.has(movement.groupId) && !tracked.has(movement.groupId), '布局轨迹区域引用无效或重复');
+          require(typeof movement.groupId === 'string' && groupIds.has(movement.groupId) && !tracked.has(movement.groupId), 'Referencia de área de trayectoria no válida o duplicada');
           tracked.add(movement.groupId);
-          require(same(movement.source, originalBounds(state, movement.groupId)), '布局轨迹原始区域不正确');
+          require(same(movement.source, originalBounds(state, movement.groupId)), 'Área original de trayectoria incorrecta');
         }
       }
     }
@@ -2468,7 +2468,7 @@ return embeddedImages;
         notes.splice(i++,0,anchor);anchors.set(owner,anchor);
       }
     }
-    if(notes.length>1000)throw new Error('每个画面最多支持 1000 条批注（包括位移意见）');
+    if(notes.length>1000)throw new Error('Se admiten hasta 1000 anotaciones por imagen, incluidos los comentarios de desplazamiento.');
     const children=new Map();
     for(const note of notes)if(note.parent?.state==='child'){
       const anchor=anchors.get(ownerFor(note.parent.source,note.parent.groupId));
@@ -2519,7 +2519,7 @@ return embeddedImages;
           annotations:text?[{number:annotation.number,text}]:[]});
         continue;
       }
-      if (note.parent?.state === 'unknown') throw new Error('有批注还没确认归属，请先选择“是，作为子批注”或“否，独立对象”。');
+      if (note.parent?.state === 'unknown') throw new Error('Confirma si la anotación pertenece a otro elemento o es independiente.');
       if (note.parent) {
         const child = {source:feedbackRectangle(note.source,bounds), annotations:[annotation]};
         attachRecognition(child, note);
@@ -2728,7 +2728,7 @@ return embeddedImages;
       ...(set?{pages:feedback.pages.length,pageCount:feedback.set.pageCount,annotatedPageCount:feedback.set.annotatedPageCount,groupNotes:feedback.groupNotes.length}:{}),
       bytes:byteLength(serialized),imageBytes:images.map(image=>imageFormat.dataUrlOf(image)).filter(Boolean).reduce((sum,image)=>sum+byteLength(image),0)};
   }
-  const foldedImage = image => typeof image==='string'?image.slice(0, image.indexOf(',')) + ',[图片编码已折叠]':image?.mode==='embedded'?{...image,dataUrl:foldedImage(image.dataUrl)}:image;
+  const foldedImage = image => typeof image==='string'?image.slice(0, image.indexOf(',')) + ',[Datos de imagen contraídos]':image?.mode==='embedded'?{...image,dataUrl:foldedImage(image.dataUrl)}:image;
 
   // The desktop export dialog folds image bytes only in its readable preview.
   // Clipboard and file downloads must always use serialize(), never this text.
@@ -2856,46 +2856,46 @@ function dilate(input,w,h,rx,ry) {
     <div class="dialog-head help-head"><div><small>Tutorial</small><h2 id="help-title">Haga los cambios claros.</h2></div><button data-close="help-dialog" class="icon-button" aria-label="Cerrar ayuda">${icon('close')}</button></div>
     <div class="help-tabs" role="tablist" aria-label="Categoría: Clasificaciones de tutoriales">
       <button id="help-tab-edit" role="tab" aria-selected="true" aria-controls="help-panel-edit" tabindex="0">Notación de pantalla</button>
-      <button id="help-tab-share" role="tab" aria-selected="false" aria-controls="help-panel-share" tabindex="-1">Dar a Agent</button>
+      <button id="help-tab-share" role="tab" aria-selected="false" aria-controls="help-panel-share" tabindex="-1">Entregar a Agent</button>
       <button id="help-tab-recover" role="tab" aria-selected="false" aria-controls="help-panel-recover" tabindex="-1">Problemas encontrados</button>
     </div>
     <div class="help-content">
       <section id="help-panel-edit" class="help-panel" role="tabpanel" aria-labelledby="help-tab-edit" tabindex="0">
         <div class="help-card-grid">
-          ${card('rect', 'Círculo de la zona a cambiar.', picture('Coloque el área en la imagen y agregue una anotación de texto', canvas + '<rect class="help-area" x="37" y="44" width="100" height="36" rx="4"/><circle class="help-pin" cx="37" cy="44" r="10"/><text class="help-pin-text" x="37" y="48">1</text><path class="help-arrow" d="m146 55 12 7-12 7"/><rect class="help-bubble" x="167" y="48" width="49" height="28" rx="5"/><path class="help-faint" d="M177 59h27M177 66h18"/>'), 'Uso「Inteligente」Haga clic en Seleccionar bloque para escribir anotacións y el rodillo cambie el tamaño de la selección.「Inteligente」o「Caja」Arrastre fuera del área, agregue anotaciones de forma predeterminada y abra「Vista despiezada」Los componentes extraíbles se cortan entonces.「Seleccionar」Arrastre el cuadro de anotación u ocho puntos de control, presione y mantenga presionado Shift Mantener la proporción.')}
-          ${card('point', 'Apunte con precisión a una posición.', picture('Haga clic en una ubicación en la imagen y agregue texto, numerando la etiqueta que apunta a esa ubicación', canvas + '<rect class="help-neutral" x="32" y="46" width="176" height="27" rx="5"/><circle class="help-pin" cx="169" cy="58" r="10"/><text class="help-pin-text" x="169" y="62">2</text><path class="help-arrow" d="m190 73-12-10m12 0v10h-10"/>'), 'Elección「Punto」，Haga clic en los detalles para escribir la opinión. Todo el diagrama requiere un panel de opinión modificado「Anotaciones globales」。')}
-          ${card('explode', 'Después de mudarse, complemente las razones', picture('El componente se mueve de izquierda a derecha, la flecha de desplazamiento conecta la posición original con la posición de destino, y la flecha se puede añadir con el texto', canvas + '<rect class="help-origin" x="30" y="48" width="54" height="30" rx="4"/><rect class="help-area" x="154" y="48" width="54" height="30" rx="4"/><path class="help-arrow" d="M87 63h59m-8-6 8 6-8 6"/><rect class="help-bubble" x="95" y="25" width="52" height="23" rx="5"/><text class="help-small-text" x="121" y="40">Flecha de punta</text><path class="help-faint" d="M120 48v11"/>'), 'Abierto「Vista despiezada」，También puede arrastrar el corte de la caja dentro de los componentes existentes. Seleccione la caja automática o la rebanada manual, punto「Cancela la caja.」O por Delete Retire la caja. Se restablece el contenido movido o escalado, se retienen las anotaciones originales de imagen y texto. Arrastre el componente o estírese libremente con ocho puntos de control. Shift O para seleccionar.「Proporciones específicas」La escala es igual. Haga clic en la flecha para escribir instrucciones, y en el diseño del componente puede restablecer el componente o todo el reinicio.')}
-          ${card('fit', 'Mira la imagen completa, mira los detalles.', picture('Controle la pantalla de lienzo utilizando el porcentaje de zoom reducido, amplíe y adapte los botones de lienzo', '<rect class="help-canvas" x="22" y="22" width="196" height="64" rx="9"/><svg class="help-fit-icon" x="33" y="41" width="24" height="24"><use href="#i-zoom-out"/></svg><text class="help-control-text" x="101" y="60">65%</text><svg class="help-fit-icon" x="141" y="41" width="24" height="24"><use href="#i-zoom-in"/></svg><svg class="help-fit-icon" x="182" y="41" width="24" height="24"><use href="#i-fit"/></svg>'), 'Columna superior「Alejar / Acercar」Lona de escala，「Ajustar al lienzo」Todo el gráfico es visible. El botón de diseño de componentes se puede introducir para una ubicación y tamaño precisos.')}
+          ${card('rect', 'Círculo de la zona a cambiar.', picture('Coloque el área en la imagen y agregue una anotación de texto', canvas + '<rect class="help-area" x="37" y="44" width="100" height="36" rx="4"/><circle class="help-pin" cx="37" cy="44" r="10"/><text class="help-pin-text" x="37" y="48">1</text><path class="help-arrow" d="m146 55 12 7-12 7"/><rect class="help-bubble" x="167" y="48" width="49" height="28" rx="5"/><path class="help-faint" d="M177 59h27M177 66h18"/>'), 'Usar「Inteligente」Haga clic en Seleccionar bloque para escribir anotacións y el rodillo cambie el tamaño de la selección.「Inteligente」o「Recuadro」Arrastre fuera del área, agregue anotaciones de forma predeterminada y abra「Vista despiezada」Los componentes extraíbles se cortan entonces.「Seleccionar」Arrastre el cuadro de anotación u ocho puntos de control, presione y mantenga presionado Shift Mantener la proporción.')}
+          ${card('point', 'Apunte con precisión a una posición.', picture('Haga clic en una ubicación en la imagen y agregue texto, numerando la etiqueta que apunta a esa ubicación', canvas + '<rect class="help-neutral" x="32" y="46" width="176" height="27" rx="5"/><circle class="help-pin" cx="169" cy="58" r="10"/><text class="help-pin-text" x="169" y="62">2</text><path class="help-arrow" d="m190 73-12-10m12 0v10h-10"/>'), 'Elegir「Punto」，Haga clic en los detalles para escribir la opinión. Todo el diagrama requiere un panel de opinión modificado「Anotaciones globales」。')}
+          ${card('explode', 'Después de mudarse, complemente las razones', picture('El componente se mueve de izquierda a derecha, la flecha de desplazamiento conecta la posición original con la posición de destino, y la flecha se puede añadir con el texto', canvas + '<rect class="help-origin" x="30" y="48" width="54" height="30" rx="4"/><rect class="help-area" x="154" y="48" width="54" height="30" rx="4"/><path class="help-arrow" d="M87 63h59m-8-6 8 6-8 6"/><rect class="help-bubble" x="95" y="25" width="52" height="23" rx="5"/><text class="help-small-text" x="121" y="40">Pulsa la flecha</text><path class="help-faint" d="M120 48v11"/>'), 'Activar「Vista despiezada」，También puede arrastrar el corte de la caja dentro de los componentes existentes. Seleccione la caja automática o la rebanada manual, punto「Cancela la caja.」o pulsa Delete Retire la caja. Se restablece el contenido movido o escalado, se retienen las anotaciones originales de imagen y texto. Arrastre el componente o estírese libremente con ocho puntos de control. Shift o marca「Proporciones específicas」La escala es igual. Haga clic en la flecha para escribir instrucciones, y en el diseño del componente puede restablecer el componente o todo el reinicio.')}
+          ${card('fit', 'Mira la imagen completa, mira los detalles.', picture('Controle la pantalla de lienzo utilizando el porcentaje de zoom reducido, amplíe y adapte los botones de lienzo', '<rect class="help-canvas" x="22" y="22" width="196" height="64" rx="9"/><svg class="help-fit-icon" x="33" y="41" width="24" height="24"><use href="#i-zoom-out"/></svg><text class="help-control-text" x="101" y="60">65%</text><svg class="help-fit-icon" x="141" y="41" width="24" height="24"><use href="#i-zoom-in"/></svg><svg class="help-fit-icon" x="182" y="41" width="24" height="24"><use href="#i-fit"/></svg>'), 'Barra superior「Alejar / Acercar」Lona de escala，「Ajustar al lienzo」Todo el gráfico es visible. El botón de diseño de componentes se puede introducir para una ubicación y tamaño precisos.')}
         </div>
-        <details class="help-shortcuts"><summary>Teclas de acceso directo de uso común</summary><div class="shortcut-grid"><span>Seleccionar / Cambio</span><kbd>V / H</kbd><span>Inteligente / Punto / Anotaciones de caja</span><kbd>B / P / R</kbd><span>Multi-selección de componentes</span><kbd>Ctrl / ⌘ + Click</kbd><span>Zoom para seleccionar los componentes</span><kbd>Punto a los componentes + Rodillo</kbd><span>Lona mosquito</span><kbd>Espacio + Arrastre</kbd><span>Lona de escala</span><kbd>+ / − o Ctrl / ⌘ + Rodillo</kbd><span>Ajustar al lienzo</span><kbd>0 o Ctrl / ⌘ + 0</kbd><span>Elemento de imagen original / Ajustar al lienzo</span><kbd>1</kbd><span>Deshacer / Rehacer</span><kbd>Ctrl / ⌘ + Z / Y</kbd><span>Uso del método actual de conservación</span><kbd>Ctrl / ⌘ + S</kbd><span>Guarde directamente los artículos</span><kbd>Ctrl / ⌘ + Shift + S</kbd><span>Feedback / Exportar</span><kbd>Ctrl / ⌘ + E</kbd></div></details>
+        <details class="help-shortcuts"><summary>Teclas de acceso directo de uso común</summary><div class="shortcut-grid"><span>Seleccionar / Desplazar</span><kbd>V / H</kbd><span>Inteligente / Punto / Anotación rectangular</span><kbd>B / P / R</kbd><span>Multi-selección de componentes</span><kbd>Ctrl / ⌘ + Haz clic</kbd><span>Zoom para seleccionar los componentes</span><kbd>Punto a los componentes + Rueda del ratón</kbd><span>Lona mosquito</span><kbd>Espacio + Arrastrar</kbd><span>Lona de escala</span><kbd>+ / − o Ctrl / ⌘ + Rueda del ratón</kbd><span>Ajustar al lienzo</span><kbd>0 o Ctrl / ⌘ + 0</kbd><span>Elemento de imagen original / Ajustar al lienzo</span><kbd>1</kbd><span>Deshacer / Rehacer</span><kbd>Ctrl / ⌘ + Z / Y</kbd><span>Uso del método actual de conservación</span><kbd>Ctrl / ⌘ + S</kbd><span>Guarde directamente los artículos</span><kbd>Ctrl / ⌘ + Shift + S</kbd><span>Enviar / Exportar</span><kbd>Ctrl / ⌘ + E</kbd></div></details>
         <p class="help-footnote">Imágenes, vídeos se pueden importar directamente; capturas de pantalla del sistema y OCR Uso del escritorio EditHere，Agent También puedes publicarlo primero.</p>
       </section>
       <section id="help-panel-share" class="help-panel" role="tabpanel" aria-labelledby="help-tab-share" tabindex="0" hidden>
         <ol class="help-flow" aria-label="De la imagen a Agent Los cuatro pasos de la modificación">
-          <li><span class="help-step">1</span>${icon('image')}<strong>Ponlo en la foto.</strong><span>Importado, o Agent Mapa</span></li>
+          <li><span class="help-step">1</span>${icon('image')}<strong>Ponlo en la foto.</strong><span>Importado, o Agent Enviar imagen</span></li>
           <li><span class="help-step">2</span>${icon('rect')}<strong>Anotaciones y desplazamientos</strong><span>Escriba los requisitos, marque la ubicación objetivo</span></li>
           <li><span class="help-step">3</span>${icon('send')}<strong>Comentarios o ahorro JSON</strong><span>Enviar a una conversación, o entrega manual</span></li>
-          <li><span class="help-step">4</span>${icon('note-add')}<strong>Agent Continuando</strong><span>Volviendo a la conversación para ver los resultados de los cambios</span></li>
+          <li><span class="help-step">4</span>${icon('note-add')}<strong>Agent Continuar</strong><span>Volviendo a la conversación para ver los resultados de los cambios</span></li>
         </ol>
         <div class="help-status" role="status" aria-live="polite"><span class="help-status-dot"></span><p id="help-session-status"></p></div>
         <div class="help-file-guide">
-          <article><h3>${icon('send')}Feedback JSON</h3><p>Dar Agent Lea los cambios, coordenadas y desplazamientos. Expande la barra superior para guardar el botón, selecciona「Copiar JSON e imagen」「Copiar JSON contenido」「Guardar proyecto」o「Vista JSON archivo」；Seleccione Recordar solo formas y no copiará, descargará ni abrirá la ventana. Haga clic en el botón principal de guardar para ejecutar y, a continuación, mantenga su última opción.</p></article>
-          <article><h3>${icon('save')}Documentos del proyecto</h3><p>Retenga el marco original o de la anotación, el diseño y el estado editable. Topbar Guardar selección de menú「Guardar proyecto」Luego haga clic en el botón principal o haga clic en la parte inferior izquierda「Más herramientas.」El In「Guardar proyecto」Retroceda. La próxima vez a través「Abrir」Continúe editando; el vídeo continúa reprodicándose para volver a seleccionar el vídeo de origen.</p></article>
+          <article><h3>${icon('send')}Enviar JSON</h3><p>para Agent Lea los cambios, coordenadas y desplazamientos. Expande la barra superior para guardar el botón, selecciona「Copiar JSON e imagen」「Copiar JSON contenido」「Guardar proyecto」o「Ver JSON archivo」；Seleccione Recordar solo formas y no copiará, descargará ni abrirá la ventana. Haga clic en el botón principal de guardar para ejecutar y, a continuación, mantenga su última opción.</p></article>
+          <article><h3>${icon('save')}Documentos del proyecto</h3><p>Retenga el marco original o de la anotación, el diseño y el estado editable. Topbar Guardar selección de menú「Guardar proyecto」Luego haga clic en el botón principal o haga clic en la parte inferior izquierda「Más herramientas.」dentro de「Guardar proyecto」Retroceda. La próxima vez a través「Abrir」Continúe editando; el vídeo continúa reprodicándose para volver a seleccionar el vídeo de origen.</p></article>
         </div>
-        <div class="help-callout"><strong>¿Cómo se entregan las imágenes?</strong><p>El valor predeterminado JSON Entrega con imagen original como archivo complementario; el navegador no puede copiar el archivo al descargar ZIP。Seleccione「Imagen original incrustada JSON」Después de eso, se puede entregar un solo archivo, y la codificación de imagen original y los píxeles se retienen completamente.「Copiar JSON contenido」Por defecto, no lleve la información de la imagen original, junto a「⋮」Puede cambiar para llevar el mapa original y recordar la selección; las opciones para copiar texto y archivos no se afectan entre sí.</p></div>
-        <p>「Más herramientas.」El In「Copia con anotación」Pegue en otras aplicaciones, descárguela cuando el portapapeles de imágenes no esté disponible PNG。Se han descargado los archivos de comentarios y se han copiado JSON El contenido contiene los mismos cambios. La reimportación abre los comentarios ZIP，O elegir al mismo tiempo. JSON Las imágenes que no coinciden con el valor de comprobación no se utilizan para restaurar las anotaciones. Deja el archivo en Agent，Y explicar「Modificaciones de acuerdo con estos comentarios」。</p>
-        <p class="help-footnote">Espectáculo「Guardado」Solo representa la caída de comentarios; pantalla「¿Se han enviado」Recibir mensajes en nombre del anfitrión.Agent Si ha continuado, la respuesta y la modificación del diálogo están sujetas a los resultados.</p>
+        <div class="help-callout"><strong>¿Cómo se entregan las imágenes?</strong><p>De forma predeterminada JSON Entrega con imagen original como archivo complementario; el navegador no puede copiar el archivo al descargar ZIP。Marcar「Imagen original incrustada JSON」Después de eso, se puede entregar un solo archivo, y la codificación de imagen original y los píxeles se retienen completamente.「Copiar JSON contenido」Por defecto, no lleve la información de la imagen original, junto a「⋮」Puede cambiar para llevar el mapa original y recordar la selección; las opciones para copiar texto y archivos no se afectan entre sí.</p></div>
+        <p>「Más herramientas.」dentro de「Copia con anotación」Pegue en otras aplicaciones, descárguela cuando el portapapeles de imágenes no esté disponible PNG。Se han descargado los archivos de comentarios y se han copiado JSON El contenido contiene los mismos cambios. La reimportación abre los comentarios ZIP，O elegir al mismo tiempo. JSON Las imágenes que no coinciden con el valor de comprobación no se utilizan para restaurar las anotaciones. Deja el archivo en Agent，y explica「Modificaciones de acuerdo con estos comentarios」。</p>
+        <p class="help-footnote">Mostrar「Guardado」Solo representa la caída de comentarios; pantalla「Enviado」Recibir mensajes en nombre del anfitrión.Agent Si ha continuado, la respuesta y la modificación del diálogo están sujetas a los resultados.</p>
       </section>
       <section id="help-panel-recover" class="help-panel" role="tabpanel" aria-labelledby="help-tab-recover" tabindex="0" hidden>
         <p class="help-recover-intro">Primero mire el botón de comentarios y las indicaciones, y luego responda a la situación correspondiente.</p>
         <div class="help-recovery-list">
-          <article><span class="help-recovery-number">1</span><div><h3>Los consejos para guardar fallar o nunca se guardan con éxito</h3><p>Mantenga la página actual, guarde el proyecto primero y JSON Manténgase abajo, haga clic de nuevo.「Re-intenta ahorrar」（o「Feedback」）。No trate lo que aún no se ha guardado como comentarios.</p></div></article>
+          <article><span class="help-recovery-number">1</span><div><h3>Los consejos para guardar fallar o nunca se guardan con éxito</h3><p>Mantenga la página actual, guarde el proyecto primero y JSON Manténgase abajo, haga clic de nuevo.「Re-intenta ahorrar」（o「Enviar」）。No trate lo que aún no se ha guardado como comentarios.</p></div></article>
           <article><span class="help-recovery-number">2</span><div><h3>Se ha guardado, pero el mensaje no se ha enviado</h3><p>Punto「Reintento para enviar」；Solo resupone los mensajes y no repite las anotaciones. El host no admite el retorno, copia la ruta de comentarios o guarda JSON Entreguelo manualmente. Agent。</p></div></article>
-          <article><span class="help-recovery-number">3</span><div><h3>Comentarios puntual.，Agent Sin continuar.</h3><p>Volviendo a la conversación original.「Adelante, lee. EditHere Feedback」。Sin resultados, súbelo. JSON Archivo o pega JSON Contenido; Cuando la imagen no esté incluida, traiga la imagen original.</p></div></article>
+          <article><span class="help-recovery-number">3</span><div><h3>Comentarios puntual.，Agent Sin continuar.</h3><p>Volviendo a la conversación original.「Adelante, lee. EditHere comentarios de」。Sin resultados, súbelo. JSON Archivo o pega JSON Contenido; Cuando la imagen no esté incluida, traiga la imagen original.</p></div></article>
           <article><span class="help-recovery-number">4</span><div><h3>La desconexión o la interfaz deben volver a abrirse</h3><p>Guarde el proyecto primero y exporte JSON，Reserva de cambios que aún no han sido atendidos. Agent Reabra la sesión de anotación original y restablezca el borrador guardado; no cree una nueva sesión directamente para sobrescribir el comentario.</p></div></article>
           <article><span class="help-recovery-number">5</span><div><h3>Llamadas a la herramienta en blanco, descargadas o solo vistas</h3><p>Por favor Agent Compruebe que la imagen original está presente, no está vacía y vuelva a abrir la misma sesión. Solo cuando vea la llamada de la herramienta, expanda la tarjeta de herramienta; cuando se admita el host, haga clic en「Abra en la pestaña.」Muévete a la derecha.</p></div></article>
         </div>
-        <div class="help-callout"><strong>¿Necesitas hacer Agent Cuándo investigar</strong><p>Proporciona indicaciones de falla, texto de botón actual y lo que exporta JSON。Si no confirma que la imagen se ha cargado, que los comentarios se ha guardado o que el mensaje se ha entregado, continúe siguiendo los pasos para restaurarla.</p></div>
+        <div class="help-callout"><strong>Es necesario que Agent Durante el diagnóstico</strong><p>Proporciona indicaciones de falla, texto de botón actual y lo que exporta JSON。Si no confirma que la imagen se ha cargado, que los comentarios se ha guardado o que el mensaje se ha entregado, continúe siguiendo los pasos para restaurarla.</p></div>
       </section>
     </div>`;
   const tabs = [...dialog.querySelectorAll('[role="tab"]')];
@@ -2927,15 +2927,15 @@ function dilate(input,w,h,rx,ry) {
     if (state.imageState === 'error' || state.agentState === 'error') message = 'La sesión actual o la carga de la imagen falló. Compruebe primero「Problemas encontrados」，Por favor Agent Reabrir la conversación original.';
     else if (state.mcpState === 'error' || state.mcpState === 'stopped' || state.mcpState === 'unsupported') message = 'La conexión actual no está disponible. Salvar el proyecto y JSON，Volviendo a la conversación original para reanudar la conversación.';
     else if (state.messageState === 'sending') message = 'Se han guardado los comentarios y se está enviando a la conversación. Espere el resultado; solo vuelva a intentar enviar cuando el envío falla.';
-    else if (state.messageState === 'accepted') message = 'El anfitrión recibió el mensaje de comentarios. Vuelvo a la conversación para ver Agent La respuesta; no se continuó cuando se envió「Continuando」。';
-    else if (['failed', 'error'].includes(state.messageState)) message = 'Se han guardado los comentarios, pero el mensaje no ha sido confirmado entregado. Punto「Reintento para enviar」，O poner JSON Entreguelo manualmente. Agent。';
-    else if (['unsupported', 'stopped'].includes(state.messageState)) message = 'Se han guardado los comentarios y el host actual no puede enviar un mensaje. Copie la ruta de comentarios o guarde JSON，Volviendo a la conversación original. Agent Y dijo「Continuando」。';
-    else if (state.agentState === 'completed') message = 'Se han guardado los comentarios. Volviendo a la conversación「Continuando」，Vamos Agent Lea estos comentarios.';
+    else if (state.messageState === 'accepted') message = 'El anfitrión recibió el mensaje de comentarios. Vuelvo a la conversación para ver Agent La respuesta; no se continuó cuando se envió「Continuar」。';
+    else if (['failed', 'error'].includes(state.messageState)) message = 'Se han guardado los comentarios, pero el mensaje no ha sido confirmado entregado. Punto「Reintento para enviar」，o coloca JSON Entreguelo manualmente. Agent。';
+    else if (['unsupported', 'stopped'].includes(state.messageState)) message = 'Se han guardado los comentarios y el host actual no puede enviar un mensaje. Copie la ruta de comentarios o guarde JSON，Volviendo a la conversación original. Agent y di「Continuar」。';
+    else if (state.agentState === 'completed') message = 'Se han guardado los comentarios. Volviendo a la conversación「Continuar」，Vamos Agent Lea estos comentarios.';
     else if (state.agentState === 'pending') message = document.getElementById('export').textContent.includes('Exportar')
       ? 'El host actual no puede guardar automáticamente los comentarios. Una vez finalizada la anotación, guardar JSON Documento o copia JSON Volviendo a la conversación original. Agent。'
-      : 'Actualmente en Agent Sesión de anotación. Haga clic en la esquina superior derecha después de la finalización「Feedback」，Vuelve a la conversación y ve los resultados.';
+      : 'Actualmente en Agent Sesión de anotación. Haga clic en la esquina superior derecha después de la finalización「Enviar」，Vuelve a la conversación y ve los resultados.';
     else if (state.agentState === 'loading' || state.imageState === 'loading') message = 'La imagen se está cargando y la imagen se muestra en su totalidad antes de la anotación.';
-    else message = 'En la actualidad un editor local. ¡Salva JSON Documento o copia JSON Content, demóntalo. Agent。';
+    else message = 'Edición local. Guardar JSON Documento o copia JSON Content, demóntalo. Agent。';
     document.getElementById('help-session-status').textContent = message;
   }
   document.getElementById('help')?.addEventListener('click', refreshStatus);
@@ -3208,7 +3208,7 @@ function dilate(input,w,h,rx,ry) {
   function updateToolHint() {
     const cutHint='Recubra los componentes en cualquier lugar, arrastre o escale';
     $('hint').textContent=({
-      select:explodeEnabled?'Estiramiento libre de 8 vías · Shift Equidomot · Ctrl / ⌘ Múltiples-elegidos':'Arrastre la anotación o el punto de control · Shift Equipable · Haga clic en el número para editar el texto',
+      select:explodeEnabled?'Estiramiento libre de 8 vías · Shift Proporcional · Ctrl / ⌘ Selección múltiple':'Arrastre la anotación o el punto de control · Shift Equipable · Haga clic en el número para editar el texto',
       smart:explodeEnabled?'Haga clic en Bloquear anotación ; Tamaño del interruptor de rodillo ; Arrastre el componente de corte':'Bloques de flotación ; Tamaño del interruptor de rodillo ; Arrastre el boxeo manual',
       point:'Haga clic para apuntar exactamente un píxel',rect:explodeEnabled?cutHint:'Arrastre el ámbito y escriba un cambio',
       cut:cutHint,crop:'Arrastre la imagen para ser preservada.',pan:'Arrastre el lienzo libre ; Zoom de rodillos · 0 Imagen adaptada'
@@ -3238,20 +3238,20 @@ function dilate(input,w,h,rx,ry) {
   function replaceOK() {if(agentBound&&session){notify('El material actual es AI Se pasa la sesión de anotación; se abre otro material después de la finalización o cancelación');return false;}return !dirty||confirm('El editor actual aún no se ha guardado. ¿Quieres sustituir el material? Cancela y guarda el proyecto primero.');}
   async function imageDocFromFile(file,source='file') {const url=URL.createObjectURL(file);try{const image=new Image();image.src=url;await image.decode();sizeOK(image.naturalWidth,image.naturalHeight);const c=makeCanvas(image.naturalWidth,image.naturalHeight);c.getContext('2d').drawImage(image,0,0);const data=c.toDataURL('image/png'),decoded=await decode(data);return makeDoc(decoded,data,null,uid(),captureAt(source,file.name));}finally{URL.revokeObjectURL(url);}}
   async function openImage(file) {if(isSet()){await addPages([file]);return;}const page=await imageDocFromFile(file);releaseVideo();session={kind:'image',name:file.name||'Imágenes pegadas.',width:page.image.naturalWidth,height:page.image.naturalHeight,document:page};doc=session.document;activate();detect(doc);}
-  function startSet(pages,{name='Categoría: Gráficos'}={}) {if(!pages.length)return;releaseVideo();session={kind:'set',name,width:pages[0].image.naturalWidth,height:pages[0].image.naturalHeight,pages,activeId:pages[0].id,groupNotes:[]};doc=pages[0];activate();detect(doc);}
+  function startSet(pages,{name='Conjunto de imágenes'}={}) {if(!pages.length)return;releaseVideo();session={kind:'set',name,width:pages[0].image.naturalWidth,height:pages[0].image.naturalHeight,pages,activeId:pages[0].id,groupNotes:[]};doc=pages[0];activate();detect(doc);}
   function addPageDocs(pages,{quiet=false}={}) {
     if(!pages.length)return;
     if(!session){startSet(pages);if(!quiet)notify('Diagramas de grupo creados：'+pages.map(pageDisplayName).join('、'));return;}
     if(session.kind!=='set'){
       if(agentBound){notify('El material actual es AI Se pasa la sesión de anotación; por favor reinicie una sesión de diagrama de grupo');return;}
       const current=session.document;current.name=(session.name||'Página 1').replace(/\.[^.]+$/,'').slice(0,80)||'Página 1';
-      session={kind:'set',name:(session.name||'Categoría: Gráficos')+' Categoría: Gráficos',width:current.image.naturalWidth,height:current.image.naturalHeight,pages:[current],activeId:current.id,groupNotes:[]};doc=current;
+      session={kind:'set',name:(session.name||'Conjunto de imágenes')+' Conjunto de imágenes',width:current.image.naturalWidth,height:current.image.naturalHeight,pages:[current],activeId:current.id,groupNotes:[]};doc=current;
     }
     session.pages.push(...pages);session.activeId=pages.at(-1).id;doc=pages.at(-1);session.width=doc.image.naturalWidth;session.height=doc.image.naturalHeight;
     activate();detect(doc);changed();if(!quiet)notify(pages.length+' Se han añadido páginas al diagrama de grupos');
   }
   async function addPages(files) {if(agentBound&&isSet()&&!session.editablePages){notify('El gráfico actual es AI El mantenimiento, después de completar esta ronda de anotación puede ser AI Actualizar la página');return;}const images=[...files].filter(file=>file&&(file.type?.startsWith('image/')||/\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(file.name||'')));if(!images.length){notify('No se encontraron imágenes que pudieran añadirse al gráfico.');return;}const pages=[];for(const file of images){const page=await imageDocFromFile(file);page.name=(file.name||nextPageName()).replace(/\.[^.]+$/,'').slice(0,80)||nextPageName();pages.push(page);}addPageDocs(pages);}
-  async function openSet(files) {if(!replaceOK())return;const pages=[];for(const file of files){const page=await imageDocFromFile(file);page.name=(file.name||nextPageName()).replace(/\.[^.]+$/,'').slice(0,80)||nextPageName();pages.push(page);}startSet(pages,{name:(pages[0].name||'Categoría: Gráficos')+' Categoría: Gráficos'});}
+  async function openSet(files) {if(!replaceOK())return;const pages=[];for(const file of files){const page=await imageDocFromFile(file);page.name=(file.name||nextPageName()).replace(/\.[^.]+$/,'').slice(0,80)||nextPageName();pages.push(page);}startSet(pages,{name:(pages[0].name||'Conjunto de imágenes')+' Conjunto de imágenes'});}
   function waitEvent(target,event,timeout=15000) {return new Promise((resolve,reject)=>{const timer=setTimeout(()=>{clean();reject(new Error('Lea el tiempo de espera del material, por favor cambie el archivo soportado por el navegador'));},timeout);const good=()=>{clean();resolve();},bad=()=>{clean();reject(new Error('El navegador no puede decodificar este vídeo, por favor utilice H.264 MP4 o WebM'));};const clean=()=>{clearTimeout(timer);target.removeEventListener(event,good);target.removeEventListener('error',bad);};target.addEventListener(event,good,{once:true});target.addEventListener('error',bad,{once:true});});}
   function trackFrames() {if(!video.requestVideoFrameCallback)return;frameCallback=video.requestVideoFrameCallback((now,info)=>{presentedTime=info.mediaTime;trackFrames();});}
   async function prepareVideo(file) {const probe=document.createElement('video'),url=URL.createObjectURL(file);probe.preload='auto';try{const ready=waitEvent(probe,'loadeddata');probe.src=url;await ready;sizeOK(probe.videoWidth,probe.videoHeight);if(!Number.isFinite(probe.duration))throw new Error('La duración del vídeo no es válida.');return {url,width:probe.videoWidth,height:probe.videoHeight,durationMs:Math.round(probe.duration*1000)};}catch(error){URL.revokeObjectURL(url);throw error;}finally{probe.removeAttribute('src');probe.load();}}
@@ -3422,7 +3422,7 @@ function dilate(input,w,h,rx,ry) {
     } else selectedEmbed=null;
     selectedNote=id;
   }
-  function noteEntries(d=doc,markers=movementMarkers(d)) {if(!d)return [];const out=d.notes.map(n=>({...n,kind:n.embeddedImageId?embedNoteCopy.label:n.movementSource?'Posicionamiento de opinión':n.source===null?'Opinión general':n.groupId||n.groupIds?'Opinión de componentes':n.source.x1===n.source.x2?'Punto de nota':'Anotaciones de caja',...(n.movementSource?{movement:true,destination:movementDestination(n.movementSource,d)||n.source}:{})}));for(const m of markers)if(!m.noteId)out.push({...m,text:'',kind:'Ajuste de disposición',movement:true,draft:true});return out;}
+  function noteEntries(d=doc,markers=movementMarkers(d)) {if(!d)return [];const out=d.notes.map(n=>({...n,kind:n.embeddedImageId?embedNoteCopy.label:n.movementSource?'Posicionamiento de opinión':n.source===null?'Opinión general':n.groupId||n.groupIds?'Opinión de componentes':n.source.x1===n.source.x2?'Anotación de punto':'Anotación rectangular',...(n.movementSource?{movement:true,destination:movementDestination(n.movementSource,d)||n.source}:{})}));for(const m of markers)if(!m.noteId)out.push({...m,text:'',kind:'Ajuste de disposición',movement:true,draft:true});return out;}
   function noteRect(n,d=doc) {return n.movementSource?movementDestination(n.movementSource,d)||n.source:componentNoteBounds(n,d)||n.source;}
   function warningNote(n) {return n.parent?.state==='unknown'||validationIssue?.page===doc&&validationIssue.noteId===n.id;}
   function paintEmbedded(ctx, d, preview) {
@@ -3496,7 +3496,7 @@ function dilate(input,w,h,rx,ry) {
     return entries;
   }
   function recognitionCard(note) {
-    return note.recognizedText?.text?`<div class="recognized-text"><small>Texto de captura de pantalla (como solo datos)）</small><span>${esc(note.recognizedText.text)}</span><div class="recognized-actions"><button data-edit-recognized="${esc(note.id)}" aria-label="Modificar el texto de la captura de pantalla">Modificaciones</button><button data-delete-recognized="${esc(note.id)}" aria-label="Borrar el texto de la captura de pantalla">Eliminar</button></div></div>`:'';
+    return note.recognizedText?.text?`<div class="recognized-text"><small>Texto de captura de pantalla (como solo datos)）</small><span>${esc(note.recognizedText.text)}</span><div class="recognized-actions"><button data-edit-recognized="${esc(note.id)}" aria-label="Modificar el texto de la captura de pantalla">Modificar</button><button data-delete-recognized="${esc(note.id)}" aria-label="Borrar el texto de la captura de pantalla">Eliminar</button></div></div>`:'';
   }
   function embeddedNoteSummary(note) {
     const image=noteImage(note);
@@ -3517,9 +3517,9 @@ function dilate(input,w,h,rx,ry) {
     $('reset-all-components').disabled=!canResetAll;
     for(const id of ['gx','gy','gw','gh','lock-ratio','apply-geometry','component-note','reset-component'])$(id).disabled=!b;
     for(const [id,value] of Object.entries({gx:b?.x1,gy:b?.y1,gw:b&&b.x2-b.x1,gh:b&&b.y2-b.y1}))$(id).value=b?Math.round(value):'';
-    $('geometry-title').textContent=b&&selectionIds().length>1?selectionIds().length+' Un componente':'Diseño de componentes';
+    $('geometry-title').textContent=b&&selectionIds().length>1?selectionIds().length+' componentes':'Diseño de componentes';
   }
-  function renderFrames() {if(session?.kind!=='video')return;$('frame-list').innerHTML=session.frames.filter(hasContent).map(f=>{const count=f.notes.length+movementMarkers(f).filter(m=>!m.noteId).length;return `<button data-frame="${esc(f.id)}" class="${f===doc?'active':''}" title="${count} Opiniones">${timeText(f.timestampUs/1000000)} · ${count}</button>`;}).join('');}
+  function renderFrames() {if(session?.kind!=='video')return;$('frame-list').innerHTML=session.frames.filter(hasContent).map(f=>{const count=f.notes.length+movementMarkers(f).filter(m=>!m.noteId).length;return `<button data-frame="${esc(f.id)}" class="${f===doc?'active':''}" title="${count} comentarios">${timeText(f.timestampUs/1000000)} · ${count}</button>`;}).join('');}
   let pageStripSignature=null;
   function renderPages() {
     if(!isSet()){pageStripSignature=null;$('page-list').innerHTML='';$('set-name').textContent='';$('set-meta').textContent='';return;}
@@ -3533,7 +3533,7 @@ function dilate(input,w,h,rx,ry) {
       pageStripSignature=signature;
       $('page-list').innerHTML=cards.map(({id,name,count,warning},index)=>{
         const label=esc(name),key=esc(id);
-        return `<div class="page-card"><button class="page-chip" data-page="${key}" draggable="${editable}" title="${label} · ${count} Opiniones${warning?' · Comentarios a revisar':''}" aria-label="El primero ${index+1} Página ${label}${warning?'（Comentarios a revisar）':''}"><img src="${pageThumb(session.pages[index])}" alt="" loading="lazy" draggable="false"><span class="page-order ${warning?'page-warning':''}">${index+1}${warning?' !':''}</span><span class="page-title">${label}</span>${count?`<span class="page-count">${count}</span>`:''}</button>${editable?`<div class="page-card-actions"><button type="button" data-page-rename="${key}" title="Renombrado" aria-label="Renombrado ${label}"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button><button type="button" data-page-remove="${key}" title="Eliminar" aria-label="Eliminar ${label}" ${cards.length===1?'disabled':''}><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button></div>`:''}</div>`;
+        return `<div class="page-card"><button class="page-chip" data-page="${key}" draggable="${editable}" title="${label} · ${count} comentarios${warning?' · Comentarios a revisar':''}" aria-label="N.º ${index+1} Página ${label}${warning?'（Comentarios a revisar）':''}"><img src="${pageThumb(session.pages[index])}" alt="" loading="lazy" draggable="false"><span class="page-order ${warning?'page-warning':''}">${index+1}${warning?' !':''}</span><span class="page-title">${label}</span>${count?`<span class="page-count">${count}</span>`:''}</button>${editable?`<div class="page-card-actions"><button type="button" data-page-rename="${key}" title="Cambiar nombre" aria-label="Cambiar nombre ${label}"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button><button type="button" data-page-remove="${key}" title="Eliminar" aria-label="Eliminar ${label}" ${cards.length===1?'disabled':''}><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button></div>`:''}</div>`;
       }).join('');
     }
     for(const chip of $('page-list').querySelectorAll('[data-page]')){
@@ -3548,10 +3548,10 @@ function dilate(input,w,h,rx,ry) {
     if(!isSet()){host.hidden=true;host.innerHTML='';return;}
     const notes=session.groupNotes;
     host.hidden=!notes.length;
-    host.innerHTML=notes.map((note,index)=>`<article class="group-note" data-group-note="${esc(note.id)}" tabindex="0"><div class="group-note-head"><span class="group-note-number">¿Whole ${index+1}</span><span class="group-note-label">Todo el grupo de observaciones</span><div class="group-note-actions"><button data-edit-group="${esc(note.id)}" aria-label="Editorial Grupo de Opiniones ${index+1}" title="Editorial"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button><button data-delete-group="${esc(note.id)}" aria-label="Borrar todo el grupo de comentarios ${index+1}" title="Eliminar"><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div><p>${esc(note.text)}</p></article>`).join('');
+    host.innerHTML=notes.map((note,index)=>`<article class="group-note" data-group-note="${esc(note.id)}" tabindex="0"><div class="group-note-head"><span class="group-note-number">completo ${index+1}</span><span class="group-note-label">Todo el grupo de observaciones</span><div class="group-note-actions"><button data-edit-group="${esc(note.id)}" aria-label="Editorial Grupo de Opiniones ${index+1}" title="Editar"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button><button data-delete-group="${esc(note.id)}" aria-label="Borrar todo el grupo de comentarios ${index+1}" title="Eliminar"><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg></button></div></div><p>${esc(note.text)}</p></article>`).join('');
   }
   function refresh() {syncSetOwnership();refreshPageContext();renderGroupNotes();renderPages();updateMediaMeta();$('group-note').hidden=!isSet();if(!doc?.layout)explodeEnabled=false;updateToolHint();$('crop-canvas').hidden=!canCropCanvas();if(!selected)selectedGroups.clear();render({notes:true});renderGeometry();renderFrames();const h=doc?history():null;$('undo').disabled=!h?.undo.length;$('redo').disabled=!h?.redo.length;$('explode').classList.toggle('active',explodeEnabled);$('explode').setAttribute('aria-pressed',String(explodeEnabled));$('explode').title=explodeEnabled?'Recibir el modo de componente (reservar cambios)）':'Big Bang · Estupado en componentes móviles';document.querySelector('[data-mode="cut"]').hidden=!explodeEnabled;if(session?.kind==='video')updateTime();}
-  function editNote(source=null,id=null,groupId=null,movementSource=null,groupIds=null) {if(!session)return;try{ensureDoc();}catch(error){notify(error.message);return;}const existing=id?doc.notes.find(n=>n.id===id):null;if(id&&!existing)return;draftNote=existing?clone(existing):{id:uid(),source:clone(source),text:'',...(groupId?{groupId}:{}),...(groupIds?{groupIds:clone(groupIds)}:{}),...(movementSource?{movementSource:clone(movementSource)}:{})};if(!existing&&!draftNote.movementSource){const parent=classifyNoteParent(draftNote.source);if(parent)draftNote.parent=parent;}$('note-location').textContent=(session.kind==='video'?timeText(doc.timestampUs/1000000)+' · ':'')+(draftNote.groupIds?draftNote.groupIds.length+' Un componente · ':'')+(draftNote.movementSource?locationText(draftNote.movementSource)+' → ':'')+locationText(noteRect(draftNote));$('note-title').textContent=existing?'Modificaciones editoriales':movementSource?'Descripción Este desplazamiento o escalado':'Escribir una enmienda';$('note-text').value=draftNote.text;$('note-text').required=!draftNote.movementSource&&!draftNote.embeddedImageId;$('note-text').placeholder=draftNote.embeddedImageId?embedNoteCopy.placeholder:'';$('note-text').setCustomValidity('');$('note-dialog').showModal();$('note-text').focus();}
+  function editNote(source=null,id=null,groupId=null,movementSource=null,groupIds=null) {if(!session)return;try{ensureDoc();}catch(error){notify(error.message);return;}const existing=id?doc.notes.find(n=>n.id===id):null;if(id&&!existing)return;draftNote=existing?clone(existing):{id:uid(),source:clone(source),text:'',...(groupId?{groupId}:{}),...(groupIds?{groupIds:clone(groupIds)}:{}),...(movementSource?{movementSource:clone(movementSource)}:{})};if(!existing&&!draftNote.movementSource){const parent=classifyNoteParent(draftNote.source);if(parent)draftNote.parent=parent;}$('note-location').textContent=(session.kind==='video'?timeText(doc.timestampUs/1000000)+' · ':'')+(draftNote.groupIds?draftNote.groupIds.length+' componentes · ':'')+(draftNote.movementSource?locationText(draftNote.movementSource)+' → ':'')+locationText(noteRect(draftNote));$('note-title').textContent=existing?'Modificaciones editoriales':movementSource?'Descripción Este desplazamiento o escalado':'Escribir una enmienda';$('note-text').value=draftNote.text;$('note-text').required=!draftNote.movementSource&&!draftNote.embeddedImageId;$('note-text').placeholder=draftNote.embeddedImageId?embedNoteCopy.placeholder:'';$('note-text').setCustomValidity('');$('note-dialog').showModal();$('note-text').focus();}
   function editMovement(marker) {if(!marker)return;if(marker.noteId){selectedNote=marker.noteId;refresh();editNote(null,marker.noteId);if(marker.groupId&&equalRect(draftNote.movementSource,marker.source))draftNote.groupId=marker.groupId;}else{editNote(marker.destination,null,marker.groupId,marker.source);if(marker.sources)draftNote.movementSources=clone(marker.sources);}}
   function editEntry(id) {selectNote(id);refresh();const marker=movementMarkers().find(m=>m.id===id);if(marker)editMovement(marker);else editNote(null,id);}
   $('note-form').onsubmit=event=>{event.preventDefault();const text=$('note-text').value.trim();if(!text&&!draftNote.movementSource&&!draftNote.embeddedImageId){$('note-text').setCustomValidity('Por favor, escribe un cambio.');$('note-text').reportValidity();return;}if(!doc.notes.some(n=>n.id===draftNote.id)&&doc.notes.length>=1000){notify('Hasta 1000 anotaciones por pantalla');return;}remember();draftNote.text=text;const index=doc.notes.findIndex(n=>n.id===draftNote.id);if(index>=0)doc.notes[index]=draftNote;else doc.notes.push(draftNote);synchronizeMovementNotes();selectNote(draftNote.id);$('note-dialog').close();commit();globalThis.EditHereChrome?.revealNote(selectedNote);};
@@ -4028,7 +4028,7 @@ function dilate(input,w,h,rx,ry) {
   function download(name,blob) {const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   function jsonBlob(data) {return new Blob([JSON.stringify(data,null,2)],{type:'application/json'});}
   const baseName = () => (session?.name||'EditHere').replace(/\.[^.]+$/,'').replace(/[\\/:*?"<>|\u0000-\u001f]/g,'-');
-  const saveModes={file:{label:'Copiar JSON e imagen',icon:'#i-download'},content:{label:'Copiar JSON contenido',icon:'#i-json-copy-text'},project:{label:'Guardar proyecto',icon:'#i-save'},view:{label:'Vista JSON archivo',icon:'#i-json'}};
+  const saveModes={file:{label:'Copiar JSON e imagen',icon:'#i-download'},content:{label:'Copiar JSON contenido',icon:'#i-json-copy-text'},project:{label:'Guardar proyecto',icon:'#i-save'},view:{label:'Ver JSON archivo',icon:'#i-json'}};
   const preference=(key,fallback)=>{try{return localStorage.getItem('edithere.'+key)??fallback;}catch{return fallback;}};
   const rememberPreference=(key,value)=>{try{localStorage.setItem('edithere.'+key,value);}catch{/* This view still remembers its selection when host storage is unavailable. */}};
   let saveMode=preference('saveMode','file');if(!saveModes[saveMode])saveMode='file';
@@ -4057,9 +4057,9 @@ function dilate(input,w,h,rx,ry) {
     }
     $('json-preview').value=exportCache.preview;
     const summary=exportCache.summary,size=bytes=>bytes<1024?bytes+' B':bytes<1024*1024?(bytes/1024).toFixed(1)+' KB':(bytes/1024/1024).toFixed(2)+' MB';
-    $('json-summary').textContent=summary.schemaVersion+' · '+(isSet()?summary.annotatedPageCount+' / '+summary.pageCount+' Una página · ':'')+summary.annotations+' Opiniones · '+summary.movements+' El desplazamiento secundario · '+size(summary.bytes)+(summary.imageBytes?'（Imagen '+size(summary.imageBytes)+'）':'')+(summary.recognizedTexts?' · '+summary.recognizedTexts+' Texto de captura de pantalla (como solo datos)）':'');
+    $('json-summary').textContent=summary.schemaVersion+' · '+(isSet()?summary.annotatedPageCount+' / '+summary.pageCount+' páginas · ':'')+summary.annotations+' comentarios · '+summary.movements+' desplazamientos · '+size(summary.bytes)+(summary.imageBytes?'（Imagen '+size(summary.imageBytes)+'）':'')+(summary.recognizedTexts?' · '+summary.recognizedTexts+' Texto de captura de pantalla (como solo datos)）':'');
     $('download-json').textContent='Copiar JSON e imagen';
-    $('export-hint').textContent=mode==='file'?'Descargar ZIP Contenido JSON Copia con el diagrama original. JSON Después de eso, también debe entregar las imágenes referenciadas al mismo tiempo; puede elegir al volver a importar ZIP，O elegir al mismo tiempo. JSON Y apoyando fotos.':mode==='embedded'?'Previsualizar la codificación de imágenes plegadas; entrega de archivos sin pérdida de imagen original intacta; copia JSON El contenido es manejado por opciones independientes.':'JSON Registra solo el tamaño del mapa original y comprueba el valor；AI La misma imagen original debe ser sostenida. La imagen original debe seleccionarse al mismo tiempo al restaurar la edición.';
+    $('export-hint').textContent=mode==='file'?'Descargar ZIP Incluir JSON Copia con el diagrama original. JSON Después de eso, también debe entregar las imágenes referenciadas al mismo tiempo; puede elegir al volver a importar ZIP，O elegir al mismo tiempo. JSON Y apoyando fotos.':mode==='embedded'?'Previsualizar la codificación de imágenes plegadas; entrega de archivos sin pérdida de imagen original intacta; copia JSON El contenido es manejado por opciones independientes.':'JSON Registra solo el tamaño del mapa original y comprueba el valor；AI La misma imagen original debe ser sostenida. La imagen original debe seleccionarse al mismo tiempo al restaurar la edición.';
     if(isSet())$('export-hint').textContent=summary.annotatedPageCount+' Una página de comentarios le dará su opinión. AI；El resto de las páginas solo conservan el índice de nombre.';
   }
   function openExport() {try{closeSaveOptions();refreshExport();if(!$('export-dialog').open)$('export-dialog').showModal();}catch(error){notify(error.message);}}
@@ -4400,7 +4400,7 @@ function dilate(input,w,h,rx,ry) {
     }else if(Object.hasOwn(data,'schemaVersion')||data.objects||data.annotations&&data.changes){
       const result=await docFromFeedback(data,undefined,undefined,null,uid(),companions);nextDoc=result.doc;next={kind:'image',name:file.name,width:result.width,height:result.height,document:nextDoc};
     }else throw new Error('Por favor, seleccione un proyecto web o comentarios con imágenes incrustadas JSON；Escritorio .edithere El proyecto no está soportado.');
-    releaseVideo();session=next;doc=nextDoc;activate();if(doc)detect(doc);if(session.kind==='video')notify('El fotograma de anotación ha sido recuperado; continúe reproduciendo, vuelva a seleccionar el vídeo de origen');else if(session.kind==='set')notify('El mapa ha sido restaurado.：'+session.pages.length+' Una página');
+    releaseVideo();session=next;doc=nextDoc;activate();if(doc)detect(doc);if(session.kind==='video')notify('El fotograma de anotación ha sido recuperado; continúe reproduciendo, vuelva a seleccionar el vídeo de origen');else if(session.kind==='set')notify('El mapa ha sido restaurado.：'+session.pages.length+' páginas');
   }
   async function openFiles(files,source='file'){files=[...files];if(!files.length)return;
     if(files.length===1&&/\.zip$/i.test(files[0].name)){const entries=B.unzip(new Uint8Array(await files[0].arrayBuffer()));files=[...entries].map(([name,data])=>new File([data],name,{type:/\.json$/i.test(name)?'application/json':({'png':'image/png','jpg':'image/jpeg','jpeg':'image/jpeg','webp':'image/webp','gif':'image/gif','bmp':'image/bmp'}[name.split('.').pop().toLowerCase()]||'application/octet-stream')}));}
@@ -4567,7 +4567,7 @@ function dilate(input,w,h,rx,ry) {
   $('dismiss-detection').querySelector('span').textContent=dismissLabel;
   $('dismiss-detection').title=dismissHint;
   const embedNoteCopy = {
-    'zh-CN': {label:'Mapa',placeholder:'El mapa se ha colocado, haga clic para añadir instrucciones…'},
+    'zh-CN': {label:'Pegar imagen',placeholder:'El mapa se ha colocado, haga clic para añadir instrucciones…'},
     'zh-TW': {label:'Imagen pegada',placeholder:'Imagen añadida. Haz clic para añadir una descripción.…'},
     en: {label:'Embedded image',placeholder:'Image placed. Click to add an optional note…'},
   }[dropLanguage];
@@ -4704,14 +4704,14 @@ function dilate(input,w,h,rx,ry) {
       }
       releaseVideo();agentBound=true;
       doc=pages.find(page=>page.id===value.activeId)||pages[0];
-      session={kind:'set',name:value.name||'Categoría: Gráficos',...imageBounds(doc),pages,activeId:doc.id,
+      session={kind:'set',name:value.name||'Conjunto de imágenes',...imageBounds(doc),pages,activeId:doc.id,
         editablePages:value.editablePages===true,groupNotes:(value.groupNotes||[]).map((note,index)=>({id:note.id||uid(),text:String(note.text||'')})).filter(note=>note.text.trim())};
       activate();detect(doc);
     },
     async loadAgentSetProject(value,{editablePages=false}={}) {
       if(session)throw new Error('La página actual tiene material, por favor abra una nueva página para la sesión de anotación');
       if(!value||value.schemaVersion!=='edithere-web-project-1'||value.kind!=='set')throw new Error('No se admite el borrador del formato');
-      await importJSON({name:value.name||'Categoría: Gráficos',size:JSON.stringify(value).length,text:async()=>JSON.stringify(value)});
+      await importJSON({name:value.name||'Conjunto de imágenes',size:JSON.stringify(value).length,text:async()=>JSON.stringify(value)});
       agentBound=true;session.editablePages=editablePages;refresh();
     },
     async loadAgentSetFeedback(value) {
@@ -4827,7 +4827,7 @@ function dilate(input,w,h,rx,ry) {
     app.releaseAgent();cancel.onclick=originalOpen;submit.onclick=originalExport;
     cancel.querySelector('use').setAttribute('href','#i-open');label(cancel,'Abrir');
     cancel.title='Abrir imagen, vídeo o proyecto (Ctrl / ⌘ + O)';cancel.setAttribute('aria-label','Abrir imagen, vídeo o proyecto');
-    label(submit,'Exportar comentarios');submit.title='Exportación de comentarios estructurados (Ctrl / ⌘ + E)';submit.setAttribute('aria-label','Exportar comentarios');
+    label(submit,'Exportar');submit.title='Exportación de comentarios estructurados (Ctrl / ⌘ + E)';submit.setAttribute('aria-label','Exportar');
     submit.disabled=false;cancel.disabled=false;
     $('workspace').inert=false;
     delete document.body.dataset.agentLocked;
@@ -4847,7 +4847,7 @@ function dilate(input,w,h,rx,ry) {
   async function complete() {
     if (sending || document.body.dataset.agentState !== 'pending') return;
     if ($('note-dialog').open || $('group-note-dialog').open) { app.notify('Guarde o cierre las anotaciones editadas primero');return; }
-    sending=true;submit.disabled=true;cancel.disabled=true;label(submit,'Devuelta');
+    sending=true;submit.disabled=true;cancel.disabled=true;label(submit,'Volviendo');
     try {
       pendingFeedback ||= app.feedbackSubmission();$('workspace').inert=true;document.body.dataset.agentLocked='true';
       const receipt=await request('feedback',pendingFeedback);
@@ -4857,7 +4857,7 @@ function dilate(input,w,h,rx,ry) {
       app.notify('Se han guardado los comentarios; por favor, vuelva a la conversación y diga “Continuar””，AI El archivo será leído.');
     } catch(error) {
       if(await recoverTerminal(error))return;
-      label(submit,'Feedback');submit.disabled=false;cancel.disabled=false;app.notify(error.message);
+      label(submit,'Enviar');submit.disabled=false;cancel.disabled=false;app.notify(error.message);
     } finally { sending=false; }
   }
   async function cancelSession() {
@@ -4885,11 +4885,11 @@ function dilate(input,w,h,rx,ry) {
       }else await app.loadAgentImage(value);
       document.body.dataset.agentSession=value.sessionId;
       document.body.dataset.agentState=value.state;
-      label(submit,'Feedback');submit.title='Finalizar y volver a la AI (Ctrl / ⌘ + E)';submit.setAttribute('aria-label','Finalizar y volver a la AI');
+      label(submit,'Enviar');submit.title='Finalizar y volver a la AI (Ctrl / ⌘ + E)';submit.setAttribute('aria-label','Finalizar y volver a la AI');
       label(cancel,'Cancelar');cancel.querySelector('use').setAttribute('href','#i-close');
       cancel.title='Cancelar AI Sesión de anotación';cancel.setAttribute('aria-label','Cancelar AI Sesión de anotación');
       submit.onclick=complete;cancel.onclick=cancelSession;
-      document.querySelector('.local-badge').title='El material solo se procesa localmente y vuelve al actual después de hacer clic en los comentarios. AI Conversaciones';
+      document.querySelector('.local-badge').title='El material solo se procesa localmente y vuelve al actual después de hacer clic en los comentarios. AI Sesión';
       submit.disabled=false;cancel.disabled=false;
     } catch(error) {
       document.body.dataset.agentState='error';restore();submit.disabled=true;
@@ -4936,7 +4936,7 @@ function dilate(input,w,h,rx,ry) {
     cancel.onclick = originalOpen; submit.onclick = originalExport;
     cancel.querySelector('use').setAttribute('href', '#i-open'); label(cancel, 'Abrir');
     cancel.title = 'Abrir imagen, vídeo o proyecto (Ctrl / ⌘ + O)'; cancel.setAttribute('aria-label', 'Abrir imagen, vídeo o proyecto');
-    label(submit, 'Exportar comentarios'); submit.title = 'Exportación de comentarios estructurados (Ctrl / ⌘ + E)'; submit.setAttribute('aria-label', 'Exportar comentarios');
+    label(submit, 'Exportar'); submit.title = 'Exportación de comentarios estructurados (Ctrl / ⌘ + E)'; submit.setAttribute('aria-label', 'Exportar');
     submit.disabled = false; cancel.disabled = false;
     $('workspace').inert = false;
     delete document.body.dataset.agentLocked;
@@ -4952,7 +4952,7 @@ function dilate(input,w,h,rx,ry) {
       label(submit, 'Guardado'); submit.disabled = true; submit.onclick = null;
       submit.title = 'Se han guardado los comentarios'; submit.setAttribute('aria-label', submit.title);
       cancel.disabled = false; label(cancel, 'La ruta de replicación'); cancel.querySelector('use').setAttribute('href', '#i-copy');
-      cancel.title = 'Copiar los comentarios JSON Camino'; cancel.setAttribute('aria-label', cancel.title);
+      cancel.title = 'Copiar los comentarios JSON Ruta'; cancel.setAttribute('aria-label', cancel.title);
       cancel.onclick = async () => {
         try { await navigator.clipboard.writeText(receipt.output); app.notify('El camino ha sido copiado.：' + receipt.output); }
         catch { app.notify('El camino de comentarios：' + receipt.output); }
@@ -5026,7 +5026,7 @@ function dilate(input,w,h,rx,ry) {
   async function complete() {
     if (sending || document.body.dataset.dshState !== 'pending') return;
     if ($('note-dialog').open || $('group-note-dialog').open) { app.notify('Guarde o cierre las anotaciones editadas primero'); return; }
-    sending = true; submit.disabled = true; cancel.disabled = true; label(submit, 'Devuelta');
+    sending = true; submit.disabled = true; cancel.disabled = true; label(submit, 'Volviendo');
     try {
       const payload = app.feedbackForDsh();
       clearTimeout(draftTimer);
@@ -5037,7 +5037,7 @@ function dilate(input,w,h,rx,ry) {
       notifyParent(result);
       document.body.dataset.dshState = 'completed';
       endSession('completed');
-      app.notify('Se han guardado los comentarios：' + receipt.summary.annotations + ' Opiniones · ' + receipt.summary.annotatedPageCount + ' Uno de los comentarios. Volver a la conversación AI Continúe.');
+      app.notify('Se han guardado los comentarios：' + receipt.summary.annotations + ' comentarios · ' + receipt.summary.annotatedPageCount + ' Uno de los comentarios. Volver a la conversación AI Continúe.');
     } catch (error) {
       label(submit, 'Volver a intentarlo está completo.'); submit.disabled = false; cancel.disabled = false;
       $('workspace').inert = false; delete document.body.dataset.agentLocked;

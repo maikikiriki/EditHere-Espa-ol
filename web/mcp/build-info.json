@@ -80,9 +80,9 @@
     "shared/embedded-images.css": "26d44a2a0863e14ce8906be065ecdf6f93cd719141d203038c27a9bef6f01b9d",
     "shared/embedded-images.mjs": "9a2e6de4f03c0d00c1c9b26fb02bcb79f2cb6e0f7e1783d75809a862ad894cc3",
     "web/agent-session.cjs": "cdab0db3fef17e1ad55d6697263dffdfa667190387ee4f2c661af5a9fdf8256f",
-    "web/build.cjs": "0acf077287cd30eef51d1679f036d40962b7ac19a5974f8afde15a674e315aeb",
+    "web/build.cjs": "7b762b84b4b3f32001cea81069b7ced052ea2cfbd5fd24a031de7ef1dd8a87f8",
     "web/image-set.cjs": "422769015af8b2804a3a7d03da3fbe64498417a57ddcbc9f1d0d9bd0e6f149d1",
-    "web/localize.cjs": "08d085268135992ae4b0ce36bdf7cc77a42032336951531902db2c4153564536",
+    "web/localize.cjs": "f0cd1e5c4777e8a734d835f5f92a979325cce00478bb7f005798d78a87282353",
     "web/mcp/build.mjs": "524beea344bc562aea5a820d564863d94054cb4dd79a4df5bcc919c59d71eb4e",
     "web/mcp/package-lock.json": "21bb10ea12e2275ac411756c4948b8cb124ea684f3586b704f0d19ab47848cf2",
     "web/mcp/package.json": "4ca49659c74be8efbca3f09e511fb3e5f18b7aa9ba8574e97df943426f2043d8",
@@ -92,7 +92,7 @@
     "web/src/bundle.js": "55db9c2aa41d934e7e9fb7fa1dba19d1d8c3bc66d645527b2e640ba74450c17b",
     "web/src/detector.js": "0eaebc8322da879ac60934888f9b1bc645f0e1b49c7de171102b9674e9b6cf8d",
     "web/src/dsh-bridge.js": "76e04ff8ffdf37f29960a78102bd734b1b3aa7daea990fd7904f7e4137d19581",
-    "web/src/es_ES.json": "93e2eb17746d7bf69d0ec727066d8ec84bd018f28e9cfb1e58a433d3ce2617ad",
+    "web/src/es_ES.json": "74fae16d8a7a9b894c7d2a8c9ef171096c630b17691bb7110bc548d18c5a45d3",
     "web/src/feedback.js": "9bc239ca8a76a9c2e267b69b66ef5ff6e50b45b129ae6707cb555f6555abb802",
     "web/src/help.css": "320279c850481e36cc524fd20494674e2045204c775338e20663bd69982189af",
     "web/src/help.js": "0a8bd875eae82469cb3fcac699c0d0064f53bfe423b932f9c7e3444a82cca90c",
@@ -104,7 +104,7 @@
     "web/src/ui.js": "94185cc3f7e0e6e170b709b82b542d0d6b4bfed2778b8bcd1f3d2ad86ef149e9"
   },
   "artifacts": {
-    "web/EditHere.mcp.html": "ca7cc1d16eee2a6c7a777ddf9e82aeeb6f13068d95d40b323ae21a5780db0aa0",
+    "web/EditHere.mcp.html": "7a443ce71ea2c966e9b54bf1c5e0f5569dd1fd4fd1825e6342646fad28cc8acd",
     "web/mcp/server.bundle.cjs": "d4e44517e9a7f743a29c8aeda8f666ac71887283eef64038986e0ddce500cc44",
     "web/MCP-THIRD-PARTY-NOTICES.md": "507ce6aa295ec02125d556f2f1f7ee64790f79bba46b777e42931ddbfada6692"
   }

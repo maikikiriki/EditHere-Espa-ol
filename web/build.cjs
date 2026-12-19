@@ -45,6 +45,10 @@ for (const [name, file] of [
 }
 for (const [name, file] of [['STYLE', 'style.css'], ['LAYOUT', 'layout.js'], ['IMAGE_FORMAT','image-format.js'], ['EMBEDDED_IMAGES', '../../shared/embedded-images.mjs'], ['FEEDBACK', 'feedback.js'], ['BUNDLE','bundle.js'], ['DETECTOR', 'detector.js'], ['HELP', 'help.js'], ['UI', 'ui.js'], ['APP', 'app.js'], ['AGENT', 'agent.js']]) {
   let source = fs.readFileSync(path.join(dir, 'src', file), 'utf8');
+  // Only validation messages are UI text. Region labels are serialized identifiers.
+  if (name === 'LAYOUT' || name === 'FEEDBACK' || name === 'STYLE') {
+    source = localize.messagesOnly(source);
+  }
   if (['APP', 'UI', 'HELP', 'AGENT'].includes(name)) source = localize(source);
   if (name === 'STYLE') source += ['src/help.css', '../shared/embedded-images.css'].map(file => '\n' + fs.readFileSync(path.join(dir, file), 'utf8')).join('');
   if (name === 'EMBEDDED_IMAGES') source = 'const EditHereEmbeddedImages = (() => {\n' +

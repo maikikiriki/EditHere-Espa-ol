@@ -581,7 +581,7 @@
     <message>
         <location filename="../model.cpp" line="1126"/>
         <source>这些批注无法用旧版原图坐标保存，请使用当前反馈格式</source>
-        <translation>Estas anotaciones no se pueden guardar con coordenadas de fuente-imagen heredadas; utilice el formato de retroalimentación actual</translation>
+        <translation>Estas anotaciones no se pueden guardar con coordenadas de fuente-imagen heredadas; utilice el formato de información de revisión actual</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1199"/>
@@ -624,27 +624,27 @@
         <location filename="../model.cpp" line="1241"/>
         <location filename="../model.cpp" line="1366"/>
         <source>不支持这个反馈版本</source>
-        <translation>Esta versión de retroalimentación no es compatible</translation>
+        <translation>Esta versión de información de revisión no es compatible</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1373"/>
         <source>反馈元数据格式不正确</source>
-        <translation>Los metadatos de retroalimentación no son válidos</translation>
+        <translation>Los metadatos de información de revisión no son válidos</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1378"/>
         <source>反馈工具信息不正确</source>
-        <translation>La información de la herramienta de retroalimentación no es válida</translation>
+        <translation>La información de la herramienta de información de revisión no es válida</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1383"/>
         <source>反馈导出日期必须是带时区的 ISO 8601 日期</source>
-        <translation>La fecha de exportación de retroalimentación debe ser una marca de tiempo ISO 8601 con una zona horaria</translation>
+        <translation>La fecha de exportación de información de revisión debe ser una marca de tiempo ISO 8601 con una zona horaria</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1390"/>
         <source>采集上下文需要当前反馈格式</source>
-        <translation>El contexto de captura requiere el formato de retroalimentación actual</translation>
+        <translation>El contexto de captura requiere el formato de información de revisión actual</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1391"/>
@@ -771,12 +771,12 @@
     <message>
         <location filename="../model.cpp" line="1518"/>
         <source>原图尺寸与反馈不一致</source>
-        <translation>Las dimensiones originales de la imagen no coinciden con la retroalimentación</translation>
+        <translation>Las dimensiones originales de la imagen no coinciden con la información de revisión</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1538"/>
         <source>此反馈未内嵌原图，请同时提供对应原图</source>
-        <translation>Esta retroalimentación no incrusta el original; proporcionar la imagen coincidente</translation>
+        <translation>Esta información de revisión no incrusta el original; proporcionar la imagen coincidente</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1543"/>
@@ -831,7 +831,7 @@
     <message>
         <location filename="../model.cpp" line="1605"/>
         <source>识别文字需要当前区域反馈格式</source>
-        <translation>El texto reconocido requiere el formato de retroalimentación regional actual</translation>
+        <translation>El texto reconocido requiere el formato de información de revisión regional actual</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1612"/>
@@ -968,7 +968,7 @@
     <message>
         <location filename="../model.cpp" line="1898"/>
         <source>大爆炸项目必须包含布局对象</source>
-        <translation>Un proyecto con Explode habilitado debe contener un objeto de diseño.</translation>
+        <translation>Un proyecto con la vista despiezada activada debe contener un objeto de diseño.</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1900"/>
@@ -1036,7 +1036,7 @@
     <message>
         <location filename="../model.cpp" line="1840"/>
         <source>无法读取反馈原图，图片最多 48 MiB</source>
-        <translation>No se pudo leer el original de la retroalimentación; las imágenes están limitadas a 48 MiB</translation>
+        <translation>No se pudo leer el original de la información de revisión; las imágenes están limitadas a 48 MiB</translation>
     </message>
     <message>
         <location filename="../model.cpp" line="1941"/>
@@ -1553,12 +1553,12 @@
     <message>
         <location filename="../settings.cpp" line="194"/>
         <source>反馈临时目录必须是绝对路径。</source>
-        <translation>La carpeta temporal de retroalimentación debe ser una ruta absoluta.</translation>
+        <translation>La carpeta temporal de información de revisión debe ser una ruta absoluta.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="196"/>
         <source>反馈临时目录不能指向一个已有文件。</source>
-        <translation>La carpeta temporal de retroalimentación no puede apuntar a un archivo existente.</translation>
+        <translation>La carpeta temporal de información de revisión no puede apuntar a un archivo existente.</translation>
     </message>
     <message>
         <location filename="../settings.cpp" line="199"/>
@@ -1981,7 +1981,7 @@
     <message>
         <location filename="../videoproject.cpp" line="145"/>
         <source>视频反馈工具或导出日期不正确</source>
-        <translation>El identificador de la herramienta de retroalimentación de vídeo o la fecha de exportación no es válida</translation>
+        <translation>El identificador de la herramienta de información de revisión de vídeo o la fecha de exportación no es válida</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="147"/>
@@ -1997,12 +1997,12 @@
     <message>
         <location filename="../videoproject.cpp" line="161"/>
         <source>视频反馈的帧或批注数量超出限制</source>
-        <translation>El marco de retroalimentación de vídeo o el recuento de anotaciones excede el límite</translation>
+        <translation>El marco de información de revisión de vídeo o el recuento de anotaciones excede el límite</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="164"/>
         <source>视频反馈帧尺寸或总像素超出限制</source>
-        <translation>Las dimensiones del fotograma de retroalimentación de vídeo o el recuento total de píxeles exceden el límite</translation>
+        <translation>Las dimensiones del fotograma de información de revisión de vídeo o el recuento total de píxeles exceden el límite</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="171"/>
@@ -2018,12 +2018,12 @@
     <message>
         <location filename="../videoproject.cpp" line="183"/>
         <source>视频反馈包含重复、无效或不一致的帧时间或标识</source>
-        <translation>La retroalimentación de vídeo contiene marcas de tiempo o identificadores duplicados, inválidos o inconsistentes</translation>
+        <translation>La información de revisión de vídeo contiene marcas de tiempo o identificadores duplicados, inválidos o inconsistentes</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="185"/>
         <source>视频帧反馈格式不正确</source>
-        <translation>Formato de retroalimentación de fotograma de vídeo no válido</translation>
+        <translation>Formato de información de revisión de fotograma de vídeo no válido</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="192"/>
@@ -2043,12 +2043,12 @@
     <message>
         <location filename="../videoproject.cpp" line="196"/>
         <source>视频反馈只能包含有批注或移动的对象帧</source>
-        <translation>La retroalimentación de vídeo solo puede contener fotogramas con objetos anotados o movidos</translation>
+        <translation>La información de revisión de vídeo solo puede contener fotogramas con objetos anotados o movidos</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="199"/>
         <source>视频反馈图片尺寸与视频信息不一致</source>
-        <translation>Las dimensiones de la imagen de retroalimentación de vídeo no coinciden con los metadatos de vídeo</translation>
+        <translation>Las dimensiones de la imagen de información de revisión de vídeo no coinciden con los metadatos de vídeo</translation>
     </message>
     <message>
         <location filename="../videoproject.cpp" line="223"/>
@@ -2605,7 +2605,7 @@
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="208"/>
         <source>停止解析</source>
-        <translation>Análisis de stop</translation>
+        <translation>Detener análisis</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aiinstructionsdialog.cpp" line="209"/>
@@ -2911,7 +2911,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="553"/>
         <source>测试连接</source>
-        <translation>Conexión de prueba</translation>
+        <translation>Probar conexión</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="554"/>
@@ -2992,7 +2992,7 @@
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="576"/>
         <source>官方文档 ↗</source>
-        <translation>Docs oficiales ↗</translation>
+        <translation>Documentación oficial ↗</translation>
     </message>
     <message>
         <location filename="../../features/ai-text/src/aisettingspage.cpp" line="581"/>
@@ -3102,7 +3102,7 @@
     <message>
         <location filename="../b2window.cpp" line="1264"/>
         <source>选择反馈临时目录</source>
-        <translation>Elija la carpeta temporal de retroalimentación</translation>
+        <translation>Elija la carpeta temporal de información de revisión</translation>
     </message>
     <message>
         <location filename="../b2window.cpp" line="1331"/>
@@ -3317,7 +3317,7 @@
     <message>
         <location filename="../b2window.cpp" line="1817"/>
         <source>这个路径用于保存 AI 反馈，请将草稿另存为其他文件。</source>
-        <translation>Elija un archivo diferente para el borrador. Este camino está reservado para la retroalimentación de la IA.</translation>
+        <translation>Elija un archivo diferente para el borrador. Este camino está reservado para la información de revisión de la IA.</translation>
     </message>
 </context>
 <context>
@@ -3355,7 +3355,7 @@
         <location filename="../capturetoolbar.cpp" line="1905"/>
         <location filename="../capturetoolbar.cpp" line="1931"/>
         <source>阴影 / 边框</source>
-        <translation>Sombra / frontera</translation>
+        <translation>Sombra y borde</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="1906"/>
@@ -3380,7 +3380,7 @@
     <message>
         <location filename="../capturetoolbar.cpp" line="1930"/>
         <source>%1 · 边框 %2 px</source>
-        <translation>%1 · frontera %2 px</translation>
+        <translation>%1 · borde de %2 px</translation>
     </message>
 </context>
 <context>
@@ -3811,7 +3811,7 @@ El lanzamiento al iniciar sesión no se pudo restaurar: </translation>
     <message>
         <location filename="../controller.cpp" line="673"/>
         <source>跳过此版本</source>
-        <translation>Saltar Esta Versión</translation>
+        <translation>Omitir esta versión</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="675"/>
@@ -3978,7 +3978,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../controller.cpp" line="1843"/>
         <source>置顶图片</source>
-        <translation>Imagen clavada</translation>
+        <translation>Imagen fijada</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1847"/>
@@ -4020,7 +4020,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../controller.cpp" line="1872"/>
         <source>保存失败</source>
-        <translation>No podía salvar</translation>
+        <translation>No se pudo guardar</translation>
     </message>
     <message>
         <location filename="../controller.cpp" line="1872"/>
@@ -4103,7 +4103,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../diagnosticspage.cpp" line="98"/>
         <source>日志已导出：%1</source>
-        <translation>Logs exportados: %1</translation>
+        <translation>Registros exportados: %1</translation>
     </message>
 </context>
 <context>
@@ -4130,13 +4130,13 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../editor.cpp" line="278"/>
         <location filename="../editor.cpp" line="698"/>
         <source>关闭放大镜</source>
-        <translation>Apague la lupa</translation>
+        <translation>Desactivar lupa</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="278"/>
         <location filename="../editor.cpp" line="698"/>
         <source>开启放大镜</source>
-        <translation>Enciende la lupa</translation>
+        <translation>Activar lupa</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="255"/>
@@ -4156,7 +4156,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="686"/>
         <source>使用引导</source>
-        <translation>Abra la guía</translation>
+        <translation>Abrir guía</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="688"/>
@@ -4327,7 +4327,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="972"/>
         <source>整组意见不能超过 10000 字符</source>
-        <translation>La retroalimentación de grupo no puede exceder los 10.000 caracteres</translation>
+        <translation>La información de revisión de grupo no puede exceder los 10.000 caracteres</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1265"/>
@@ -4439,7 +4439,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="1705"/>
         <source>批注 %1 内容</source>
-        <translation>Anotación %1 texto</translation>
+        <translation>Texto de la anotación %1</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1750"/>
@@ -4546,7 +4546,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
         <location filename="../editor.cpp" line="1551"/>
         <location filename="../editor.cpp" line="2039"/>
         <source>归属待确认</source>
-        <translation>Propiedad indecisa</translation>
+        <translation>Asignación pendiente</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="1557"/>
@@ -4581,7 +4581,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../editor.cpp" line="2038"/>
         <source>这个框是指大爆炸移动后的内容吗？</source>
-        <translation>¿Esta caja está destinada al contenido movido por Explode?</translation>
+        <translation>¿Esta caja está destinada al contenido movido en la vista despiezada?</translation>
     </message>
     <message>
         <location filename="../editor.cpp" line="2255"/>
@@ -4843,7 +4843,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="37"/>
         <source>EditHere 使用引导</source>
-        <translation>EditHere guía</translation>
+        <translation>Guía de EditHere</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="46"/>
@@ -4858,7 +4858,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="71"/>
         <source>跳过使用引导</source>
-        <translation>Saltar el guía</translation>
+        <translation>Omitir guía</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="72"/>
@@ -4889,7 +4889,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="139"/>
         <source>用大爆炸调整布局</source>
-        <translation>Ajuste el diseño con Explode</translation>
+        <translation>Ajuste el diseño con la vista despiezada</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="139"/>
@@ -4924,7 +4924,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../guide.cpp" line="169"/>
         <source>打开大爆炸后，选块并拖动来移动布局。拖边缘可自由拉伸，拖角点会等比缩放。调整结果会随反馈保存。</source>
-        <translation>Con Explode activado, seleccione un bloque y arrástrelo para mover el diseño. Arrastre un borde para estirarse libremente, o una esquina a escala proporcional. Sus ajustes se guardan junto con la retroalimentación.</translation>
+        <translation>Con la vista despiezada activada, seleccione un bloque y arrástrelo para mover el diseño. Arrastre un borde para estirar el bloque libremente o una esquina para cambiar su tamaño de forma proporcional. Sus ajustes se guardan junto con la información de revisión.</translation>
     </message>
     <message>
         <location filename="../guide.cpp" line="175"/>
@@ -5207,7 +5207,7 @@ Desplácese hacia atrás un poco; las costuras continúan una vez que se alinea.
     <message>
         <location filename="../overlay.cpp" line="469"/>
         <source>已复制颜色值 %1</source>
-        <translation>Copió el color %1</translation>
+        <translation>Color %1 copiado</translation>
     </message>
     <message>
         <location filename="../overlay.cpp" line="470"/>
@@ -5690,7 +5690,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="535"/>
         <source>去 GitHub 点个 Star</source>
-        <translation>Estrella en GitHub</translation>
+        <translation>Dar una estrella en GitHub</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="569"/>
@@ -5879,7 +5879,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="771"/>
         <source>关闭后反馈 JSON 不包含窗口标题，应用名称与页面描述仍会保留。</source>
-        <translation>Cuando está apagado, la retroalimentación JSON omite los títulos de la ventana. Se conservan los nombres de las aplicaciones y las descripciones de las páginas.</translation>
+        <translation>Cuando está apagado, la información de revisión JSON omite los títulos de la ventana. Se conservan los nombres de las aplicaciones y las descripciones de las páginas.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="772"/>
@@ -5889,7 +5889,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="773"/>
         <source>自动在本机识别批注区域文字。关闭后导出 JSON 不包含识别文字，项目仍保留结果。</source>
-        <translation>Reconozca automáticamente el texto de la región de anotación localmente. Cuando está desactivado, la retroalimentación JSON excluye el texto; los proyectos lo mantienen.</translation>
+        <translation>Reconozca automáticamente el texto de la región de anotación localmente. Cuando está desactivado, la información de revisión JSON excluye el texto; los proyectos lo mantienen.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="774"/>
@@ -5929,12 +5929,12 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="783"/>
         <source>默认：缓存目录下的 feedback</source>
-        <translation>Predeterminado: retroalimentación en el directorio de caché</translation>
+        <translation>Predeterminado: información de revisión en el directorio de caché</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="784"/>
         <source>自定义反馈 JSON 临时文件的保存位置。留空使用默认缓存目录。</source>
-        <translation>Dónde almacenar los archivos temporales de JSON de retroalimentación. Deje vacío para usar el directorio de caché predeterminado.</translation>
+        <translation>Dónde almacenar los archivos temporales de JSON de información de revisión. Deje vacío para usar el directorio de caché predeterminado.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="788"/>
@@ -6025,7 +6025,7 @@ Si EditHere te ayuda, una estrella en GitHub me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="822"/>
         <source>截图、批注与布局调整，让设计修改意见更清楚。</source>
-        <translation>Capturas de pantalla, anotaciones y ajustes de diseño que hacen que la retroalimentación de diseño sea más clara.</translation>
+        <translation>Capturas de pantalla, anotaciones y ajustes de diseño que hacen que la información de revisión de diseño sea más clara.</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="831"/>
@@ -6164,7 +6164,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../settingsdialog.cpp" line="848"/>
         <source>使用引导</source>
-        <translation>Abra la guía</translation>
+        <translation>Abrir guía</translation>
     </message>
     <message>
         <location filename="../settingsdialog.cpp" line="849"/>
@@ -6213,7 +6213,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../capturetoolbar.cpp" line="255"/>
         <source>阴影 / 边框</source>
-        <translation>Sombra / frontera</translation>
+        <translation>Sombra y borde</translation>
     </message>
     <message>
         <location filename="../capturetoolbar.cpp" line="256"/>
@@ -6493,7 +6493,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../videoplayback.cpp" line="452"/>
         <source>已保存画面 · %1</source>
-        <translation>Marco guardado · %1</translation>
+        <translation>Fotograma guardado · %1</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="405"/>
@@ -6508,7 +6508,7 @@ Si EditHere te ayuda, una estrella en GitHUb me importa mucho. O simplemente cu�
     <message>
         <location filename="../videoplayback.cpp" line="415"/>
         <source>已标注画面 %1 个</source>
-        <translation>Marcos anotados: %1</translation>
+        <translation>Fotogramas anotados: %1</translation>
     </message>
     <message>
         <location filename="../videoplayback.cpp" line="419"/>

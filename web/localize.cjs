@@ -9,3 +9,9 @@ module.exports = function localize(source) {
       return value;
     });
 };
+
+// Keep detector labels and the default set name unchanged in project JSON.
+module.exports.messagesOnly = function messagesOnly(source) {
+  if (process.env.EDITHERE_WEB_LOCALE === 'zh_CN') return source;
+  return source.replace('图片编码已折叠', messages['图片编码已折叠']).replace(/[\u3400-\u9fff][^'\n]*/gu, text => messages[text] && text !== '组图' ? messages[text] : text);
+};
