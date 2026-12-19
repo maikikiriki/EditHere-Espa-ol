@@ -33,7 +33,12 @@ jobs:
           choco install nsis -y --no-progress
           choco install ffmpeg -y --no-progress
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Compile and verify local Spanish packages
+        id: local_build
         shell: powershell
         run: .\COMPILAR-WINDOWS-ES.ps1
 
@@ -98,7 +103,7 @@ jobs:
 
       - name: Set up installer tests
         id: setup_installer
-        if: always() && !cancelled() && steps.nsis.outcome == 'success'
+        if: always() && !cancelled() && steps.local_build.outcome == 'success'
         run: |
           (Resolve-Path ".tools/qt/Tools/mingw1310_64/bin").Path >> $env:GITHUB_PATH
           (Resolve-Path ".tools/qt/6.8.3/mingw_64/bin").Path >> $env:GITHUB_PATH
@@ -130,7 +135,7 @@ jobs:
 
       - name: Package portable ZIP
         id: portable
-        if: always() && !cancelled() && steps.nsis.outcome == 'success'
+        if: always() && !cancelled() && steps.local_build.outcome == 'success'
         run: |
           $mingwBin = (Resolve-Path ".tools/qt/Tools/mingw1310_64/bin").Path
           $env:PATH = "$mingwBin;$env:PATH"

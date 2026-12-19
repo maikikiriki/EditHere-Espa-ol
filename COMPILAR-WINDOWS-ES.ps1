@@ -81,12 +81,12 @@ try {
     $mingw = Join-Path $sdk 'Tools/mingw1310_64/bin'
     if (!(Test-Path "$qt/bin/qmake.exe") -or !(Test-Path "$mingw/g++.exe")) { $packages += 'aqtinstall==3.3.0' }
     if (!(Test-Path "$qt/bin/lupdate.exe")) { $packages += 'PySide6-Essentials==6.8.3' }
-    Invoke-BuildTool python.exe (@('-m','pip','install','--disable-pip-version-check') + $packages)
+    Invoke-BuildTool "$bin/python.exe" (@('-m','pip','install','--disable-pip-version-check') + $packages)
     if (!(Test-Path "$qt/bin/qmake.exe")) {
-        Invoke-BuildTool python.exe @('-m','aqt','install-qt','windows','desktop','6.8.3','win64_mingw','--modules','qtimageformats','qtmultimedia','--archives','qtbase','qtsvg','qtimageformats','qtmultimedia','qttranslations','--outputdir',$sdk)
+        Invoke-BuildTool "$bin/python.exe" @('-m','aqt','install-qt','windows','desktop','6.8.3','win64_mingw','--modules','qtimageformats','qtmultimedia','--archives','qtbase','qtsvg','qtimageformats','qtmultimedia','qttranslations','--outputdir',$sdk)
     }
     if (!(Test-Path "$mingw/g++.exe")) {
-        Invoke-BuildTool python.exe @('-m','aqt','install-tool','windows','desktop','tools_mingw1310','qt.tools.win64_mingw1310','--outputdir',$sdk)
+        Invoke-BuildTool "$bin/python.exe" @('-m','aqt','install-tool','windows','desktop','tools_mingw1310','qt.tools.win64_mingw1310','--outputdir',$sdk)
     }
     if ((& "$qt/bin/qmake.exe" -query QT_VERSION) -ne '6.8.3' -or (& "$mingw/g++.exe" -dumpfullversion) -notlike '13.1.*') {
         throw 'Comprueba la instalación de Qt 6.8.3 y MinGW 13.1 en .tools/qt.'
@@ -97,9 +97,9 @@ try {
     Invoke-BuildTool cmake.exe @('--version')
     Invoke-BuildTool ninja.exe @('--version')
     Invoke-BuildTool $nsis @('/VERSION')
-    Invoke-BuildTool python.exe @('scripts/check-spanish.py')
-    Invoke-BuildTool python.exe @('scripts/check-translations.py','--lupdate',"$linguist/lupdate.exe")
-    Invoke-BuildTool python.exe @('scripts/check-packaging.py')
+    Invoke-BuildTool "$bin/python.exe" @('scripts/check-spanish.py')
+    Invoke-BuildTool "$bin/python.exe" @('scripts/check-translations.py','--lupdate',"$linguist/lupdate.exe")
+    Invoke-BuildTool "$bin/python.exe" @('scripts/check-packaging.py')
 
     $wv = '1.0.3537.50'
     $archive = Join-Path $tools "webview2-$wv.zip"
@@ -133,12 +133,12 @@ try {
     $env:H2D_TEST_ARTIFACTS = Join-Path $tools "exportaciones-$stamp"
     New-Item -ItemType Directory $env:H2D_TEST_ARTIFACTS | Out-Null
     Invoke-BuildTool ctest.exe @('--test-dir','build','--output-on-failure','--no-tests=error','-R','^(i18n|settings|core|layout|image-set|video-project|ai-feedback|canvas-feedback|updates|update-signatures)$')
-    Invoke-BuildTool python.exe @('scripts/validate-exports.py')
+    Invoke-BuildTool "$bin/python.exe" @('scripts/validate-exports.py')
     $version = (Get-Content build/version.txt -Raw).Trim()
     $output = "dist/es-$stamp"
     $base = "$output/EditHere-$version-win-x64"
     & "$root/scripts/package-windows.ps1" -QtRoot $qt -CompilerBin $mingw -OutputDirectory $base
-    Invoke-BuildTool python.exe @('scripts/check-packaging.py','--package',"$base.zip")
+    Invoke-BuildTool "$bin/python.exe" @('scripts/check-packaging.py','--package',"$base.zip")
     & "$root/scripts/package-installer.ps1" -PackageDirectory $base -OutputDirectory $output -NsisCompiler $nsis
     foreach ($file in @("$base.zip","$base-setup.exe")) {
         if (!(Test-Path $file) -or (Get-Item $file).Length -eq 0) { throw "Falta $file" }
@@ -148,6 +148,9 @@ try {
     }
     Write-Host "Compilación finalizada. Registro en $log"
 } catch {
+    if ($env:GITHUB_ACTIONS -eq 'true') {
+        Write-Host "::error title=Compilación local::$($_.Exception.Message) $($_.ScriptStackTrace -replace '[\r\n]+',' ')"
+    }
     Write-Host "Error durante la compilación. Consulta $log. $_" -ForegroundColor Red
     throw
 } finally {
